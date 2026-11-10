@@ -5,7 +5,7 @@
  "goc": "main",
  "base": "c5b8770b87000ccb8abffd2c5d8221b91c5bf8d7",
  "nhanh": "vong-hoan-thien/20261110",
- "trang_thai": "DANG",
+ "trang_thai": "CHUA-XONG",
  "thi_truong": "chua-xac-dinh - giu pha VN/QT cho",
  "lich": [
   {
@@ -40,7 +40,7 @@
   {
    "pha": 3,
    "skill": "nang-tc-vn|qt",
-   "trang_thai": "CHO",
+   "trang_thai": "HOAN",
    "ly_do": "thi truong chua xac dinh",
    "phu_thuoc": [
     1
@@ -49,7 +49,7 @@
   {
    "pha": 4,
    "skill": "seo-toan-dien|quoc-te",
-   "trang_thai": "CHO",
+   "trang_thai": "HOAN",
    "ly_do": "thi truong chua xac dinh; DON-SEO 7 viec",
    "phu_thuoc": [
     1
@@ -95,12 +95,14 @@
   {
    "pha": 9,
    "skill": "kiem-thu-web",
-   "trang_thai": "DANG",
+   "trang_thai": "DAT",
    "ly_do": "do SAU",
    "phu_thuoc": [
     1
-   ]
+   ],
+   "phieu": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261110-sau.md",
+   "commit": "9dd2750..520e13b"
   }
  ],
- "buoc_ke": "pha 9 kiem-thu-web do SAU"
+ "buoc_ke": "Ong: chot thi truong VN/QT -> /seo-toan-dien (DON-SEO 7 viec) va nang-tc; Chrome that kho rong -> /bo-cuc-web; nang Next 16.4.1; deploy"
 }
