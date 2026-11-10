@@ -1,0 +1,5 @@
+{
+  "_ghi_chu": "Manifest hiệu ứng NHÓM NẶNG (Nhóm I ánh sáng điện ảnh + Nhóm J hạt & thiên nhiên Canvas) — dùng bởi check-luat.mjs cổng mot.11-hieu-ung-nang-co-so-do. Web dùng 1 trong các tên dưới đây phải ghi dòng đo LCP/INP trong DESIGN-DNA.md. Nguồn: 02-KHO-CHAT-LIEU/04-BANG-CHUYEN-DONG.md mục 11+13 (Đợt 2 LÔ 2+4 chiến dịch hiệu ứng điện ảnh 20260716).",
+  "nhomI": ["godRays", "aurora", "fogReveal", "waterReflectionText", "metallicShine", "plasmaBlobs", "scrollSpotlight"],
+  "nhomJ": ["galaxySpiral", "fireflies", "particleFire", "seasonalFall", "matrixRain", "inkSpread", "goldDust", "petalFall", "watercolorBubbles", "pixelDisintegrate"]
+}

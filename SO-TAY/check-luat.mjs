@@ -3720,6 +3720,10 @@ const __stripYamlComments = s => s.replace(/^\s*#.*$/gm, '');
   // Giữ nguyên nguyên tắc của cổng: MƯỢN đúng dấu hiệu sổ công thức đã khai, KHÔNG tự nghĩ ra phép đo.
   // Mỗi mẫu dưới đây đối chiếu được về đúng dòng CSS trong sổ — không có cái nào do máy tự đặt.
   const DAU_HIEU_NHIP = {
+    // N1–N3 thêm 08/11/2026: sổ công thức mục 1a khai lớp gốc `nhip-n1/2/3` đặt ở <main>.
+    N1: { ten: 'Tạp chí thư thái', re: /\bnhip-n1\b/ },
+    N2: { ten: 'Swiss kỷ luật', re: /\bnhip-n2\b/ },
+    N3: { ten: 'Editorial phá cách', re: /\bnhip-n3\b/ },
     N4: { ten: 'Chương đánh số', re: /\bchapter\b/ },
     N5: { ten: 'Bento lệch ô', re: /\bbento-page\b/ },
     N6: { ten: 'Toàn màn điện ảnh', re: /\b(hero-cinematic|cinema-block)\b/ },
