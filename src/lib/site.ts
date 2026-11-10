@@ -23,7 +23,7 @@ export const SITE_TAGLINE = "Hạ tầng chung của cộng đồng Farmstay Vi�
 
 /** Mô tả ngắn thống nhất — Google, mạng xã hội và trang Giới thiệu dùng CHUNG chuỗi này. */
 export const SITE_DESCRIPTION =
-  "Khám phá farmstay và trải nghiệm du lịch nông nghiệp Việt Nam; kết nối điểm đến, câu chuyện vùng đất và cộng đồng chủ farmstay — liên hệ trực tiếp với nơi bạn chọn.";
+  "Khám phá farmstay và trải nghiệm du lịch nông nghiệp Việt Nam; kết nối điểm đến, câu chuyện vùng đất và cộng đồng chủ farmstay, liên hệ trực tiếp nơi bạn chọn.";
 
 /** Đoạn nói rõ ranh giới sản phẩm — dùng cho khối "là gì / không phải gì". */
 export const SITE_BOUNDARY = {

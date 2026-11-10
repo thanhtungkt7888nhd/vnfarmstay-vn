@@ -20,7 +20,7 @@ import {
 } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: `${SITE_NAME} | ${SITE_TAGLINE}`,
+  title: `${SITE_NAME} | Hạ tầng chung cộng đồng Farmstay Việt Nam`,
   description: SITE_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/` },
 };

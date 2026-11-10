@@ -40,7 +40,7 @@ import { buildMetadata } from "@/lib/seo";
  * dưới, không qua ba địa chỉ chết ấy.
  */
 export const metadata: Metadata = buildMetadata({
-  title: "Giới thiệu farmstay của bạn lên vnfarmstay.vn",
+  title: "Giới thiệu farmstay của bạn",
   description:
     "Gửi cho chúng tôi vài dòng về farm của bạn — miễn phí, không hoa hồng. Chúng tôi viết lại thành câu chuyện và dẫn khách về thẳng chỗ bạn.",
   canonical: "/dang-farmstay",

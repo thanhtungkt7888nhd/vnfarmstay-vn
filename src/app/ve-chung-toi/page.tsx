@@ -39,9 +39,9 @@ import { buildMetadata } from "@/lib/seo";
 import { giuTuGhep } from "@/shared/utils/giu-tu-ghep";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Hạ tầng chung của cộng đồng Farmstay Việt Nam",
+  title: "Hạ tầng chung cộng đồng Farmstay Việt Nam",
   description:
-    "Một cây đứng riêng thì đổ. Một khu rừng thì có tên trên bản đồ. Câu chuyện và lý do tồn tại của vnfarmstay.vn — hạ tầng chung đưa Việt Nam thành Quốc Gia Du Lịch Nông Nghiệp.",
+    "Một cây đứng riêng thì đổ, một khu rừng thì có tên trên bản đồ. Lý do tồn tại của vnfarmstay.vn: hạ tầng chung đưa Việt Nam thành Quốc Gia Du Lịch Nông Nghiệp.",
   canonical: "/ve-chung-toi",
   keywords: [
     "về vnfarmstay",
