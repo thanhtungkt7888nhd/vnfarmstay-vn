@@ -58,10 +58,12 @@
   {
    "pha": 5,
    "skill": "nang-cap-bai-viet",
-   "trang_thai": "DANG",
+   "trang_thai": "DAT",
    "phu_thuoc": [
     1
-   ]
+   ],
+   "phieu": "_NHAT-KY/BAI-VIET-vnfarmstay.vn-20261110.md",
+   "commit": "eaa8c6b..3f00294"
   },
   {
    "pha": 6,
@@ -93,12 +95,12 @@
   {
    "pha": 9,
    "skill": "kiem-thu-web",
-   "trang_thai": "CHO",
+   "trang_thai": "DANG",
    "ly_do": "do SAU",
    "phu_thuoc": [
     1
    ]
   }
  ],
- "buoc_ke": "pha 5 nang-cap-bai-viet (seo.30 3 trang title 61 ky tu, seo.31 4 trang)"
+ "buoc_ke": "pha 9 kiem-thu-web do SAU"
 }
