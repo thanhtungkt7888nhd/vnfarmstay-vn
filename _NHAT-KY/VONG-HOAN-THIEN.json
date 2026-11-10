@@ -11,14 +11,16 @@
   {
    "pha": 0,
    "skill": "dong-bo-doi-web",
-   "trang_thai": "CHO",
+   "trang_thai": "DAT",
    "ly_do": "may kiem vendor md5 795db617 lech goc 46f8a8cc",
-   "phu_thuoc": []
+   "phu_thuoc": [],
+   "phieu": "_NHAT-KY/DONG-BO-MAY-KIEM-vnfarmstay.vn-20261110.md",
+   "commit": "096e656..be90b28"
   },
   {
    "pha": 1,
    "skill": "kiem-thu-web",
-   "trang_thai": "CHO",
+   "trang_thai": "DANG",
    "phu_thuoc": [
     0
    ]
@@ -91,5 +93,5 @@
    ]
   }
  ],
- "buoc_ke": "giao agent con pha 0 dong-bo-doi-web"
+ "buoc_ke": "pha 1 kiem-thu-web do nen (npm ci cho culori)"
 }
