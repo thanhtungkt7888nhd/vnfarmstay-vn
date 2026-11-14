@@ -1,8 +1,8 @@
 {
  "phienBan": 1,
- "luc": "2026-11-10T09:30:18.547Z",
- "head": "9dd2750a44a920af1568b65a10b8996a050fc6a9",
- "cay": "e632316d906c971225c68ca9ac4a0e99df45c924",
+ "luc": "2026-11-14T17:10:59.274Z",
+ "head": "0d0983fba23a15e3ff40f41c397878f6d1f4addd",
+ "cay": "e9aa29b29412b44f4c4ee304b3d095f3ca0ab515",
  "ngoai": [
   ":(exclude).kiem-snapshot",
   ":(exclude)_NHAT-KY",
@@ -11,6 +11,6 @@
   ":(exclude,glob)*.md",
   ":(exclude).van-tay-bo-cuc.json"
  ],
- "build": "2026-11-10T09:30:04.880Z",
+ "build": "2026-11-14T17:10:24.136Z",
  "trang": 20
 }
