@@ -57,6 +57,24 @@ const cua = [
   },
 ];
 
+const docThem = [
+  {
+    href: "/chinh-sach-bao-mat",
+    label: "Chính sách bảo mật",
+    mota: "cách trang này xử lý dữ liệu bạn gửi.",
+  },
+  {
+    href: "/dieu-khoan",
+    label: "Điều khoản sử dụng",
+    mota: "quy tắc khi dùng trang.",
+  },
+  {
+    href: "/cong-dong",
+    label: "Cộng đồng",
+    mota: "chỗ hỏi đáp về mùa đi và vận hành farm; hiện chưa mở.",
+  },
+];
+
 export default function LienHePage() {
   return (
     <>
@@ -202,6 +220,39 @@ export default function LienHePage() {
                     {e.label}
                   </a>{" "}
                   — {e.vaiTro}
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section style={{ marginTop: 44 }}>
+            <h2
+              style={{
+                fontFamily: "var(--font-display), serif",
+                fontSize: "1.1rem",
+                fontWeight: 700,
+                color: "var(--text-primary)",
+                marginBottom: 12,
+              }}
+            >
+              Đọc thêm trước khi gửi thông tin
+            </h2>
+            <ul style={{ display: "grid", gap: 10 }}>
+              {docThem.map((d) => (
+                <li key={d.href} style={{ color: "var(--text-muted)" }}>
+                  <a
+                    href={d.href}
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      minHeight: 44,
+                      color: "var(--gold)",
+                      fontWeight: 600,
+                    }}
+                  >
+                    {d.label}
+                  </a>{" "}
+                  — {d.mota}
                 </li>
               ))}
             </ul>

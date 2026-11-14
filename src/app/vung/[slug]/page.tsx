@@ -20,6 +20,7 @@ import { JsonLd } from "@/shared/ui/JsonLd";
 import { BreadcrumbNav } from "@/shared/ui/BreadcrumbNav";
 import { buildMetadata } from "@/lib/seo";
 import { ogRieng } from "@/lib/site";
+import { ghepMoTa } from "@/lib/mo-ta-meta";
 import {
   graph,
   collectionPageSchema,
@@ -68,7 +69,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // `%s | vnfarmstay.vn`, nối thêm sẽ thành hai đuôi chồng nhau và tiêu đề dài
     // quá mức hiển thị trên trang kết quả tìm kiếm.
     title: `Farmstay tại ${vung.ten}`,
-    description: `${vung.tomTat} Nông sản: ${vung.nongSan}. ${vung.muaDep}.`,
+    description: ghepMoTa([
+      [vung.tomTat],
+      [
+        `Nông sản: ${vung.nongSan}.`,
+        `Nông sản: ${vung.nongSan.split(" · ").slice(0, 3).join(" · ")}.`,
+        `Nông sản: ${vung.nongSan.split(" · ").slice(0, 2).join(" · ")}.`,
+      ],
+      [`${vung.muaDep}.`, `${vung.muaDep.split(";")[0]}.`],
+    ]),
     canonical: `/vung/${vung.slug}`,
     ogImage: ogRieng(vung.ten, vung.diaDanh),
     updatedAt: NGAY_CAP_NHAT_VUNG,

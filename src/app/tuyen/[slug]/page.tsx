@@ -17,6 +17,7 @@ import { JsonLd } from "@/shared/ui/JsonLd";
 import { BreadcrumbNav } from "@/shared/ui/BreadcrumbNav";
 import { buildMetadata } from "@/lib/seo";
 import { ogRieng } from "@/lib/site";
+import { ghepMoTa, tenVungNgan, tieuDeTuyen } from "@/lib/mo-ta-meta";
 import { graph, collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import {
   TUYEN,
@@ -41,8 +42,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = timTuyen(slug);
   if (!t) return { title: "Không tìm thấy tuyến" };
   return buildMetadata({
-    title: `${t.ten} — hành trình farmstay`,
-    description: t.tomTat,
+    /* Đuôi đầy đủ chỉ dùng khi tiêu đề còn vừa 60 ký tự sau khi layout nối " | vnfarmstay.vn". */
+    title: tieuDeTuyen(t.ten),
+    description: ghepMoTa([
+      [t.tomTat],
+      [`${t.doDai}.`],
+      [t.muaHop, `${t.muaHop.split(";")[0]}.`],
+      [3, 2].map(
+        (n) =>
+          `Qua: ${layVung(t.vungSlugs)
+            .slice(0, n)
+            .map((v) => tenVungNgan(v.ten))
+            .join(", ")}.`
+      ),
+    ]),
     canonical: `/tuyen/${slug}`,
     ogImage: ogRieng(t.ten, `${t.doDai} · hành trình farmstay`),
     keywords: ["tuyến farmstay", "hành trình du lịch nông nghiệp"],

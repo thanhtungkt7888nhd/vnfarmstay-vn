@@ -16,6 +16,7 @@ import { JsonLd } from "@/shared/ui/JsonLd";
 import { BreadcrumbNav } from "@/shared/ui/BreadcrumbNav";
 import { buildMetadata } from "@/lib/seo";
 import { ogRieng } from "@/lib/site";
+import { ghepMoTa, haChu } from "@/lib/mo-ta-meta";
 import { graph, collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import {
   TRAI_NGHIEM,
@@ -42,7 +43,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!tn) return { title: "Không tìm thấy trải nghiệm" };
   return buildMetadata({
     title: `${tn.ten} tại farmstay Việt Nam`,
-    description: tn.tomTat,
+    description: ghepMoTa([
+      [tn.tomTat],
+      [3, 2, 1].map(
+        (n) => `Gồm: ${tn.viecLam.slice(0, n).map(haChu).join("; ")}.`
+      ),
+    ]),
     canonical: `/trai-nghiem/${slug}`,
     ogImage: ogRieng(tn.ten, tn.tomTat),
     keywords: [tn.ten.toLowerCase(), "farmstay", "du lịch nông nghiệp"],

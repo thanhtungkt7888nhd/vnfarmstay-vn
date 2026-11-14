@@ -20,6 +20,7 @@ import { BreadcrumbNav } from "@/shared/ui/BreadcrumbNav";
 import { breadcrumbSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
+import { rutLoiTuKhai } from "@/lib/mo-ta-meta";
 import {
   NGUOI_KIEN_TAO,
   timNguoiKienTao,
@@ -42,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!n) return { title: "Không tìm thấy hồ sơ" };
   return buildMetadata({
     title: `${n.ten} — ${n.chucDanhNgan}`,
-    description: n.tuKhai,
+    description: rutLoiTuKhai(n.tuKhai),
     canonical: `/nguoi-kien-tao/${n.slug}`,
     keywords: n.linhVuc.slice(0, 6),
   });

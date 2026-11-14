@@ -13,6 +13,18 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "ClaudeBot", allow: "/" },
       { userAgent: "Google-Extended", allow: "/" },
       { userAgent: "PerplexityBot", allow: "/" },
+      // Khai tên riêng các bot tìm kiếm để không lệ thuộc nhóm `*`. Nhóm riêng thay
+      // hẳn nhóm `*` nên phải nhắc lại phần chặn /api/ và /admin/.
+      {
+        userAgent: [
+          "OAI-SearchBot",
+          "Claude-SearchBot",
+          "Bingbot",
+          "coccocbot",
+        ],
+        allow: "/",
+        disallow: ["/api/", "/admin/"],
+      },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

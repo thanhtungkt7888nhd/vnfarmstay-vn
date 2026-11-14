@@ -15,6 +15,7 @@ import { JsonLd } from "@/shared/ui/JsonLd";
 import { BreadcrumbNav } from "@/shared/ui/BreadcrumbNav";
 import { buildMetadata } from "@/lib/seo";
 import { ogRieng } from "@/lib/site";
+import { ghepMoTa, tenVungNgan } from "@/lib/mo-ta-meta";
 import { graph, collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import { MUA, timMua, layVung, TRAI_NGHIEM } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
@@ -37,7 +38,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
      có tiêu đề 73–80 ký tự, quá ngưỡng dễ bị cắt trong kết quả tìm kiếm. */
   return buildMetadata({
     title: `Đi farmstay ${mua.thang.toLowerCase()}`,
-    description: mua.tomTat,
+    description: ghepMoTa([
+      [mua.tomTat],
+      [4, 3, 2, 1].map(
+        (n) =>
+          `Vùng nên đi: ${layVung(mua.vungSlugs)
+            .slice(0, n)
+            .map((v) => tenVungNgan(v.ten))
+            .join(", ")}.`
+      ),
+    ]),
     canonical: `/mua/${slug}`,
     ogImage: ogRieng(mua.ten, mua.thang),
     keywords: ["lịch mùa farmstay", "du lịch nông nghiệp theo mùa"],

@@ -125,7 +125,7 @@ export const NGUOI_KIEN_TAO: NguoiKienTao[] = [
     slug: "nguyen-minh-thanh",
     ten: "Nguyễn Minh Thành",
     chucDanh: "Nhà sáng lập Sản Việt Farm",
-    chucDanhNgan: "Nhà sáng lập Sản Việt Farm",
+    chucDanhNgan: "Sáng lập Sản Việt Farm",
     tuKhai:
       "Nhà sáng lập Sản Việt Farm — trang trại nông nghiệp hữu cơ tuần hoàn 130ha tại Ninh Hòa, Khánh Hòa. Chuyên gia du lịch nông nghiệp và lộ trình xuất khẩu Halal.",
     vaiTroVoiNganh:
@@ -163,7 +163,7 @@ export const NGUOI_KIEN_TAO: NguoiKienTao[] = [
     slug: "tran-cong-thuy",
     ten: "Trần Công Thuỷ",
     chucDanh: "Chuyên gia Quản trị Nguồn lực Đất",
-    chucDanhNgan: "Chuyên gia Quản trị Nguồn lực Đất",
+    chucDanhNgan: "Quản trị Nguồn lực Đất",
     tuKhai:
       "Hơn 20 năm đồng hành cùng nhà đầu tư, chính quyền địa phương và cộng đồng nông dân trong lĩnh vực farmstay và du lịch nông nghiệp.",
     vaiTroVoiNganh:
@@ -199,7 +199,7 @@ export const NGUOI_KIEN_TAO: NguoiKienTao[] = [
     slug: "do-phuong-quyen",
     ten: "Đỗ Phương Quyên",
     chucDanh: "Thạc sĩ · Giảng viên chính ngành Du lịch",
-    chucDanhNgan: "Giảng viên chính ngành Du lịch",
+    chucDanhNgan: "Giảng viên ngành Du lịch",
     tuKhai:
       "ThS. Đỗ Phương Quyên là giảng viên chính ngành Du lịch với hơn 20 năm giảng dạy và hành nghề. Chủ biên giáo trình Nghiệp vụ thiết kế và điều hành tour, Chi hội phó Chi hội Hướng dẫn viên Du lịch Khánh Hòa, cô bền bỉ với sứ mệnh đào tạo nguồn nhân lực du lịch chuyên nghiệp cho miền Trung.",
     vaiTroVoiNganh:
