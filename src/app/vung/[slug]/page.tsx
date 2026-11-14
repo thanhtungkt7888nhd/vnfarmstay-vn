@@ -57,6 +57,28 @@ export function generateStaticParams() {
  * vì Next vẫn dựng trang theo yêu cầu rồi trả mã thành công. Với máy tìm kiếm đó là
  * "404 mềm": nó tưởng mọi đường dẫn bịa đều là trang thật, và index cả rác.
  */
+/* Liên kết ngữ cảnh tới điểm đến của đơn vị khác, mỗi vùng tối đa một. Nguồn: trang chủ
+   hai web, đọc 14/11/2026. vnfarmstay.vn không đại diện và chưa xác minh dịch vụ lưu trú của họ. */
+const DIEM_DEN_NGOAI: Record<
+  string,
+  { truoc: string; anchor: string; sau: string; url: string }
+> = {
+  "duyen-hai-mien-trung": {
+    truoc:
+      "Từ Đà Nẵng, nếu muốn lên cao hơn vùng ven biển, làng Nóc Tăk Pổ ở xã Trà Tập (TP Đà Nẵng); có một hợp tác xã địa phương lập trang",
+    anchor: "giới thiệu làng Nóc Tăk Pổ",
+    sau: ". Đó là trang của đơn vị khác; vnfarmstay.vn chưa xác minh dịch vụ lưu trú nào ở đó.",
+    url: "https://dulichtratap.vn",
+  },
+  "cao-nguyen-moc-chau": {
+    truoc:
+      "Cùng tỉnh Sơn La, xã Mường Cơi có hồ Suối Chiếu và vườn cam, chè; một trang địa phương kể chuyện",
+    anchor: "tắm khoáng nóng bên hồ Suối Chiếu",
+    sau: ". Đó là trang của đơn vị khác; vnfarmstay.vn chưa xác minh dịch vụ lưu trú nào ở đó.",
+    url: "https://dulichmuongcoi.vn",
+  },
+};
+
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -308,6 +330,27 @@ export default async function VungPage({ params }: Props) {
               ))}
             </ul>
           </section>
+
+          {DIEM_DEN_NGOAI[vung.slug] && (
+            <p
+              style={{
+                color: "var(--text-muted)",
+                lineHeight: 1.8,
+                marginBottom: 40,
+              }}
+            >
+              {DIEM_DEN_NGOAI[vung.slug].truoc}{" "}
+              <a
+                href={DIEM_DEN_NGOAI[vung.slug].url}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "var(--gold)" }}
+              >
+                {DIEM_DEN_NGOAI[vung.slug].anchor}
+              </a>
+              {DIEM_DEN_NGOAI[vung.slug].sau}
+            </p>
+          )}
 
           {/* Danh sách farmstay của vùng — hiện chưa có hồ sơ nào. */}
           <section

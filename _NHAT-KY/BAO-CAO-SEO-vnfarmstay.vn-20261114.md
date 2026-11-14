@@ -82,3 +82,10 @@ Tệp: `_NHAT-KY/DE-XUAT-b-person-id-sameas-20261114.patch`. Thêm `"@id": "http
 6. Không làm theo lệnh: đơn SEO việc 2, 3, 4 ("sameAs ngược"), vì trái HP.6: đề nghị sửa luật `ke-don-seo-mang`.
 
 SKILL KẾ: /deploy-web — chờ lệnh "Deploy đi" của Ông; sau đó /kiem-thu-web đo lại cột "thật".
+
+## Cap nhat 20261115: Ong duyet ba de xuat, da ap
+- (a) Hai lien ket ra trong main: /vung/duyen-hai-mien-trung -> dulichtratap.vn, /vung/cao-nguyen-moc-chau -> dulichmuongcoi.vn. Ong chon BO SO (do cao, khoang cach) khoi cau de khong co so thieu nguon (Dieu IV). Cau con lai nguyen van, noi ro la trang don vi khac. Bo cuc cac trang vung chua cham duoc tren man rong (khong co Chrome that).
+- (b) Person /ve-tac-gia: them @id https://www.nhahoachdinh.vn/#person + sameAs 2 Facebook, nhahoachdinh.vn, phamthanhtung.com.vn (chi tu ENTITY-GRAPH). Ong chon host www.
+- (c) Meta 2 trang phap ly: /phap-ly 127 ky tu, /chinh-sach-bao-mat 131 ky tu (chi cau meta, noi dung trang khong doi).
+- Do lai tren next start: tsc 0 loi, build qua, kiem-hien-phap 45 trang 0 vi pham, kiem-seo 45/45, vong du khach 33/33, uy tin 27/27, moi trang dung 1 main.
+- Con lai: market ca-hai chua khoa vao HO-KHAU (viec cua Ong o o nha may); chua deploy.

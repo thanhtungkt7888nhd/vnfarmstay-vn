@@ -30,13 +30,19 @@ export const metadata: Metadata = buildMetadata({
 const founderSchema: WithContext<Person> = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://www.nhahoachdinh.vn/#person",
   name: "Phạm Thanh Tùng",
   alternateName: "Nhà Hoạch Định",
   jobTitle: "Người sáng lập & Nhà Hoạch Định",
   description:
     "Người sáng lập vnfarmstay.vn — nền tảng kết nối du khách với farmstay xác minh khắp Việt Nam. Chuyên gia hoạch định chiến lược nông nghiệp sinh thái và phát triển du lịch nông thôn bền vững.",
   url: "https://vnfarmstay.vn/ve-tac-gia",
-  sameAs: ["https://nhahoachdinh.vn"],
+  sameAs: [
+    "https://www.facebook.com/PhamThanhTung.NhaHoachDinh",
+    "https://www.facebook.com/NhaHoachDinhPhamThanhTung",
+    "https://nhahoachdinh.vn",
+    "https://phamthanhtung.com.vn",
+  ],
 };
 
 const schemas = [

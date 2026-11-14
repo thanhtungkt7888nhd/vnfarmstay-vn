@@ -7,7 +7,7 @@ import { graph, webPageSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Thư viện Pháp lý Farmstay",
   description:
-    "Hướng dẫn pháp lý đầy đủ cho chủ farmstay Việt Nam — giấy phép, quy định đất nông nghiệp, kinh doanh lưu trú.",
+    "Hướng dẫn pháp lý đầy đủ cho chủ farmstay Việt Nam trên vnfarmstay.vn: giấy phép, quy định đất nông nghiệp, kinh doanh lưu trú.",
   alternates: { canonical: "https://vnfarmstay.vn/phap-ly" },
 };
 

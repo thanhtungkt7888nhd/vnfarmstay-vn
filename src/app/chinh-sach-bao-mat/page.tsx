@@ -7,7 +7,7 @@ import { graph, webPageSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Chính sách bảo mật – vnfarmstay.vn",
   description:
-    "Chính sách bảo mật vnfarmstay.vn — cách chúng tôi thu thập, sử dụng và bảo vệ thông tin cá nhân của bạn.",
+    "Chính sách bảo mật vnfarmstay.vn — cách chúng tôi thu thập, sử dụng và bảo vệ thông tin cá nhân của bạn khi bạn dùng trang web này.",
   alternates: { canonical: "https://vnfarmstay.vn/chinh-sach-bao-mat" },
 };
 
