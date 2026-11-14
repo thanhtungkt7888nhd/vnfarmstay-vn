@@ -72,6 +72,12 @@ async function chinh() {
   if (!existsSync(APP_DIR)) { console.error('❌ Không tìm thấy src/app — không phải project Next.js App Router'); process.exit(2); }
   if (!existsSync(join(ROOT, '.next'))) { console.error('❌ Chưa có .next/ — chạy `npm run build` trước khi snapshot'); process.exit(2); }
 
+  /** Các mã tiếng ngoại (mọi mã trừ mã đầu = bản gốc) từ src/i18n/cau-hinh.ts; không có tệp thì rỗng. */
+  function maNgoai() {
+    const tep = join(ROOT, 'src/i18n/cau-hinh.ts');
+    if (!existsSync(tep)) return [];
+    return [...readFileSync(tep, 'utf8').matchAll(/\{\s*ma:\s*"([\w-]+)"/g)].map(m => m[1]).slice(1);
+  }
   // ---------- dò route tĩnh từ src/app/**/page.tsx ----------
   const routes = new Set();
   (function walk(dir, urlPath) {
@@ -79,6 +85,14 @@ async function chinh() {
       const p = join(dir, f);
       if (!statSync(p).isDirectory()) continue;
       if (f.startsWith('_') || f.startsWith('.')) continue;
+      if (f === '[lang]') { // bố cục /da-ngon-ngu dùng chung tham số [lang]: bung theo các thứ tiếng ngoại khai ở src/i18n/cau-hinh.ts
+        for (const ma of maNgoai()) {
+          const duongNgoai = (urlPath + `/${ma}`) || '/';
+          if (['page.tsx', 'page.js', 'page.jsx'].some(pf => existsSync(join(p, pf)))) routes.add(duongNgoai);
+          walk(p, urlPath + `/${ma}`);
+        }
+        continue;
+      }
       if (f.includes('[')) continue; // route động không có slug mẫu — bỏ qua, kiểm tay
       const seg = f.startsWith('(') && f.endsWith(')') ? '' : `/${f}`; // route group không sinh segment URL
       const nextPath = (urlPath + seg) || '/';
