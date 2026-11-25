@@ -22,7 +22,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
     <div
       style={{
         display: "grid",
-        gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))",
+        gridTemplateColumns: "repeat(auto-fit,minmax(min(300px,100%), 1fr))",
         gap: 16,
       }}
     >
