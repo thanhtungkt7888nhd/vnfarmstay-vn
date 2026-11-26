@@ -169,6 +169,30 @@ details > summary {
   text-align: start;
 }
 
+/* Số chương Bodoni nền (v2): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
+   Trang trí thuần CSS: pseudo-element không có chữ thay thế, không bắt chuột, không tải thêm tệp. */
+.so-nen {
+  position: relative;
+  overflow-x: clip;
+}
+.so-nen::before {
+  content: attr(data-so) / "";
+  position: absolute;
+  top: 0.06em;
+  right: max(3vw, 16px);
+  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(88px, 12vw, 160px);
+  line-height: 1;
+  color: var(--gold);
+  opacity: 0.09;
+  pointer-events: none;
+  user-select: none;
+}
+.so-nen > * {
+  position: relative;
+}
+
 /* Kicker / label / tag trên heading */
 .kicker {
   font-family: var(--font-body), "DM Sans", sans-serif;

@@ -14,6 +14,8 @@ import { VUNG } from "./data";
 export function KhamPhaTheoVung() {
   return (
     <section
+      className="so-nen"
+      data-so="02"
       aria-labelledby="kham-pha-vung-heading"
       style={{
         background: "var(--bg-deep)",

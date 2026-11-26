@@ -321,7 +321,8 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           nói ở đây chứ không đợi họ bấm sang /ve-chung-toi. ── */}
       <section
         aria-label="Lẽ sống của vnfarmstay.vn"
-        className="fx-curtain-up"
+        data-so="01"
+        className="fx-curtain-up so-nen"
         style={{
           background: "var(--bg-deep)",
           padding: "84px 24px",
@@ -449,6 +450,8 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           lời bằng chữ trên trang. Nội dung lấy từ `SITE_BOUNDARY` — cùng một nguồn
           sự thật với schema và meta description, nên không thể lệch nhau. ── */}
       <section
+        className="so-nen"
+        data-so="06"
         aria-labelledby="ranh-gioi-heading"
         style={{
           background: "var(--bg-main)",

@@ -41,6 +41,8 @@ export function KhoiTrangChu() {
     <>
       {/* ── 1. Đi theo mùa ── */}
       <section
+        className="so-nen"
+        data-so="03"
         aria-labelledby="lich-mua-heading"
         style={{
           background: "var(--bg-main)",
@@ -153,6 +155,8 @@ export function KhoiTrangChu() {
 
       {/* ── 2. Một hành trình không chỉ có một điểm dừng ── */}
       <section
+        className="so-nen"
+        data-so="04"
         aria-labelledby="hanh-trinh-heading"
         style={{
           background: "var(--bg-deep)",
@@ -282,6 +286,8 @@ export function KhoiTrangChu() {
 
       {/* ── 3. Dành cho chủ farmstay ── */}
       <section
+        className="so-nen"
+        data-so="05"
         aria-labelledby="chu-farm-heading"
         style={{ background: "var(--bg-main)", padding: "80px 24px" }}
       >
