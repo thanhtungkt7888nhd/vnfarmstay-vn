@@ -204,6 +204,7 @@ export function KhoiTrangChu() {
               <li key={v.slug}>
                 <a
                   href={`/tuyen/${v.slug}`}
+                  className="the-hover"
                   style={{
                     display: "flex",
                     gap: 16,

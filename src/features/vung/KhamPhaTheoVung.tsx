@@ -64,6 +64,7 @@ export function KhamPhaTheoVung() {
             <a
               key={v.slug}
               href={`/vung/${v.slug}`}
+              className="the-hover"
               style={{
                 display: "block",
                 background: "var(--bg-card)",

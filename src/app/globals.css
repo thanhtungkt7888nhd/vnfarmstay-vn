@@ -169,7 +169,7 @@ details > summary {
   text-align: start;
 }
 
-/* Số chương Bodoni nền (v3): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
+/* Số chương Bodoni nền (v5): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
    Trang trí thuần CSS: pseudo-element không có chữ thay thế, không bắt chuột, không tải thêm tệp. */
 .so-nen {
   position: relative;
@@ -191,6 +191,28 @@ details > summary {
 }
 .so-nen > * {
   position: relative;
+}
+
+/* Thẻ liên kết (vùng, tuyến): phản hồi rê/nhấn bằng token DNA, chỉ transform + màu, tôn trọng giảm chuyển động.
+   !important chỉ để thắng style nội tuyến của nền và viền. */
+.the-hover {
+  transition:
+    transform var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
+}
+.the-hover:hover {
+  border-color: var(--gold-border) !important;
+  background: var(--bg-card-hover) !important;
+  transform: translateY(-2px);
+}
+.the-hover:active {
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .the-hover:hover {
+    transform: none;
+  }
 }
 
 /* Kicker / label / tag trên heading */
