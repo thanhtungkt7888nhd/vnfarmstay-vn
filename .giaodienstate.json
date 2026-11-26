@@ -45,19 +45,82 @@
     "scroll-entry mọi phần tử"
    ]
   },
-  "tongCoHoi": null
+  "tongCoHoi": null,
+  "tasteBienThe": [
+   {
+    "kinh": "high-end-visual-design",
+    "kyThuat": "phản hồi nhấn/rê vật lý (nâng 2px, nhấn về 0)",
+    "loai": 8,
+    "khuc": "thẻ vùng + thẻ tuyến trang chủ"
+   }
+  ],
+  "ghiChu": "Không chốt tongCoHoi: B0b đọc kho chưa đủ 5 nguồn trong đợt này (xem báo cáo, mục Còn hở)."
  },
  "vongLap": [
   {
    "vong": 1,
    "muc": "1-dung-chuan",
-   "soLechVa": 3,
+   "soLechVa": 5,
    "chinh": [
-    "lưới minmax(340px)→min(…,100%): hết tràn ngang 320px (364→320) trên 7 trang",
-    "lưới benefits 4 thẻ 3 cột→2×2 (thẻ lẻ hết)",
-    "số chương Bodoni mờ 01-06 (mood board DNA bị mất)"
+    "lưới minmax co theo khung: tràn ngang 320px 364→320",
+    "lưới 4 thẻ → 2×2",
+    "số chương Bodoni 01-06 (mood board)",
+    "sàn chữ 13px 92 chỗ + đoạn văn 1rem 43 chỗ"
+   ]
+  },
+  {
+   "vong": 2,
+   "muc": "2-deu-khap",
+   "soLechVa": 1,
+   "chinh": [
+    "nhịp khoảng trắng mua/tuyen/kham-pha-tiep về thang 8px: cx.4 11→3"
+   ]
+  },
+  {
+   "vong": 3,
+   "muc": "3-trang-thai-bien",
+   "soLechVa": 1,
+   "chinh": [
+    "12 thẻ liên kết có trạng thái rê/nhấn (the-hover)",
+    "đo cx.13 PASS mọi trang mọi khổ"
+   ]
+  },
+  {
+   "vong": 4,
+   "muc": "4-lam-giau",
+   "soLechVa": 0,
+   "chinh": [
+    "tiêu thụ kho gộp vào vòng 1 và 3 (số nền, the-hover); mật độ hiệu ứng là số khảo sát → /lam-giau-hieu-ung"
+   ]
+  },
+  {
+   "vong": 5,
+   "muc": "5-dinh-hoi-quy",
+   "soLechVa": 0,
+   "chinh": [
+    "build 0 lỗi, tsc 0 lỗi",
+    "soi khung 22 route: CHẶN 15→3 (3 báo oan)",
+    "không tụt SEO 12 cổng 11/1/0",
+    "không cổng sec/seo/aeo/geo xấu đi"
    ]
   }
  ],
- "conSot": []
+ "conSot": [
+  "hex nền hero lệch hue (Ông duyệt bảng màu)",
+  "/chu-farmstay lệch phải 80/259px",
+  "orphan + measure → /chu-va-nhip-doc"
+ ],
+ "ketThuc": {
+  "ngay": "20261126",
+  "nhanh": "giao-dien/20261125",
+  "commit": "3a0f912",
+  "bao": "CHƯA lên bản thật",
+  "checkLuat": "97 PASS · 44 WARN · 1 FAIL (nền 97/43/2)",
+  "diemBoCuc": "89.3→90.7",
+  "thieu": [
+   "bài viết thật chưa soi bằng mắt",
+   "loại 10 chưa lượt 2",
+   "do-can-anh chưa chạy lại sau vòng 3"
+  ]
+ }
 }
