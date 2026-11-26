@@ -154,7 +154,7 @@ export default async function TuyenPage({ params }: Props) {
               color: "var(--text-muted)",
               lineHeight: 1.9,
               fontSize: "1.02rem",
-              marginBottom: 34,
+              marginBottom: 32,
             }}
           >
             {tuyen.moDau}
@@ -165,7 +165,7 @@ export default async function TuyenPage({ params }: Props) {
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))",
               gap: 16,
-              marginBottom: 44,
+              marginBottom: 48,
             }}
           >
             <section

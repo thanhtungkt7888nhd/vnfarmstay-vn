@@ -136,7 +136,7 @@ export default async function MuaPage({ params }: Props) {
               color: "var(--text-muted)",
               lineHeight: 1.9,
               fontSize: "1.02rem",
-              marginBottom: 34,
+              marginBottom: 32,
             }}
           >
             {mua.moDau}
@@ -147,8 +147,8 @@ export default async function MuaPage({ params }: Props) {
               background: "var(--bg-card)",
               border: "1px solid var(--gold-border)",
               borderRadius: "var(--radius-lg)",
-              padding: "26px 24px",
-              marginBottom: 44,
+              padding: "24px 24px",
+              marginBottom: 48,
             }}
           >
             <h2

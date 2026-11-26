@@ -34,7 +34,7 @@ export function KhamPhaTiep({
     <section
       aria-labelledby="kham-pha-tiep"
       style={{
-        marginTop: 56,
+        marginTop: 48,
         paddingTop: 40,
         borderTop: "1px solid var(--border)",
       }}
@@ -56,7 +56,7 @@ export function KhamPhaTiep({
           style={{
             color: "var(--text-dim)",
             lineHeight: 1.8,
-            marginBottom: 22,
+            marginBottom: 24,
             maxWidth: 640,
           }}
         >
