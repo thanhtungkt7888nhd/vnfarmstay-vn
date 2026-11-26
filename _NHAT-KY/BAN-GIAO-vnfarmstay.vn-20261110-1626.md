@@ -1,6 +1,6 @@
 # BÀN GIAO — vnfarmstay.vn — 2026-11-10 16:26
 
-TRẠNG THÁI: CHỜ
+TRẠNG THÁI: XONG 2026-11-15
 Phiên tạo: 7075bf6f-c6bd-4db7-83cc-5164771aecfb
 
 ## MỤC TIÊU
