@@ -278,7 +278,7 @@ export default async function VungPage({ params }: Props) {
                 >
                   <dt
                     style={{
-                      fontSize: "0.7rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.14em",
                       textTransform: "uppercase",
@@ -432,7 +432,7 @@ export default async function VungPage({ params }: Props) {
             <p
               style={{
                 color: "var(--text-dim)",
-                fontSize: "0.9rem",
+                fontSize: "1rem",
                 marginBottom: 18,
               }}
             >
@@ -496,7 +496,7 @@ export default async function VungPage({ params }: Props) {
               style={{
                 marginTop: 28,
                 color: "var(--text-dim)",
-                fontSize: "0.88rem",
+                fontSize: "1rem",
               }}
             >
               Nội dung vùng rà soát lần cuối 19/08/2026. Lịch mùa là nhịp chung

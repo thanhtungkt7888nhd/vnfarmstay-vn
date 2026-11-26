@@ -194,7 +194,7 @@ export default function LienHePage() {
                 color: "var(--text-dim)",
                 lineHeight: 1.8,
                 marginBottom: 14,
-                fontSize: "0.95rem",
+                fontSize: "1rem",
               }}
             >
               Đây là những tổ chức riêng biệt, mỗi nơi một vai trò — không phải

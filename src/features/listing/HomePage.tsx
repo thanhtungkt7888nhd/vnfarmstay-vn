@@ -125,7 +125,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
         </p>
         <p
           style={{
-            fontSize: "0.95rem",
+            fontSize: "1rem",
             color: "var(--text-dim)",
             maxWidth: 640,
             margin: "0 auto 32px",
@@ -257,7 +257,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           <div style={{ maxWidth: 580, margin: "0 auto 60px" }}>
             <p
               style={{
-                fontSize: "0.95rem",
+                fontSize: "1rem",
                 color: "var(--text-muted)",
                 lineHeight: 1.75,
               }}
@@ -396,7 +396,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           >
             <div
               style={{
-                fontSize: "0.72rem",
+                fontSize: "0.8125rem",
                 fontWeight: 700,
                 letterSpacing: "0.15em",
                 textTransform: "uppercase",
@@ -497,7 +497,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               >
                 <dt
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.8125rem",
                     fontWeight: 700,
                     letterSpacing: "0.14em",
                     textTransform: "uppercase",
@@ -557,7 +557,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                     activeChip === chip.value
                       ? "var(--bg-deep)"
                       : "var(--text-muted)",
-                  fontSize: "0.8rem",
+                  fontSize: "0.8125rem",
                   fontWeight: activeChip === chip.value ? 700 : 400,
                   cursor: "pointer",
                   whiteSpace: "nowrap",
@@ -605,7 +605,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                         region === r.value
                           ? "var(--gold)"
                           : "var(--text-muted)",
-                      fontSize: "0.8rem",
+                      fontSize: "0.8125rem",
                       fontWeight: region === r.value ? 600 : 400,
                       cursor: "pointer",
                       transition: "var(--transition)",

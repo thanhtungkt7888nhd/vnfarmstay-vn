@@ -96,7 +96,7 @@ export function Footer() {
             borderRadius: 20,
             border: "1px solid var(--gold-border)",
             color: "var(--gold)",
-            fontSize: "0.8rem",
+            fontSize: "0.8125rem",
             fontWeight: 600,
             transition: "var(--transition)",
           }}
@@ -178,7 +178,7 @@ export function Footer() {
         </div>
 
         <div
-          className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 pt-6 text-xs md:flex-row"
+          className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 pt-6 text-[0.8125rem] md:flex-row"
           style={{
             borderTop: "1px solid var(--border)",
             color: "var(--text-dim)",

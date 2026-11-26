@@ -123,7 +123,7 @@ export function Navbar() {
               padding: "7px 18px",
               borderRadius: "20px",
               border: "1px solid rgba(212,168,83,0.45)",
-              fontSize: "0.8rem",
+              fontSize: "0.8125rem",
               fontWeight: 600,
               color: "var(--gold)",
               transition: "var(--transition)",
@@ -140,7 +140,7 @@ export function Navbar() {
               borderRadius: "20px",
               background: "var(--gold)",
               color: "var(--bg-deep)",
-              fontSize: "0.8rem",
+              fontSize: "0.8125rem",
               fontWeight: 700,
               transition: "var(--transition)",
             }}

@@ -117,7 +117,7 @@ export default function ChinhSachBaoMatPage() {
           >
             Chính sách <em style={{ color: "var(--gold)" }}>bảo mật</em>
           </h1>
-          <p style={{ color: "var(--text-dim)", fontSize: "0.88rem" }}>
+          <p style={{ color: "var(--text-dim)", fontSize: "1rem" }}>
             Cập nhật lần cuối: 29/04/2026
           </p>
         </section>

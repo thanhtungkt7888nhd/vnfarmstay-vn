@@ -53,7 +53,7 @@ export function NutBaoSai({ farmSlug }: Props) {
       <p
         role="status"
         style={{
-          fontSize: "0.8rem",
+          fontSize: "0.8125rem",
           color: "var(--gold)",
           lineHeight: 1.65,
           marginTop: 10,
@@ -78,7 +78,7 @@ export function NutBaoSai({ farmSlug }: Props) {
           background: "none",
           border: "none",
           color: "var(--gold)",
-          fontSize: "0.78rem",
+          fontSize: "0.8125rem",
           fontFamily: "inherit",
           cursor: "pointer",
           textAlign: "left",
@@ -97,7 +97,7 @@ export function NutBaoSai({ farmSlug }: Props) {
         htmlFor="saiChoNao"
         style={{
           display: "block",
-          fontSize: "0.78rem",
+          fontSize: "0.8125rem",
           fontWeight: 600,
           color: "var(--text-primary)",
           marginBottom: 6,
@@ -129,7 +129,7 @@ export function NutBaoSai({ farmSlug }: Props) {
         htmlFor="lienHeNguoiBao"
         style={{
           display: "block",
-          fontSize: "0.75rem",
+          fontSize: "0.8125rem",
           color: "var(--text-dim)",
           margin: "10px 0 6px",
         }}
@@ -155,7 +155,7 @@ export function NutBaoSai({ farmSlug }: Props) {
         <p
           role="alert"
           style={{
-            fontSize: "0.78rem",
+            fontSize: "0.8125rem",
             color: "var(--gold-light)",
             lineHeight: 1.6,
             marginTop: 10,

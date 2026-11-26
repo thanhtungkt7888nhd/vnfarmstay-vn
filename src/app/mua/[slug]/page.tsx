@@ -220,7 +220,7 @@ export default async function MuaPage({ params }: Props) {
                   <span
                     style={{
                       display: "block",
-                      fontSize: "0.78rem",
+                      fontSize: "0.8125rem",
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
                       color: "var(--gold)",

@@ -448,7 +448,7 @@ export default function VeChungToiPage() {
                   <p
                     style={{
                       color: "var(--text-muted)",
-                      fontSize: "0.91rem",
+                      fontSize: "1rem",
                       lineHeight: 1.75,
                     }}
                   >
@@ -1093,7 +1093,7 @@ export default function VeChungToiPage() {
                   <div
                     style={{
                       color: "var(--text-muted)",
-                      fontSize: "0.8rem",
+                      fontSize: "0.8125rem",
                       lineHeight: 1.55,
                     }}
                   >
@@ -1144,7 +1144,7 @@ export default function VeChungToiPage() {
                   >
                     <span
                       style={{
-                        fontSize: "0.72rem",
+                        fontSize: "0.8125rem",
                         fontWeight: 700,
                         letterSpacing: "0.14em",
                         textTransform: "uppercase",
@@ -1156,7 +1156,7 @@ export default function VeChungToiPage() {
                     {g.dangO && (
                       <span
                         style={{
-                          fontSize: "0.68rem",
+                          fontSize: "0.8125rem",
                           fontWeight: 700,
                           color: "var(--bg-deep)",
                           background: "var(--gold)",

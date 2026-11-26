@@ -47,7 +47,7 @@ export function FarmstayCard({ farmstay }: Props) {
             left: 12,
             padding: "3px 8px",
             borderRadius: 4,
-            fontSize: "0.72rem",
+            fontSize: "0.8125rem",
             fontWeight: 700,
             letterSpacing: "0.05em",
             background: "oklch(0.18 0.12 75 / 0.9)",
@@ -63,7 +63,7 @@ export function FarmstayCard({ farmstay }: Props) {
             position: "absolute",
             bottom: 10,
             right: 14,
-            fontSize: "0.72rem",
+            fontSize: "0.8125rem",
             fontWeight: 600,
             letterSpacing: "0.03em",
             color: "rgba(255,255,255,0.85)",
@@ -77,7 +77,7 @@ export function FarmstayCard({ farmstay }: Props) {
       <div style={{ padding: "16px 18px" }}>
         <div
           style={{
-            fontSize: "0.72rem",
+            fontSize: "0.8125rem",
             color: "var(--text-dim)",
             marginBottom: 4,
           }}
@@ -113,7 +113,7 @@ export function FarmstayCard({ farmstay }: Props) {
                 borderRadius: 20,
                 background: "var(--gold-dim)",
                 border: "1px solid var(--gold-border)",
-                fontSize: "0.72rem",
+                fontSize: "0.8125rem",
                 color: "var(--text-muted)",
               }}
             >
@@ -125,7 +125,7 @@ export function FarmstayCard({ farmstay }: Props) {
         {/* Số kênh liên hệ — dữ kiện thật, thay chỗ giá/đêm cũ */}
         <div
           style={{
-            fontSize: "0.72rem",
+            fontSize: "0.8125rem",
             color: "var(--text-dim)",
           }}
         >
@@ -137,7 +137,7 @@ export function FarmstayCard({ farmstay }: Props) {
             marginTop: 12,
             paddingTop: 12,
             borderTop: "1px solid var(--border)",
-            fontSize: "0.8rem",
+            fontSize: "0.8125rem",
             color: "var(--gold)",
             fontWeight: 600,
             letterSpacing: "0.02em",

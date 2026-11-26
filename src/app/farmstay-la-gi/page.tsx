@@ -414,7 +414,7 @@ export default function FarmstayLaGiPage() {
                   </h3>
                   <div
                     style={{
-                      fontSize: "0.72rem",
+                      fontSize: "0.8125rem",
                       letterSpacing: "0.06em",
                       textTransform: "uppercase",
                       color: "var(--gold)",

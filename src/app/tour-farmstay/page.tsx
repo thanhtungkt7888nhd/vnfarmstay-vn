@@ -156,7 +156,7 @@ export default function TourFarmstayPage() {
                 >
                   <div
                     style={{
-                      fontSize: "0.76rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
@@ -268,7 +268,7 @@ export default function TourFarmstayPage() {
                   </h3>
                   <div
                     style={{
-                      fontSize: "0.8rem",
+                      fontSize: "0.8125rem",
                       letterSpacing: "0.05em",
                       textTransform: "uppercase",
                       color: "var(--gold)",
@@ -295,7 +295,7 @@ export default function TourFarmstayPage() {
                     <div>
                       <dt
                         style={{
-                          fontSize: "0.72rem",
+                          fontSize: "0.8125rem",
                           letterSpacing: "0.08em",
                           textTransform: "uppercase",
                           color: "var(--text-dim)",
@@ -318,7 +318,7 @@ export default function TourFarmstayPage() {
                     <div>
                       <dt
                         style={{
-                          fontSize: "0.72rem",
+                          fontSize: "0.8125rem",
                           letterSpacing: "0.08em",
                           textTransform: "uppercase",
                           color: "var(--text-dim)",
@@ -348,7 +348,7 @@ export default function TourFarmstayPage() {
                   >
                     <div
                       style={{
-                        fontSize: "0.72rem",
+                        fontSize: "0.8125rem",
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",
                         color: "var(--text-dim)",
@@ -374,7 +374,7 @@ export default function TourFarmstayPage() {
                             borderRadius: 20,
                             background: "var(--gold-dim)",
                             border: "1px solid var(--gold-border)",
-                            fontSize: "0.76rem",
+                            fontSize: "0.8125rem",
                             color: "var(--text-muted)",
                           }}
                         >

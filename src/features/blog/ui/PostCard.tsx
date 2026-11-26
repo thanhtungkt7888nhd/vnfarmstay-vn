@@ -70,7 +70,7 @@ export function PostCard({ post, categoryLabel }: PostCardProps) {
             <span
               style={{
                 color: "var(--text-dim)",
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 600,
                 letterSpacing: "0.04em",
               }}
@@ -90,7 +90,7 @@ export function PostCard({ post, categoryLabel }: PostCardProps) {
               display: "inline-block",
               background: "rgba(196,160,70,0.12)",
               color: "var(--gold)",
-              fontSize: "0.72rem",
+              fontSize: "0.8125rem",
               fontWeight: 700,
               letterSpacing: "0.08em",
               padding: "3px 10px",
@@ -141,7 +141,7 @@ export function PostCard({ post, categoryLabel }: PostCardProps) {
             alignItems: "center",
             gap: 12,
             color: "var(--text-dim)",
-            fontSize: "0.8rem",
+            fontSize: "0.8125rem",
           }}
         >
           {publishDate && <span>{publishDate}</span>}

@@ -283,7 +283,7 @@ export default function ChuFarmstayPage() {
                 background: "rgba(212,168,83,0.15)",
                 border: "1px solid var(--gold-border)",
                 color: "var(--gold)",
-                fontSize: "0.72rem",
+                fontSize: "0.8125rem",
                 fontWeight: 700,
                 letterSpacing: "0.12em",
                 padding: "5px 16px",
@@ -624,7 +624,7 @@ export default function ChuFarmstayPage() {
                     <div>
                       <div
                         style={{
-                          fontSize: "0.72rem",
+                          fontSize: "0.8125rem",
                           letterSpacing: "0.08em",
                           textTransform: "uppercase",
                           color: "var(--text-dim)",
@@ -637,7 +637,7 @@ export default function ChuFarmstayPage() {
                       <p
                         style={{
                           color: "var(--text-muted)",
-                          fontSize: "0.87rem",
+                          fontSize: "1rem",
                           lineHeight: 1.65,
                         }}
                       >
@@ -647,7 +647,7 @@ export default function ChuFarmstayPage() {
                     <div>
                       <div
                         style={{
-                          fontSize: "0.72rem",
+                          fontSize: "0.8125rem",
                           letterSpacing: "0.08em",
                           textTransform: "uppercase",
                           color: "var(--text-dim)",
@@ -660,7 +660,7 @@ export default function ChuFarmstayPage() {
                       <p
                         style={{
                           color: "var(--text-muted)",
-                          fontSize: "0.87rem",
+                          fontSize: "1rem",
                           lineHeight: 1.65,
                         }}
                       >
@@ -728,7 +728,7 @@ export default function ChuFarmstayPage() {
                   <p
                     style={{
                       color: "var(--text-muted)",
-                      fontSize: "0.89rem",
+                      fontSize: "1rem",
                       lineHeight: 1.72,
                     }}
                   >
@@ -807,7 +807,7 @@ export default function ChuFarmstayPage() {
                   <p
                     style={{
                       color: "var(--text-muted)",
-                      fontSize: "0.89rem",
+                      fontSize: "1rem",
                       lineHeight: 1.72,
                     }}
                   >
@@ -907,7 +907,7 @@ export default function ChuFarmstayPage() {
                 >
                   <span
                     style={{
-                      fontSize: "0.72rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.14em",
                       textTransform: "uppercase",
@@ -1061,7 +1061,7 @@ export default function ChuFarmstayPage() {
           >
             <p
               style={{
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 700,
                 letterSpacing: "0.12em",
                 color: "var(--gold)",

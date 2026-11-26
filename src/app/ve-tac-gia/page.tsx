@@ -198,7 +198,7 @@ export default function VeTacGiaPage() {
                   rel="noopener noreferrer"
                   style={{
                     color: "var(--text-dim)",
-                    fontSize: "0.8rem",
+                    fontSize: "0.8125rem",
                     textDecoration: "underline",
                     textUnderlineOffset: 3,
                   }}
@@ -262,7 +262,7 @@ export default function VeTacGiaPage() {
                     background: "rgba(212,168,83,0.1)",
                     border: "1px solid var(--gold-border)",
                     color: "var(--gold)",
-                    fontSize: "0.8rem",
+                    fontSize: "0.8125rem",
                     fontWeight: 600,
                     padding: "5px 14px",
                     borderRadius: 20,

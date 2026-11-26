@@ -174,7 +174,7 @@ export default function ChinhSachBienTapPage() {
             style={{
               marginTop: 32,
               color: "var(--text-dim)",
-              fontSize: "0.9rem",
+              fontSize: "1rem",
             }}
           >
             Cập nhật lần cuối: 19/08/2026.{" "}

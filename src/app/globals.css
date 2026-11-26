@@ -169,7 +169,7 @@ details > summary {
   text-align: start;
 }
 
-/* Số chương Bodoni nền (v2): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
+/* Số chương Bodoni nền (v3): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
    Trang trí thuần CSS: pseudo-element không có chữ thay thế, không bắt chuột, không tải thêm tệp. */
 .so-nen {
   position: relative;
@@ -196,7 +196,7 @@ details > summary {
 /* Kicker / label / tag trên heading */
 .kicker {
   font-family: var(--font-body), "DM Sans", sans-serif;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -210,7 +210,7 @@ details > summary {
   border: 1px solid var(--gold-border);
   border-radius: 2px;
   font-family: var(--font-body), "DM Sans", sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -530,7 +530,7 @@ h2.shine {
 .section-kicker {
   display: block;
   font-family: var(--font-body), "DM Sans", sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -928,7 +928,7 @@ header button[aria-expanded] {
 }
 .kt-sosanh th {
   color: var(--gold);
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   font-weight: 700;

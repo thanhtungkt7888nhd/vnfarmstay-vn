@@ -143,7 +143,7 @@ export default function Error({ error, reset }: ErrorProps) {
         <p
           style={{
             marginTop: 48,
-            fontSize: "0.8rem",
+            fontSize: "0.8125rem",
             color: "var(--text-dim)",
             opacity: 0.6,
           }}

@@ -112,7 +112,7 @@ export default function NguoiKienTaoPage() {
           <p
             style={{
               color: "var(--text-dim)",
-              fontSize: "0.92rem",
+              fontSize: "1rem",
               lineHeight: 1.75,
               marginBottom: 40,
             }}
@@ -189,7 +189,7 @@ export default function NguoiKienTaoPage() {
                   </p>
                   <p
                     style={{
-                      fontSize: "0.97rem",
+                      fontSize: "1rem",
                       color: "var(--text-primary)",
                       lineHeight: 1.7,
                       margin: "0 0 10px",
@@ -199,7 +199,7 @@ export default function NguoiKienTaoPage() {
                   </p>
                   <p
                     style={{
-                      fontSize: "0.94rem",
+                      fontSize: "1rem",
                       color: "var(--text-muted)",
                       lineHeight: 1.7,
                       margin: 0,
@@ -264,7 +264,7 @@ export default function NguoiKienTaoPage() {
             >
               <h2
                 style={{
-                  fontSize: "0.74rem",
+                  fontSize: "0.8125rem",
                   fontWeight: 700,
                   letterSpacing: "0.14em",
                   textTransform: "uppercase",
@@ -332,7 +332,7 @@ export default function NguoiKienTaoPage() {
                   </p>
                   <p
                     style={{
-                      fontSize: "0.97rem",
+                      fontSize: "1rem",
                       color: "var(--text-primary)",
                       lineHeight: 1.7,
                       margin: "0 0 10px",
@@ -342,7 +342,7 @@ export default function NguoiKienTaoPage() {
                   </p>
                   <p
                     style={{
-                      fontSize: "0.94rem",
+                      fontSize: "1rem",
                       color: "var(--text-muted)",
                       lineHeight: 1.7,
                       margin: 0,
@@ -393,7 +393,7 @@ export default function NguoiKienTaoPage() {
           <p
             style={{
               color: "var(--text-dim)",
-              fontSize: "0.95rem",
+              fontSize: "1rem",
               lineHeight: 1.75,
               marginTop: 40,
               paddingTop: 24,

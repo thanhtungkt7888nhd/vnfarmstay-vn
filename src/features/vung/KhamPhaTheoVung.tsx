@@ -90,7 +90,7 @@ export function KhamPhaTheoVung() {
               <span
                 style={{
                   display: "block",
-                  fontSize: "0.74rem",
+                  fontSize: "0.8125rem",
                   letterSpacing: "0.05em",
                   textTransform: "uppercase",
                   color: "var(--gold)",
@@ -104,7 +104,7 @@ export function KhamPhaTheoVung() {
                 style={{
                   display: "block",
                   color: "var(--text-muted)",
-                  fontSize: "0.92rem",
+                  fontSize: "1rem",
                   lineHeight: 1.75,
                   marginBottom: 12,
                 }}

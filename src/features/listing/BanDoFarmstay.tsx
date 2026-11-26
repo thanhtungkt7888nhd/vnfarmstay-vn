@@ -85,7 +85,7 @@ export function BanDoFarmstay({ farmstays, tieuDe, moTa }: Props) {
         <p
           style={{
             color: "var(--text-dim)",
-            fontSize: "0.9rem",
+            fontSize: "1rem",
             lineHeight: 1.65,
             marginBottom: 16,
           }}

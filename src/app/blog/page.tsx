@@ -116,7 +116,7 @@ export default async function BlogPage() {
           >
             <span
               style={{
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 color: "var(--text-dim)",
                 marginRight: 4,
               }}
@@ -139,7 +139,7 @@ export default async function BlogPage() {
                     background: "var(--bg-main)",
                     border: "1px solid var(--border)",
                     color: "var(--text-muted)",
-                    fontSize: "0.8rem",
+                    fontSize: "0.8125rem",
                     padding: "4px 14px",
                     borderRadius: 20,
                     textDecoration: "none",

@@ -50,7 +50,7 @@ const O_NHAN: React.CSSProperties = {
 
 const GOI_Y: React.CSSProperties = {
   display: "block",
-  fontSize: "0.78rem",
+  fontSize: "0.8125rem",
   color: "var(--text-dim)",
   lineHeight: 1.55,
   marginTop: 4,
@@ -150,7 +150,7 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
           style={{
             color: "var(--text-dim)",
             lineHeight: 1.75,
-            fontSize: "0.9rem",
+            fontSize: "1rem",
             marginTop: 14,
           }}
         >
@@ -182,7 +182,7 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
               fontWeight: 700,
               color: "var(--text-primary)",
               marginBottom: 6,
-              fontSize: "0.9rem",
+              fontSize: "1rem",
             }}
           >
             Chưa gửi được — xin xem lại:
@@ -353,7 +353,7 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
         </legend>
         <p
           style={{
-            fontSize: "0.85rem",
+            fontSize: "1rem",
             color: "var(--text-dim)",
             lineHeight: 1.6,
             marginBottom: 16,
@@ -511,7 +511,7 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
         </label>
         <p
           style={{
-            fontSize: "0.8rem",
+            fontSize: "0.8125rem",
             color: "var(--text-dim)",
             lineHeight: 1.65,
             marginTop: 14,
@@ -553,7 +553,7 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
       </button>
       <p
         style={{
-          fontSize: "0.78rem",
+          fontSize: "0.8125rem",
           color: "var(--text-dim)",
           textAlign: "center",
           marginTop: 12,

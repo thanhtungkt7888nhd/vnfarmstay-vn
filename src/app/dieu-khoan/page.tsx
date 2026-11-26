@@ -104,7 +104,7 @@ export default function DieuKhoanPage() {
           >
             Điều khoản <em style={{ color: "var(--gold)" }}>sử dụng</em>
           </h1>
-          <p style={{ color: "var(--text-dim)", fontSize: "0.88rem" }}>
+          <p style={{ color: "var(--text-dim)", fontSize: "1rem" }}>
             Cập nhật lần cuối: 29/04/2026
           </p>
         </section>

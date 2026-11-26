@@ -94,7 +94,7 @@ export function FarmstayMap({ farmstays }: Props) {
           .addTo(mapInstanceRef.current!)
           .bindPopup(
             `<strong style="font-size:0.9rem">${thoatHtml(f.ten)}</strong>` +
-              `<br/><span style="font-size:0.78rem">${thoatHtml(tenVung)}</span>` +
+              `<br/><span style="font-size:0.8125rem">${thoatHtml(tenVung)}</span>` +
               `<br/><a href="/farmstay/${encodeURIComponent(f.slug)}">Xem hồ sơ farm →</a>`,
             { maxWidth: 220 }
           );

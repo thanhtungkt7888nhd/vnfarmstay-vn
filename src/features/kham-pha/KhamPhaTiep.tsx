@@ -85,7 +85,7 @@ export function KhamPhaTiep({
           >
             <span
               style={{
-                fontSize: "0.68rem",
+                fontSize: "0.8125rem",
                 fontWeight: 700,
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",

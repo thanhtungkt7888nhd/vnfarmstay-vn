@@ -29,7 +29,7 @@ export function BreadcrumbNav({ items }: BreadcrumbNavProps) {
         href="/"
         style={{
           color: "var(--text-dim)",
-          fontSize: "0.8rem",
+          fontSize: "0.8125rem",
           textDecoration: "none",
         }}
       >
@@ -40,14 +40,14 @@ export function BreadcrumbNav({ items }: BreadcrumbNavProps) {
           key={item.href}
           style={{ display: "flex", alignItems: "center", gap: 4 }}
         >
-          <span style={{ color: "var(--text-dim)", fontSize: "0.8rem" }}>
+          <span style={{ color: "var(--text-dim)", fontSize: "0.8125rem" }}>
             ›
           </span>
           <a
             href={item.href}
             style={{
               color: "var(--text-dim)",
-              fontSize: "0.8rem",
+              fontSize: "0.8125rem",
               textDecoration: "none",
             }}
           >

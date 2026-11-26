@@ -163,7 +163,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
               </h1>
               <p
                 style={{
-                  fontSize: "0.92rem",
+                  fontSize: "1rem",
                   fontWeight: 600,
                   color: "var(--gold)",
                   margin: 0,
@@ -194,7 +194,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
                 border: "1px solid var(--gold-border)",
                 borderRadius: "var(--radius-sm)",
                 padding: "12px 16px",
-                fontSize: "0.88rem",
+                fontSize: "1rem",
                 color: "var(--text-muted)",
                 lineHeight: 1.7,
                 margin: "0 0 20px",
@@ -226,7 +226,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
             <p
               style={{
                 marginTop: 10,
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 color: "var(--text-dim)",
                 fontStyle: "italic",
               }}
@@ -286,7 +286,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
             <p
               style={{
                 marginTop: 14,
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 color: "var(--text-dim)",
                 fontStyle: "italic",
               }}
@@ -315,7 +315,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
               <p
                 style={{
                   marginTop: 12,
-                  fontSize: "0.8rem",
+                  fontSize: "0.8125rem",
                   color: "var(--text-dim)",
                   fontStyle: "italic",
                 }}
@@ -372,7 +372,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
               <p
                 style={{
                   marginTop: 16,
-                  fontSize: "0.92rem",
+                  fontSize: "1rem",
                   color: "var(--text-dim)",
                   lineHeight: 1.7,
                 }}
@@ -397,7 +397,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
             <p
               style={{
                 color: "var(--text-dim)",
-                fontSize: "0.92rem",
+                fontSize: "1rem",
                 lineHeight: 1.7,
                 marginBottom: 16,
               }}
@@ -420,7 +420,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
                 background: "var(--gold)",
                 color: "var(--bg-deep)",
                 fontWeight: 700,
-                fontSize: "0.92rem",
+                fontSize: "1rem",
                 textDecoration: "none",
                 letterSpacing: "0.02em",
               }}
@@ -434,7 +434,7 @@ export default async function HoSoNguoiKienTao({ params }: Props) {
               marginTop: 40,
               paddingTop: 20,
               borderTop: "1px solid var(--border)",
-              fontSize: "0.9rem",
+              fontSize: "1rem",
               color: "var(--text-dim)",
             }}
           >

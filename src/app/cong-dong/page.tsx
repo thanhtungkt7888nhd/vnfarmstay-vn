@@ -181,7 +181,7 @@ export default function CongDongPage() {
             <p
               style={{
                 color: "var(--text-dim)",
-                fontSize: "0.92rem",
+                fontSize: "1rem",
                 lineHeight: 1.75,
                 marginBottom: 40,
               }}
@@ -210,7 +210,7 @@ export default function CongDongPage() {
                 <p
                   style={{
                     color: "var(--text-muted)",
-                    fontSize: "0.95rem",
+                    fontSize: "1rem",
                     lineHeight: 1.75,
                     marginBottom: 20,
                   }}
@@ -264,7 +264,7 @@ export default function CongDongPage() {
                         {/* Nói thẳng quan hệ — Điều II, trung thực về trạng thái */}
                         <span
                           style={{
-                            fontSize: "0.74rem",
+                            fontSize: "0.8125rem",
                             fontWeight: 600,
                             letterSpacing: "0.04em",
                             textTransform: "uppercase",
@@ -281,7 +281,7 @@ export default function CongDongPage() {
                       <p
                         style={{
                           color: "var(--text-muted)",
-                          fontSize: "0.94rem",
+                          fontSize: "1rem",
                           lineHeight: 1.7,
                           margin: "0 0 8px",
                         }}
@@ -291,7 +291,7 @@ export default function CongDongPage() {
                       <p
                         style={{
                           color: "var(--text-dim)",
-                          fontSize: "0.92rem",
+                          fontSize: "1rem",
                           lineHeight: 1.7,
                           margin: "0 0 14px",
                         }}

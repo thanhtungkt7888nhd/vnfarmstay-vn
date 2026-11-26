@@ -97,7 +97,7 @@ export function KhoiTrangChu() {
               >
                 <dt
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.8125rem",
                     fontWeight: 700,
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
@@ -111,7 +111,7 @@ export function KhoiTrangChu() {
                   style={{
                     margin: 0,
                     color: "var(--text-muted)",
-                    fontSize: "0.94rem",
+                    fontSize: "1rem",
                     lineHeight: 1.7,
                   }}
                 >
@@ -242,7 +242,7 @@ export function KhoiTrangChu() {
                       style={{
                         display: "block",
                         color: "var(--text-muted)",
-                        fontSize: "0.92rem",
+                        fontSize: "1rem",
                         lineHeight: 1.7,
                       }}
                     >
@@ -252,7 +252,7 @@ export function KhoiTrangChu() {
                       style={{
                         display: "block",
                         color: "var(--gold)",
-                        fontSize: "0.78rem",
+                        fontSize: "0.8125rem",
                         marginTop: 6,
                       }}
                     >
@@ -353,7 +353,7 @@ export function KhoiTrangChu() {
                   style={{
                     margin: 0,
                     color: "var(--text-muted)",
-                    fontSize: "0.94rem",
+                    fontSize: "1rem",
                     lineHeight: 1.75,
                   }}
                 >

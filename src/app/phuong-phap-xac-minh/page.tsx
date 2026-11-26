@@ -162,7 +162,7 @@ export default function PhuongPhapXacMinhPage() {
                     style={{
                       padding: "4px 12px",
                       borderRadius: 4,
-                      fontSize: "0.72rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.08em",
                       background: "var(--gold)",
@@ -188,7 +188,7 @@ export default function PhuongPhapXacMinhPage() {
                 <dl style={{ margin: 0 }}>
                   <dt
                     style={{
-                      fontSize: "0.75rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.09em",
                       color: "var(--text-dim)",
@@ -211,7 +211,7 @@ export default function PhuongPhapXacMinhPage() {
                   {/* ⛔ Khối này là lý do trang tồn tại — CẤM gỡ để trang "gọn hơn" */}
                   <dt
                     style={{
-                      fontSize: "0.75rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.09em",
                       color: "var(--gold)",
@@ -235,7 +235,7 @@ export default function PhuongPhapXacMinhPage() {
 
                   <dt
                     style={{
-                      fontSize: "0.75rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.09em",
                       color: "var(--text-dim)",
@@ -354,7 +354,7 @@ export default function PhuongPhapXacMinhPage() {
             <p
               style={{
                 color: "var(--text-dim)",
-                fontSize: "0.95rem",
+                fontSize: "1rem",
                 lineHeight: 1.8,
               }}
             >

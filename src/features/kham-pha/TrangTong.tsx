@@ -63,7 +63,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
             style={{
               display: "block",
               color: "var(--gold)",
-              fontSize: "0.8rem",
+              fontSize: "0.8125rem",
               fontWeight: 600,
             }}
           >

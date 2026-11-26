@@ -195,7 +195,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
               minHeight: 44,
               padding: "5px 14px",
               borderRadius: 4,
-              fontSize: "0.72rem",
+              fontSize: "0.8125rem",
               fontWeight: 700,
               letterSpacing: "0.08em",
               background: "var(--gold)",
@@ -211,7 +211,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
           >
             <p
               style={{
-                fontSize: "0.8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 700,
                 letterSpacing: "0.1em",
                 color: "var(--gold)",
@@ -239,7 +239,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
             <p
               style={{
                 color: "rgba(255,255,255,0.82)",
-                fontSize: "0.9rem",
+                fontSize: "1rem",
                 maxWidth: 680,
               }}
             >
@@ -313,7 +313,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                           display: "inline-flex",
                           alignItems: "center",
                           minHeight: 44,
-                          fontSize: "0.8rem",
+                          fontSize: "0.8125rem",
                           fontWeight: 700,
                           letterSpacing: "0.06em",
                           color: "var(--gold)",
@@ -326,7 +326,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                       <p
                         style={{
                           marginTop: 6,
-                          fontSize: "0.92rem",
+                          fontSize: "1rem",
                           color: "var(--text-muted)",
                           lineHeight: 1.7,
                         }}
@@ -463,7 +463,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                       <figcaption
                         style={{
                           marginTop: 6,
-                          fontSize: "0.78rem",
+                          fontSize: "0.8125rem",
                           color: "var(--text-dim)",
                           lineHeight: 1.5,
                         }}
@@ -505,7 +505,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
               {/* Nói rõ ranh giới NGAY chỗ khách sắp bấm — không giấu xuống chân trang */}
               <p
                 style={{
-                  fontSize: "0.8rem",
+                  fontSize: "0.8125rem",
                   color: "var(--text-dim)",
                   lineHeight: 1.6,
                   marginBottom: 20,
@@ -570,7 +570,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                 >
                   <p
                     style={{
-                      fontSize: "0.72rem",
+                      fontSize: "0.8125rem",
                       fontWeight: 700,
                       letterSpacing: "0.1em",
                       color: "var(--text-dim)",
@@ -593,7 +593,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                   </p>
                   <p
                     style={{
-                      fontSize: "0.73rem",
+                      fontSize: "0.8125rem",
                       color: "var(--text-dim)",
                       marginTop: 4,
                       lineHeight: 1.5,
@@ -618,7 +618,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
             >
               <p
                 style={{
-                  fontSize: "0.72rem",
+                  fontSize: "0.8125rem",
                   fontWeight: 700,
                   letterSpacing: "0.1em",
                   color: "var(--text-dim)",
@@ -630,7 +630,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
               <dl
                 style={{
                   margin: 0,
-                  fontSize: "0.8rem",
+                  fontSize: "0.8125rem",
                   color: "var(--text-muted)",
                   lineHeight: 1.7,
                 }}
@@ -686,7 +686,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                   marginTop: 12,
                   paddingTop: 12,
                   borderTop: "1px solid var(--border)",
-                  fontSize: "0.75rem",
+                  fontSize: "0.8125rem",
                   color: "var(--text-dim)",
                   lineHeight: 1.6,
                 }}
@@ -706,7 +706,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                       display: "inline-flex",
                       alignItems: "center",
                       minHeight: 44,
-                      fontSize: "0.78rem",
+                      fontSize: "0.8125rem",
                       color: "var(--gold)",
                     }}
                   >
@@ -730,7 +730,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
               >
                 <p
                   style={{
-                    fontSize: "0.72rem",
+                    fontSize: "0.8125rem",
                     fontWeight: 700,
                     letterSpacing: "0.1em",
                     color: "var(--text-dim)",
@@ -750,7 +750,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                 />
                 <p
                   style={{
-                    fontSize: "0.78rem",
+                    fontSize: "0.8125rem",
                     color: "var(--text-dim)",
                     lineHeight: 1.6,
                     marginBottom: 8,
@@ -772,7 +772,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
                     border: "1px solid var(--border)",
                     borderRadius: 6,
                     padding: "10px 12px",
-                    fontSize: "0.72rem",
+                    fontSize: "0.8125rem",
                     color: "var(--text-muted)",
                     lineHeight: 1.6,
                     overflowX: "auto",
