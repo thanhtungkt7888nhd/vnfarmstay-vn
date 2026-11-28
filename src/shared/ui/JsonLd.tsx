@@ -6,8 +6,7 @@
  */
 import { SITE_URL } from "@/lib/site";
 import { MA_GOC, duongDanCua } from "@/lib/ngon-ngu";
-import { thuTiengHienTai } from "@/lib/khung-may-chu";
-import { BANG_DICH } from "@/i18n/dich";
+import { khungCho, thuTiengHienTai } from "@/lib/khung-may-chu";
 
 interface JsonLdProps {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -21,18 +20,18 @@ const KIEU_TRANG = new Set([
   "CollectionPage",
 ]);
 
-/** Trường chữ hiển thị được dịch khi KHỚP NGUYÊN VĂN một câu trong bảng dịch; không khớp thì giữ nguyên. */
+/** Trường chữ hiển thị được dịch bằng bảng dịch của trang (nguyên câu hoặc chuỗi ghép); câu không có trong bảng giữ nguyên. */
 const TRUONG_CHU = new Set(["name", "description", "text", "headline"]);
 
 function chuyenNgonNgu(node: unknown, ma: string): unknown {
   if (Array.isArray(node)) return node.map((x) => chuyenNgonNgu(x, ma));
   if (!node || typeof node !== "object") return node;
-  const bang = BANG_DICH[ma] ?? {};
+  const { dichChuoi } = khungCho(ma);
   const kq: Record<string, unknown> = {};
   for (const [k, v] of Object.entries(node as Record<string, unknown>)) {
     kq[k] =
       TRUONG_CHU.has(k) && typeof v === "string"
-        ? (bang[v.replace(/\s+/g, " ").trim()] ?? v)
+        ? dichChuoi(v)
         : chuyenNgonNgu(v, ma);
   }
   if (kq.inLanguage === "vi-VN") kq.inLanguage = ma;
