@@ -1,0 +1,264 @@
+/* Nút cờ đổi ngôn ngữ (skill /da-ngon-ngu). Màu đọc token của web; thiếu token thì có giá trị dự phòng. */
+.cnn {
+  position: relative;
+  display: inline-flex;
+  font-size: 0.82rem;
+  line-height: 1;
+  z-index: 45;
+}
+.cnn[data-vi-tri^="goc-"] {
+  position: fixed;
+}
+.cnn[data-vi-tri="goc-tren-phai"] {
+  top: calc(var(--nav-h, 64px) + 12px);
+  right: 16px;
+}
+.cnn[data-vi-tri="goc-tren-trai"] {
+  top: calc(var(--nav-h, 64px) + 12px);
+  left: 16px;
+}
+.cnn[data-vi-tri="goc-duoi-phai"] {
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  right: 16px;
+}
+.cnn[data-vi-tri="goc-duoi-trai"] {
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  left: 16px;
+}
+
+.cnn-co {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px color-mix(in oklab, #000 14%, transparent);
+}
+
+.cnn-nut,
+.cnn-muc {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--text-primary, var(--fg, #1a1a1a));
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+.cnn-nut {
+  padding: 0 12px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: color-mix(in oklab, var(--bg, #fff) 88%, transparent);
+  border: 1px solid
+    var(--border, color-mix(in oklab, currentColor 16%, transparent));
+}
+.cnn[data-vi-tri^="goc-"] .cnn-nut {
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px -8px rgb(0 0 0 / 0.35);
+}
+.cnn-nut:hover,
+.cnn-nut[aria-expanded="true"] {
+  background: color-mix(in oklab, var(--fg, #000) 8%, var(--bg, #fff));
+}
+.cnn-mui {
+  opacity: 0.6;
+  transition: transform 160ms ease;
+}
+.cnn-nut[aria-expanded="true"] .cnn-mui {
+  transform: rotate(180deg);
+}
+.cnn-nut:focus-visible,
+.cnn-muc:focus-visible {
+  outline: 2px solid var(--gold, var(--accent, currentColor));
+  outline-offset: 2px;
+}
+
+.cnn-ds {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  min-width: 200px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: var(--radius-sm, 12px);
+  background: var(--bg, #fff);
+  border: 1px solid var(--border, rgb(0 0 0 / 0.1));
+  box-shadow: 0 16px 40px -12px rgb(0 0 0 / 0.3);
+  animation: cnn-hien 160ms ease-out;
+}
+.cnn-ds[hidden] {
+  display: none;
+}
+/* Nhiều thứ tiếng (>8): danh sách 2 cột, cao tối đa 70% màn, cuộn được — vẫn một nút gọn trên thanh menu. */
+.cnn[data-nhieu] .cnn-ds {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(180px, 1fr));
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.cnn[data-nhieu] .cnn-ds[hidden] {
+  display: none;
+}
+@media (max-width: 640px) {
+  .cnn[data-nhieu] .cnn-ds {
+    grid-template-columns: 1fr;
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    top: calc(var(--nav-h, 64px) + 8px);
+    min-width: 0;
+  }
+  .cnn[data-nhieu][data-vi-tri^="goc-duoi"] .cnn-ds {
+    top: auto;
+    bottom: calc(var(--bottom-nav-h, 64px) + 72px);
+  }
+}
+/* Neo theo chiều chữ: trang Ả Rập (rtl) tự lật, không tràn mép. */
+.cnn[data-vi-tri$="-trai"] .cnn-ds {
+  inset-inline-end: auto;
+  left: 0;
+}
+.cnn[data-vi-tri$="-phai"] .cnn-ds {
+  inset-inline-end: auto;
+  right: 0;
+}
+.cnn[data-vi-tri^="goc-duoi"] .cnn-ds {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+.cnn-ds .cnn-muc {
+  padding: 0 12px;
+  border-radius: calc(var(--radius-sm, 12px) - 4px);
+  font-weight: 500;
+}
+.cnn-ds .cnn-muc:hover {
+  background: color-mix(in oklab, var(--fg, #000) 7%, transparent);
+}
+.cnn-ds .cnn-muc[aria-current="true"] {
+  font-weight: 700;
+  background: color-mix(
+    in oklab,
+    var(--gold, var(--accent, #888)) 14%,
+    transparent
+  );
+}
+
+.cnn-hang {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+}
+.cnn[data-vi-tri^="goc-"] .cnn-hang {
+  background: color-mix(in oklab, var(--bg, #fff) 88%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px -8px rgb(0 0 0 / 0.35);
+}
+.cnn-hang .cnn-muc {
+  justify-content: center;
+  border-radius: 999px;
+  opacity: 0.55;
+}
+.cnn-hang .cnn-muc:hover {
+  opacity: 0.9;
+}
+.cnn-hang .cnn-muc[aria-current="true"] {
+  opacity: 1;
+  box-shadow: inset 0 0 0 1.5px var(--gold, var(--accent, currentColor));
+}
+
+@keyframes cnn-hien {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cnn-ds {
+    animation: none;
+  }
+  .cnn-mui {
+    transition: none;
+  }
+}
+@media (max-width: 640px) {
+  .cnn[data-vi-tri="dau-trang"] .cnn-ma {
+    display: none;
+  }
+}
+/* Nút nổi ở góc dưới: chân trang chừa chỗ để nút không đè chữ bản quyền khi cuộn tới cuối (đo bằng `tran`, 11/11/2026). */
+body:has(.cnn[data-vi-tri^="goc-duoi"]) footer {
+  padding-bottom: calc(76px + env(safe-area-inset-bottom)) !important;
+}
+/* Di động: thanh điều hướng đáy (BottomNav của template) chiếm mép dưới, cờ nổi góc dưới phải đứng trên nó. */
+@media (max-width: 767px) {
+  .cnn[data-vi-tri^="goc-duoi"] {
+    bottom: calc(
+      var(--bottom-nav-h, 64px) + 12px + env(safe-area-inset-bottom)
+    );
+  }
+  body:has(.cnn[data-vi-tri^="goc-duoi"]) footer {
+    padding-bottom: calc(
+      var(--bottom-nav-h, 64px) + 76px + env(safe-area-inset-bottom)
+    ) !important;
+  }
+}
+
+/* Phông chính của web thường không có chữ Hán, Hàn, Thái, Lào, Khmer: rơi về phông hệ thống thay vì ô vuông. */
+:lang(zh) {
+  font-family:
+    var(--font-text, system-ui), "PingFang SC", "Microsoft YaHei",
+    "Noto Sans SC", sans-serif;
+}
+:lang(ja) {
+  font-family:
+    var(--font-text, system-ui), "Hiragino Sans", "Yu Gothic", "Noto Sans JP",
+    sans-serif;
+}
+:lang(ko) {
+  font-family:
+    var(--font-text, system-ui), "Apple SD Gothic Neo", "Malgun Gothic",
+    "Noto Sans KR", sans-serif;
+}
+:lang(th) {
+  font-family:
+    var(--font-text, system-ui), "Thonburi", "Leelawadee UI", "Noto Sans Thai",
+    sans-serif;
+}
+:lang(lo) {
+  font-family: "Lao Sangam MN", "Leelawadee UI", "Noto Sans Lao", sans-serif;
+}
+:lang(ar) {
+  font-family: "Geeza Pro", "Segoe UI", "Noto Sans Arabic", sans-serif;
+}
+:lang(hi) {
+  font-family:
+    "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif;
+}
+:lang(bn) {
+  font-family: "Kohinoor Bangla", "Nirmala UI", "Noto Sans Bengali", sans-serif;
+}
+:lang(my) {
+  font-family:
+    "Myanmar Sangam MN", "Myanmar Text", "Noto Sans Myanmar", sans-serif;
+}
+:lang(el),
+:lang(uk),
+:lang(ru) {
+  font-family:
+    var(--font-text, system-ui), "Helvetica Neue", "Segoe UI", sans-serif;
+}
+:lang(km) {
+  font-family:
+    "Khmer Sangam MN", "Leelawadee UI", "Noto Sans Khmer", sans-serif;
+}

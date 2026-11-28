@@ -18,6 +18,7 @@
 import { useEffect, useState } from "react";
 import Script from "next/script";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
 const KHOA = "vnfs-dong-y-do-luong";
 type LuaChon = "chua-hoi" | "dong-y" | "tu-choi";
 
@@ -27,6 +28,7 @@ interface Props {
 }
 
 export function ConsentGate({ gaId, clarityId }: Props) {
+  const { d, duong } = useKhung();
   const [luaChon, setLuaChon] = useState<LuaChon>("chua-hoi");
   /* Chỉ đọc localStorage sau khi gắn vào DOM — server không có localStorage,
      đọc sớm sẽ lệch giữa HTML dựng sẵn và HTML trình duyệt. */
@@ -80,7 +82,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <div
           role="dialog"
           aria-live="polite"
-          aria-label="Xin phép đo lường truy cập"
+          aria-label={d("Xin phép đo lường truy cập")}
           style={{
             position: "fixed",
             left: 16,
@@ -117,17 +119,18 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
               color: "var(--text-muted)",
             }}
           >
-            Chúng tôi chỉ đo lượt xem khi bạn đồng ý. Từ chối cũng không ảnh
-            hưởng gì tới việc đọc.{" "}
+            {d(
+              "Chúng tôi chỉ đo lượt xem khi bạn đồng ý. Từ chối cũng không ảnh hưởng gì tới việc đọc."
+            )}{" "}
             <a
-              href="/chinh-sach-bao-mat"
+              href={duong("/chinh-sach-bao-mat")}
               style={{
                 color: "var(--gold)",
                 textDecoration: "underline",
                 textUnderlineOffset: 3,
               }}
             >
-              Chính sách bảo mật
+              {d("Chính sách bảo mật")}
             </a>
           </p>
           <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
@@ -147,7 +150,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
                 transition: "var(--transition)",
               }}
             >
-              Từ chối
+              {d("Từ chối")}
             </button>
             <button
               type="button"
@@ -166,7 +169,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
                 transition: "var(--transition)",
               }}
             >
-              Đồng ý
+              {d("Đồng ý")}
             </button>
           </div>
         </div>

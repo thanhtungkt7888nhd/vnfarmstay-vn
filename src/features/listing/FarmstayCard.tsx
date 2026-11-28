@@ -4,6 +4,7 @@ import { timVung } from "@/features/vung/data";
 import type { Farmstay } from "@/shared/types/farmstay";
 import { nhanCapXacMinh } from "@/shared/utils/format";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
 interface Props {
   farmstay: Farmstay;
 }
@@ -16,6 +17,7 @@ interface Props {
  * trưng là farm nằm ở VÙNG nào, xác minh tới CẤP nào, và có ảnh thực địa hay không.
  */
 export function FarmstayCard({ farmstay }: Props) {
+  const { d, dv, duong } = useKhung();
   const vung = timVung(farmstay.vungSlug);
   const anhDau = farmstay.anh[0];
   const cap = nhanCapXacMinh(farmstay.capXacMinh);
@@ -33,7 +35,7 @@ export function FarmstayCard({ farmstay }: Props) {
         {/* Ảnh THỰC ĐỊA — van kiểm hồ sơ bảo đảm mọi hồ sơ đăng được đều có ≥1 ảnh */}
         <Image
           src={anhDau.url}
-          alt={anhDau.moTa}
+          alt={d(anhDau.moTa)}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           style={{ objectFit: "cover" }}
@@ -55,7 +57,7 @@ export function FarmstayCard({ farmstay }: Props) {
             border: "1px solid var(--gold-border)",
           }}
         >
-          {cap.nhanNgan}
+          {dv(cap.nhanNgan)}
         </span>
 
         <span
@@ -70,7 +72,7 @@ export function FarmstayCard({ farmstay }: Props) {
             textShadow: "0 1px 3px rgba(0,0,0,0.6)",
           }}
         >
-          {vung?.ten.toUpperCase() ?? ""}
+          {dv(vung?.ten.toUpperCase() ?? "")}
         </span>
       </div>
 
@@ -82,7 +84,7 @@ export function FarmstayCard({ farmstay }: Props) {
             marginBottom: 4,
           }}
         >
-          {farmstay.diaChi.toUpperCase()}
+          {dv(farmstay.diaChi.toUpperCase())}
         </div>
         <h3
           style={{
@@ -93,7 +95,7 @@ export function FarmstayCard({ farmstay }: Props) {
             lineHeight: 1.25,
           }}
         >
-          {farmstay.ten}
+          {dv(farmstay.ten)}
         </h3>
 
         {/* Trải nghiệm farm này có — nối vào trục "làm gì", không phải thẻ trang trí */}
@@ -117,7 +119,7 @@ export function FarmstayCard({ farmstay }: Props) {
                 color: "var(--text-muted)",
               }}
             >
-              {tn.replace(/-/g, " ")}
+              {dv(tn.replace(/-/g, " "))}
             </span>
           ))}
         </div>
@@ -129,7 +131,7 @@ export function FarmstayCard({ farmstay }: Props) {
             color: "var(--text-dim)",
           }}
         >
-          {farmstay.lienHe.length} kênh liên hệ trực tiếp chủ farm
+          {dv(farmstay.lienHe.length)} {d("kênh liên hệ trực tiếp chủ farm")}
         </div>
 
         <div
@@ -143,7 +145,7 @@ export function FarmstayCard({ farmstay }: Props) {
             letterSpacing: "0.02em",
           }}
         >
-          Xem hồ sơ farm →
+          {d("Xem hồ sơ farm →")}
         </div>
       </div>
     </Link>

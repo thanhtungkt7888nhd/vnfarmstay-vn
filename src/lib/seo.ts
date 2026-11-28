@@ -26,6 +26,24 @@ export interface SeoProps {
    * Trang có ngày xuất bản tự động được coi là "article".
    */
   ogType?: "website" | "article";
+  /** Bộ trang đối ứng khi web có nhiều thứ tiếng, vd { vi: "/ve-chung-toi", en: "/en/about" } —
+   *  chỉ khai trang có thật; khoá ĐẦU là bản gốc (x-default). */
+  doiUng?: Record<string, string>;
+  /** Thứ tiếng của chính trang này — khai thì đặt og:locale + og:locale:alternate. */
+  ngonNgu?: string;
+}
+
+const HREFLANG: Record<string, string> = { vi: "vi-VN" };
+const OG_LOCALE: Record<string, string> = { vi: "vi_VN", en: "en_US" };
+
+/** hreflang cho một bộ trang: mỗi bản trỏ đủ mọi bản, x-default về bản gốc (khoá đầu). */
+export function alternatesFor(doiUng: Record<string, string>) {
+  const kq: Record<string, string> = {};
+  for (const [ma, duong] of Object.entries(doiUng))
+    kq[HREFLANG[ma] ?? ma] = `${SITE_URL}${duong}`;
+  const goc = Object.values(doiUng)[0];
+  if (goc !== undefined) kq["x-default"] = `${SITE_URL}${goc}`;
+  return kq;
 }
 
 /** Tạo Metadata object đầy đủ cho một trang */
@@ -39,19 +57,34 @@ export function buildMetadata({
   updatedAt,
   keywords = [],
   ogType,
+  doiUng,
+  ngonNgu,
 }: SeoProps): Metadata {
   const url = canonical ? `${SITE_URL}${canonical}` : SITE_URL;
+  const languages =
+    doiUng && Object.keys(doiUng).length > 1
+      ? alternatesFor(doiUng)
+      : undefined;
+  const locale = ngonNgu ? OG_LOCALE[ngonNgu] : undefined;
+  const localeKhac = doiUng
+    ? Object.keys(doiUng)
+        .filter((m) => m !== ngonNgu)
+        .map((m) => OG_LOCALE[m])
+        .filter(Boolean)
+    : [];
   const resolvedOgType = ogType ?? (publishedAt ? "article" : "website");
 
   return {
     title,
     description,
     keywords,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...(languages && { languages }) },
     openGraph: {
       type: resolvedOgType,
       url,
       siteName: SITE_NAME,
+      ...(locale && { locale }),
+      ...(localeKhac.length > 0 && { alternateLocale: localeKhac }),
       title,
       description,
       images: [

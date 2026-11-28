@@ -1,3 +1,4 @@
+import { khungMayChu } from "@/lib/khung-may-chu";
 /**
  * Khung dùng chung cho ba TRANG TỔNG: `/trai-nghiem`, `/mua`, `/tuyen`.
  *
@@ -17,7 +18,8 @@ export interface MucTong {
   phu: string;
 }
 
-export function LuoiTong({ muc }: { muc: MucTong[] }) {
+export async function LuoiTong({ muc }: { muc: MucTong[] }) {
+  const { d, dv, duong } = await khungMayChu();
   return (
     <div
       style={{
@@ -29,7 +31,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
       {muc.map((m) => (
         <a
           key={m.href}
-          href={m.href}
+          href={duong(m.href)}
           style={{
             display: "block",
             background: "var(--bg-card)",
@@ -48,7 +50,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
               marginBottom: 10,
             }}
           >
-            {m.ten}
+            {dv(m.ten)}
           </h2>
           <p
             style={{
@@ -57,7 +59,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
               marginBottom: 12,
             }}
           >
-            {m.tomTat}
+            {dv(m.tomTat)}
           </p>
           <span
             style={{
@@ -67,7 +69,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
               fontWeight: 600,
             }}
           >
-            {m.phu}
+            {dv(m.phu)}
           </span>
         </a>
       ))}
@@ -76,7 +78,7 @@ export function LuoiTong({ muc }: { muc: MucTong[] }) {
 }
 
 /** Vỏ trang tổng — hero, dẫn nhập, lưới, rồi lối sang hai trục còn lại. */
-export function VoTrangTong({
+export async function VoTrangTong({
   kicker,
   tieuDe,
   dan,
@@ -93,6 +95,7 @@ export function VoTrangTong({
   muc: MucTong[];
   trucKhac: { href: string; nhan: string }[];
 }) {
+  const { d, dv, duong } = await khungMayChu();
   return (
     <>
       <section
@@ -103,7 +106,7 @@ export function VoTrangTong({
           textAlign: "center",
         }}
       >
-        <span className="section-kicker reveal">{kicker}</span>
+        <span className="section-kicker reveal">{dv(kicker)}</span>
         <h1
           className="shine reveal"
           style={{
@@ -113,7 +116,7 @@ export function VoTrangTong({
             marginBottom: 16,
           }}
         >
-          {tieuDe}
+          {dv(tieuDe)}
         </h1>
         <p
           style={{
@@ -123,7 +126,7 @@ export function VoTrangTong({
             lineHeight: 1.75,
           }}
         >
-          {dan}
+          {dv(dan)}
         </p>
       </section>
 
@@ -139,7 +142,7 @@ export function VoTrangTong({
             marginBottom: 36,
           }}
         >
-          {moDau}
+          {dv(moDau)}
         </p>
 
         <LuoiTong muc={muc} />
@@ -155,7 +158,7 @@ export function VoTrangTong({
           {trucKhac.map((t) => (
             <a
               key={t.href}
-              href={t.href}
+              href={duong(t.href)}
               style={{
                 display: "inline-block",
                 padding: "11px 22px",
@@ -167,7 +170,7 @@ export function VoTrangTong({
                 textDecoration: "none",
               }}
             >
-              {t.nhan} →
+              {dv(t.nhan)} →
             </a>
           ))}
         </p>

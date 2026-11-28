@@ -12,6 +12,7 @@
 import { LICH_MUA, VUNG } from "./data";
 import { TUYEN, MUA, layVung } from "@/features/kham-pha/data";
 
+import { khungMayChu } from "@/lib/khung-may-chu";
 const LOI_ICH_CHU_FARM = [
   {
     h: "Hoàn toàn miễn phí",
@@ -31,7 +32,8 @@ const LOI_ICH_CHU_FARM = [
   },
 ];
 
-export function KhoiTrangChu() {
+export async function KhoiTrangChu() {
+  const { d, dv, duong } = await khungMayChu();
   /* Trước 19/08 khối này chỉ liệt kê ba vùng đầu trục Bắc–Nam làm "ví dụ về cách nối
      tuyến", vì lúc ấy chưa có tuyến nào được biên tập. Nay đã có ba tuyến thật, mỗi
      tuyến giải thích được vì sao các vùng của nó nối được với nhau — dùng thẳng chúng. */
@@ -51,7 +53,7 @@ export function KhoiTrangChu() {
         }}
       >
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <span className="section-kicker">Đi theo mùa</span>
+          <span className="section-kicker">{d("Đi theo mùa")}</span>
           <h2
             id="lich-mua-heading"
             style={{
@@ -63,7 +65,7 @@ export function KhoiTrangChu() {
               marginBottom: 12,
             }}
           >
-            Tháng này đi đâu thì gặp đúng vụ
+            {d("Tháng này đi đâu thì gặp đúng vụ")}
           </h2>
           <p
             style={{
@@ -73,9 +75,9 @@ export function KhoiTrangChu() {
               marginBottom: 30,
             }}
           >
-            Nhịp làm nông quyết định chuyến đi. Đây là lịch mùa chung của cả
-            nước — thời tiết mỗi năm mỗi khác, nên người biết chắc nhất vẫn là
-            người đang đứng trên mảnh đất đó.
+            {d(
+              "Nhịp làm nông quyết định chuyến đi. Đây là lịch mùa chung của cả nước — thời tiết mỗi năm mỗi khác, nên người biết chắc nhất vẫn là người đang đứng trên mảnh đất đó."
+            )}
           </p>
 
           <dl
@@ -105,7 +107,7 @@ export function KhoiTrangChu() {
                     marginBottom: 8,
                   }}
                 >
-                  {m.thang}
+                  {dv(m.thang)}
                 </dt>
                 <dd
                   style={{
@@ -115,7 +117,7 @@ export function KhoiTrangChu() {
                     lineHeight: 1.7,
                   }}
                 >
-                  {m.diem}
+                  {dv(m.diem)}
                 </dd>
               </div>
             ))}
@@ -146,7 +148,7 @@ export function KhoiTrangChu() {
                   textDecoration: "none",
                 }}
               >
-                {m.thang} →
+                {dv(m.thang)} →
               </a>
             ))}
           </div>
@@ -165,7 +167,7 @@ export function KhoiTrangChu() {
         }}
       >
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <span className="section-kicker">Đi theo tuyến</span>
+          <span className="section-kicker">{d("Đi theo tuyến")}</span>
           <h2
             id="hanh-trinh-heading"
             style={{
@@ -177,7 +179,7 @@ export function KhoiTrangChu() {
               marginBottom: 12,
             }}
           >
-            Một hành trình không chỉ có một điểm dừng
+            {d("Một hành trình không chỉ có một điểm dừng")}
           </h2>
           <p
             style={{
@@ -186,10 +188,10 @@ export function KhoiTrangChu() {
               marginBottom: 26,
             }}
           >
-            Khách đi farmstay thường đi theo cung đường chứ không ở lì một chỗ.
-            Vì vậy mỗi trang vùng đều dẫn tiếp sang những vùng gần nó nhất — để
-            farm bên cạnh là mắt xích tiếp theo của cùng một chuyến, không phải
-            đối thủ giành một lượt khách. Ba tuyến đã được biên tập:
+            {d(
+              "Khách đi farmstay thường đi theo cung đường chứ không ở lì một chỗ. Vì vậy mỗi trang vùng đều dẫn tiếp sang những vùng gần nó nhất — để farm bên cạnh là mắt xích tiếp theo của cùng một chuyến, không phải đối thủ giành một lượt khách. Ba tuyến đã được biên tập"
+            )}
+            :
           </p>
 
           <ol
@@ -237,7 +239,7 @@ export function KhoiTrangChu() {
                         marginBottom: 4,
                       }}
                     >
-                      {v.ten}
+                      {dv(v.ten)}
                     </span>
                     <span
                       style={{
@@ -247,7 +249,7 @@ export function KhoiTrangChu() {
                         lineHeight: 1.7,
                       }}
                     >
-                      {v.tomTat}
+                      {dv(v.tomTat)}
                     </span>
                     <span
                       style={{
@@ -257,7 +259,8 @@ export function KhoiTrangChu() {
                         marginTop: 6,
                       }}
                     >
-                      {v.doDai} · {layVung(v.vungSlugs).length} điểm dừng
+                      {dv(v.doDai)} · {layVung(v.vungSlugs).length}{" "}
+                      {d("điểm dừng")}
                     </span>
                   </span>
                 </a>
@@ -267,7 +270,7 @@ export function KhoiTrangChu() {
 
           <p style={{ marginTop: 24 }}>
             <a
-              href="/tour-farmstay"
+              href={duong("/tour-farmstay")}
               style={{
                 display: "inline-block",
                 padding: "12px 26px",
@@ -279,7 +282,7 @@ export function KhoiTrangChu() {
                 textDecoration: "none",
               }}
             >
-              Xem cả 9 vùng để tự ghép tuyến →
+              {d("Xem cả 9 vùng để tự ghép tuyến →")}
             </a>
           </p>
         </div>
@@ -293,7 +296,7 @@ export function KhoiTrangChu() {
         style={{ background: "var(--bg-main)", padding: "80px 24px" }}
       >
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <span className="section-kicker">Dành cho chủ farmstay</span>
+          <span className="section-kicker">{d("Dành cho chủ farmstay")}</span>
           <h2
             id="chu-farm-heading"
             style={{
@@ -305,7 +308,7 @@ export function KhoiTrangChu() {
               marginBottom: 12,
             }}
           >
-            Bạn không đăng ký vào một danh bạ
+            {d("Bạn không đăng ký vào một danh bạ")}
           </h2>
           <p
             style={{
@@ -315,9 +318,9 @@ export function KhoiTrangChu() {
               marginBottom: 30,
             }}
           >
-            Bạn trồng cây của mình vào một khu rừng đang lớn — nơi mỗi cái cây
-            bên cạnh đều làm đất của bạn màu mỡ hơn. Nguyên tắc là cộng sinh,
-            không ký sinh.
+            {d(
+              "Bạn trồng cây của mình vào một khu rừng đang lớn — nơi mỗi cái cây bên cạnh đều làm đất của bạn màu mỡ hơn. Nguyên tắc là cộng sinh, không ký sinh."
+            )}
           </p>
 
           <dl
@@ -348,7 +351,7 @@ export function KhoiTrangChu() {
                     marginBottom: 10,
                   }}
                 >
-                  {l.h}
+                  {dv(l.h)}
                 </dt>
                 <dd
                   style={{
@@ -358,7 +361,7 @@ export function KhoiTrangChu() {
                     lineHeight: 1.75,
                   }}
                 >
-                  {l.p}
+                  {dv(l.p)}
                 </dd>
               </div>
             ))}
@@ -366,7 +369,7 @@ export function KhoiTrangChu() {
 
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
             <a
-              href="/dang-farmstay"
+              href={duong("/dang-farmstay")}
               data-su-kien="join_ecosystem_cta_click"
               data-sk-tu="trang-chu-khoi-chu-farm"
               className="fx-gradient-btn fx-glow"
@@ -381,10 +384,10 @@ export function KhoiTrangChu() {
                 textDecoration: "none",
               }}
             >
-              Giới thiệu farmstay của bạn →
+              {d("Giới thiệu farmstay của bạn →")}
             </a>
             <a
-              href="/chu-farmstay"
+              href={duong("/chu-farmstay")}
               style={{
                 display: "inline-block",
                 padding: "13px 28px",
@@ -396,7 +399,7 @@ export function KhoiTrangChu() {
                 textDecoration: "none",
               }}
             >
-              Đọc kỹ ba bước và tiêu chí xét duyệt
+              {d("Đọc kỹ ba bước và tiêu chí xét duyệt")}
             </a>
           </div>
         </div>

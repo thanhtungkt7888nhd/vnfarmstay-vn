@@ -87,6 +87,7 @@ const nextConfig: NextConfig = {
 
   /** Tối ưu bundle: tree-shake leaflet */
   experimental: {
+    globalNotFound: true,
     optimizePackageImports: ["leaflet", "lucide-react"],
   },
 };

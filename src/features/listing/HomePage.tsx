@@ -7,6 +7,7 @@ import type { Farmstay } from "@/shared/types/farmstay";
 import { FarmstayCard } from "./FarmstayCard";
 import { SITE_BOUNDARY } from "@/lib/site";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
 /**
  * Lọc theo TRẢI NGHIỆM — sinh từ 6 trải nghiệm CÓ THẬT.
  *
@@ -39,6 +40,7 @@ interface Props {
 }
 
 export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
+  const { d: dk, dv, duong } = useKhung();
   /**
    * Chưa có farmstay THẬT nào ⇒ ẩn toàn bộ bộ máy tìm/lọc/danh sách.
    * Ông ra lệnh 08/08/2026: khung rỗng có tiêu đề còn tệ hơn không có khung.
@@ -74,7 +76,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           (blob z-0, hoa văn nền, nội dung z-1). Trước 08/08 hai lớp này chỉ
           nằm trong globals.css mà chưa gắn vào thẻ nào. */}
       <section
-        aria-label="Hero trang chủ"
+        aria-label={dk("Hero trang chủ")}
         className="plasma-bg motif-x fx-gold-dust"
         style={{
           background:
@@ -100,9 +102,9 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           }}
         >
           {/* nbsp giữ từ ghép không bị bẻ đôi ở khổ hẹp (cổng S-1) */}
-          Farmstay Việt&nbsp;Nam, cùng lớn trong một{" "}
+          {dk("Farmstay Việt\u00a0Nam, cùng lớn trong một")}{" "}
           <em className="fx-gradient-text-gold" style={{ fontStyle: "italic" }}>
-            hệ sinh&nbsp;thái
+            {dk("hệ sinh\u00a0thái")}
           </em>
         </h1>
         {/* Đoạn này phải nói RÕ NGHĨA, không chỉ giàu cảm xúc: người đọc và máy
@@ -117,11 +119,14 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           }}
         >
           <strong style={{ color: "var(--text-primary)" }}>
-            vnfarmstay.vn là hạ tầng chung của cộng đồng Farmstay Việt Nam
+            {dk(
+              "vnfarmstay.vn là hạ tầng chung của cộng đồng Farmstay Việt Nam"
+            )}
           </strong>{" "}
-          — nơi du khách khám phá điểm đến nông nghiệp đích thực, còn các
-          farmstay được chuẩn hoá hồ sơ, kể câu chuyện vùng đất và kết nối theo
-          những hành trình có ý nghĩa.
+          —{" "}
+          {dk(
+            "nơi du khách khám phá điểm đến nông nghiệp đích thực, còn các farmstay được chuẩn hoá hồ sơ, kể câu chuyện vùng đất và kết nối theo những hành trình có ý nghĩa."
+          )}
         </p>
         <p
           style={{
@@ -132,9 +137,9 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
             lineHeight: 1.75,
           }}
         >
-          Đây không phải sàn đặt phòng: chúng ta không bán tour, không thu hoa
-          hồng và không giữ tiền của ai. Khách liên hệ và đặt trực tiếp với
-          farmstay mình chọn.
+          {dk(
+            "Đây không phải sàn đặt phòng: chúng ta không bán tour, không thu hoa hồng và không giữ tiền của ai. Khách liên hệ và đặt trực tiếp với farmstay mình chọn."
+          )}
         </p>
 
         {/* Hai cửa vào chính — du khách và chủ farmstay. Trước 19/08/2026 trang chủ
@@ -149,7 +154,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           }}
         >
           <a
-            href="/tour-farmstay"
+            href={duong("/tour-farmstay")}
             className="fx-gradient-btn fx-glow"
             style={{
               display: "inline-block",
@@ -163,10 +168,10 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               transition: "var(--transition)",
             }}
           >
-            Khám phá farmstay theo vùng →
+            {dk("Khám phá farmstay theo vùng →")}
           </a>
           <a
-            href="/chu-farmstay"
+            href={duong("/chu-farmstay")}
             data-su-kien="join_ecosystem_cta_click"
             data-sk-tu="trang-chu-hero"
             style={{
@@ -181,7 +186,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               transition: "var(--transition)",
             }}
           >
-            Gia nhập hệ sinh thái
+            {dk("Gia nhập hệ sinh thái")}
           </a>
         </div>
 
@@ -214,14 +219,14 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
             }}
           >
             <label htmlFor="searchInput" className="sr-only">
-              Tìm kiếm farmstay
+              {dk("Tìm kiếm farmstay")}
             </label>
             <input
               id="searchInput"
               name="q"
               type="search"
               defaultValue={initialQuery}
-              placeholder="Tìm farmstay, vùng đất, trải nghiệm…"
+              placeholder={dk("Tìm farmstay, vùng đất, trải nghiệm…")}
               autoComplete="off"
               style={{
                 flex: 1,
@@ -246,7 +251,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                 transition: "var(--transition)",
               }}
             >
-              Tìm ngay
+              {dk("Tìm ngay")}
             </button>
           </form>
         )}
@@ -262,9 +267,9 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                 lineHeight: 1.75,
               }}
             >
-              Danh bạ farmstay đang được xây dựng. Chúng ta chỉ đăng những
-              farmstay đã đi tới tận nơi — nên trang này còn trống, và sẽ dày
-              lên từng cái một.
+              {dk(
+                "Danh bạ farmstay đang được xây dựng. Chúng ta chỉ đăng những farmstay đã đi tới tận nơi — nên trang này còn trống, và sẽ dày lên từng cái một."
+              )}
             </p>
           </div>
         )}
@@ -320,7 +325,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           (Ông cấp 08/08/2026). Du khách chạm trang chủ trước tiên, nên lẽ sống phải
           nói ở đây chứ không đợi họ bấm sang /ve-chung-toi. ── */}
       <section
-        aria-label="Lẽ sống của vnfarmstay.vn"
+        aria-label={dk("Lẽ sống của vnfarmstay.vn")}
         data-so="01"
         className="fx-curtain-up so-nen"
         style={{
@@ -330,7 +335,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
         }}
       >
         <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center" }}>
-          <span className="section-kicker">Vì sao có trang này</span>
+          <span className="section-kicker">{dk("Vì sao có trang này")}</span>
           <h2
             style={{
               fontFamily: "var(--font-display), serif",
@@ -341,10 +346,10 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               marginBottom: 26,
             }}
           >
-            Một cây đứng riêng thì đổ.
+            {dk("Một cây đứng riêng thì đổ.")}
             <br />
             <em style={{ color: "var(--gold)" }}>
-              Một khu rừng thì có tên trên bản đồ.
+              {dk("Một khu rừng thì có tên trên bản đồ.")}
             </em>
           </h2>
 
@@ -357,11 +362,11 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               margin: "0 auto 20px",
             }}
           >
-            Việt Nam có hàng nghìn farmstay, mỗi nơi giữ một thứ mà không resort
-            nào mua được. Giá trị là thật — nhưng gõ tên lên Google thường không
-            có gì cả. Chúng ta không thua vì thiếu giá trị.{" "}
+            {dk(
+              "Việt Nam có hàng nghìn farmstay, mỗi nơi giữ một thứ mà không resort nào mua được. Giá trị là thật — nhưng gõ tên lên Google thường không có gì cả. Chúng ta không thua vì thiếu giá trị."
+            )}{" "}
             <strong style={{ color: "var(--text-primary)" }}>
-              Chúng ta thua vì đứng rời nhau.
+              {dk("Chúng ta thua vì đứng rời nhau.")}
             </strong>
           </p>
 
@@ -374,14 +379,16 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               margin: "0 auto 34px",
             }}
           >
-            vnfarmstay.vn không phải sàn đặt phòng, cũng không phải danh bạ. Đây
-            là{" "}
+            {dk(
+              "vnfarmstay.vn không phải sàn đặt phòng, cũng không phải danh bạ. Đây là"
+            )}{" "}
             <strong style={{ color: "var(--text-primary)" }}>
-              hạ tầng chung của cộng đồng Farmstay Việt Nam
+              {dk("hạ tầng chung của cộng đồng Farmstay Việt Nam")}
             </strong>{" "}
-            — nơi mỗi thành viên giữ nguyên bản sắc riêng, nhưng cùng liên kết
-            vào một lõi để tín nhiệm và lượt tiếp cận chảy qua lại giữa mọi mắt
-            xích.
+            —{" "}
+            {dk(
+              "nơi mỗi thành viên giữ nguyên bản sắc riêng, nhưng cùng liên kết vào một lõi để tín nhiệm và lượt tiếp cận chảy qua lại giữa mọi mắt xích."
+            )}
           </p>
 
           <div
@@ -404,7 +411,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                 marginBottom: 14,
               }}
             >
-              Đích đến chung
+              {dk("Đích đến chung")}
             </div>
             <p
               style={{
@@ -415,17 +422,18 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                 color: "var(--text-primary)",
               }}
             >
-              Đưa Việt Nam định vị thành{" "}
+              {dk("Đưa Việt Nam định vị thành")}{" "}
               <em style={{ color: "var(--gold)" }}>
-                Quốc Gia Du Lịch Nông Nghiệp
+                {dk("Quốc Gia Du Lịch Nông Nghiệp")}
               </em>{" "}
-              trên bản đồ thế giới — nơi mỗi vùng đất kể câu chuyện riêng qua
-              nông sản, văn hoá và trải nghiệm bản địa.
+              {dk(
+                "trên bản đồ thế giới — nơi mỗi vùng đất kể câu chuyện riêng qua nông sản, văn hoá và trải nghiệm bản địa."
+              )}
             </p>
           </div>
 
           <a
-            href="/ve-chung-toi"
+            href={duong("/ve-chung-toi")}
             style={{
               display: "inline-block",
               padding: "12px 28px",
@@ -438,12 +446,12 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               transition: "var(--transition)",
             }}
           >
-            Đọc trọn câu chuyện của chúng ta →
+            {dk("Đọc trọn câu chuyện của chúng ta →")}
           </a>
         </div>
       </section>
 
-      {khoiMayChu}
+      {dv(khoiMayChu)}
 
       {/* ── Câu trả lời ngắn: là gì · không phải gì · khách đặt ở đâu ──
           Ba câu hỏi này người đọc luôn hỏi thầm, và máy tìm kiếm cần thấy câu trả
@@ -460,7 +468,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
         }}
       >
         <div style={{ maxWidth: 980, margin: "0 auto" }}>
-          <span className="section-kicker">Nói cho rõ</span>
+          <span className="section-kicker">{dk("Nói cho rõ")}</span>
           <h2
             id="ranh-gioi-heading"
             style={{
@@ -472,7 +480,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
               marginBottom: 28,
             }}
           >
-            vnfarmstay.vn là gì, và không phải gì
+            {dk("vnfarmstay.vn là gì, và không phải gì")}
           </h2>
           <dl
             style={{
@@ -505,7 +513,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                     marginBottom: 12,
                   }}
                 >
-                  {item.t}
+                  {dv(item.t)}
                 </dt>
                 <dd
                   style={{
@@ -515,7 +523,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                     lineHeight: 1.75,
                   }}
                 >
-                  {item.d}
+                  {dv(item.d)}
                 </dd>
               </div>
             ))}
@@ -528,7 +536,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           {/* Filter chips */}
           <div
             role="toolbar"
-            aria-label="Lọc farmstay"
+            aria-label={dk("Lọc farmstay")}
             style={{
               display: "flex",
               gap: 8,
@@ -564,7 +572,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                   transition: "var(--transition)",
                 }}
               >
-                {chip.label}
+                {dk(chip.label)}
               </button>
             ))}
           </div>
@@ -577,7 +585,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
             {/* Listings */}
             <section
               style={{ padding: "24px", background: "var(--bg-deep)" }}
-              aria-label="Danh sách farmstay"
+              aria-label={dk("Danh sách farmstay")}
             >
               {/* Vùng miền lọc nhanh */}
               <div
@@ -611,7 +619,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                       transition: "var(--transition)",
                     }}
                   >
-                    {r.label}
+                    {dk(r.label)}
                   </button>
                 ))}
               </div>
@@ -623,7 +631,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                   marginBottom: 20,
                 }}
               >
-                {filtered.length} farmstay
+                {dv(filtered.length)} farmstay
               </p>
 
               <div
@@ -646,7 +654,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                     color: "var(--text-dim)",
                   }}
                 >
-                  <p>Không có farmstay phù hợp với bộ lọc hiện tại.</p>
+                  <p>{dk("Không có farmstay phù hợp với bộ lọc hiện tại.")}</p>
                 </div>
               )}
 
@@ -665,7 +673,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
                       transition: "var(--transition)",
                     }}
                   >
-                    Xem thêm farmstay ↓
+                    {dk("Xem thêm farmstay ↓")}
                   </button>
                 </div>
               )}

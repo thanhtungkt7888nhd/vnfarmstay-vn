@@ -1,7 +1,7 @@
 /**
  * Chín vùng nông nghiệp Việt Nam — MÔ HÌNH DỮ LIỆU DÙNG CHUNG.
  *
- * Trước 19/08/2026 khối dữ liệu này nằm chôn trong `src/app/tour-farmstay/page.tsx`,
+ * Trước 19/08/2026 khối dữ liệu này nằm chôn trong `src/app/(vi)/tour-farmstay/page.tsx`,
  * nên nó chỉ phục vụ đúng một trang. Tách ra đây để `/tour-farmstay`, `/vung/[slug]`,
  * trang chủ và sitemap cùng đọc MỘT nguồn — sửa một chỗ là mọi nơi đổi theo.
  *

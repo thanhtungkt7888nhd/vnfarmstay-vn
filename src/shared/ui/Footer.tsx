@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
+import { khungMayChu } from "@/lib/khung-may-chu";
 const footerLinks = {
   "Khám phá": [
     { href: "/", label: "Trang chủ farmstay" },
@@ -60,7 +61,8 @@ const footerLinks = {
  */
 /* (Danh sách biểu tượng đã gỡ hẳn — xem ghi chú ngay trên.) */
 
-export function Footer() {
+export async function Footer() {
+  const { d, dv, duong } = await khungMayChu();
   return (
     <footer
       role="contentinfo"
@@ -86,10 +88,10 @@ export function Footer() {
             marginBottom: 12,
           }}
         >
-          Bạn có farmstay muốn chia sẻ với cộng&nbsp;đồng?
+          {d("Bạn có farmstay muốn chia sẻ với cộng\u00a0đồng?")}
         </p>
         <Link
-          href="/dang-farmstay"
+          href={duong("/dang-farmstay")}
           style={{
             display: "inline-block",
             padding: "9px 24px",
@@ -101,7 +103,7 @@ export function Footer() {
             transition: "var(--transition)",
           }}
         >
-          Giới thiệu farmstay →
+          {d("Giới thiệu farmstay →")}
         </Link>
       </div>
 
@@ -128,10 +130,10 @@ export function Footer() {
               className="mt-3 text-sm"
               style={{ color: "var(--text-dim)", lineHeight: 1.7 }}
             >
-              {SITE_TAGLINE}. Nơi du khách khám phá điểm đến nông nghiệp đích
-              thực, còn các farmstay được chuẩn hoá hồ sơ, kể câu chuyện vùng
-              đất và kết nối theo tuyến hành trình. Không phải sàn đặt phòng —
-              khách liên hệ trực tiếp với farmstay.
+              {dv(SITE_TAGLINE)}.{" "}
+              {d(
+                "Nơi du khách khám phá điểm đến nông nghiệp đích thực, còn các farmstay được chuẩn hoá hồ sơ, kể câu chuyện vùng đất và kết nối theo tuyến hành trình. Không phải sàn đặt phòng — khách liên hệ trực tiếp với farmstay."
+              )}
             </p>
           </div>
 
@@ -146,7 +148,7 @@ export function Footer() {
                 className="mb-4 text-sm font-semibold"
                 style={{ color: "var(--text-primary)" }}
               >
-                {title}
+                {dv(title)}
               </h2>
               <ul className="space-y-2">
                 {links.map((link) => {
@@ -154,7 +156,7 @@ export function Footer() {
                   return (
                     <li key={link.href}>
                       <Link
-                        href={link.href}
+                        href={duong(link.href)}
                         className="text-sm"
                         style={{
                           color: "var(--text-dim)",
@@ -167,7 +169,7 @@ export function Footer() {
                             }
                           : {})}
                       >
-                        {link.label}
+                        {d(link.label)}
                       </Link>
                     </li>
                   );
@@ -184,11 +186,15 @@ export function Footer() {
             color: "var(--text-dim)",
           }}
         >
-          <p>© 2026 vnfarmstay.vn. Nền tảng du lịch nông nghiệp Việt Nam.</p>
+          <p>
+            {d("© 2026 vnfarmstay.vn. Nền tảng du lịch nông nghiệp Việt Nam.")}
+          </p>
           <div className="flex gap-4">
-            <Link href="/chinh-sach-bao-mat">Chính sách bảo mật</Link>
-            <Link href="/dieu-khoan">Điều khoản sử dụng</Link>
-            <Link href="/sitemap.xml">Sitemap</Link>
+            <Link href={duong("/chinh-sach-bao-mat")}>
+              {d("Chính sách bảo mật")}
+            </Link>
+            <Link href={duong("/dieu-khoan")}>{d("Điều khoản sử dụng")}</Link>
+            <Link href={duong("/sitemap.xml")}>Sitemap</Link>
           </div>
         </div>
       </div>

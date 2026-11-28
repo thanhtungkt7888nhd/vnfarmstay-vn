@@ -11,7 +11,9 @@
  */
 import { VUNG } from "./data";
 
-export function KhamPhaTheoVung() {
+import { khungMayChu } from "@/lib/khung-may-chu";
+export async function KhamPhaTheoVung() {
+  const { d, dv, duong } = await khungMayChu();
   return (
     <section
       className="so-nen"
@@ -24,7 +26,7 @@ export function KhamPhaTheoVung() {
       }}
     >
       <div style={{ maxWidth: 1120, margin: "0 auto" }}>
-        <span className="section-kicker">Khám phá theo vùng đất</span>
+        <span className="section-kicker">{d("Khám phá theo vùng đất")}</span>
         <h2
           id="kham-pha-vung-heading"
           style={{
@@ -36,7 +38,7 @@ export function KhamPhaTheoVung() {
             marginBottom: 12,
           }}
         >
-          Chín vùng nông nghiệp, chín nhịp mùa vụ khác nhau
+          {d("Chín vùng nông nghiệp, chín nhịp mùa vụ khác nhau")}
         </h2>
         <p
           style={{
@@ -46,10 +48,9 @@ export function KhamPhaTheoVung() {
             marginBottom: 32,
           }}
         >
-          Với farmstay thì chọn mùa trước, chọn vùng sau — cùng một đồi chè,
-          tháng có vụ và tháng vừa đốn là hai nơi hoàn toàn khác nhau. Mỗi vùng
-          dưới đây có trang riêng nói rõ nông sản, mùa đẹp nhất, việc nhà nông
-          làm thử được và cách đi.
+          {d(
+            "Với farmstay thì chọn mùa trước, chọn vùng sau — cùng một đồi chè, tháng có vụ và tháng vừa đốn là hai nơi hoàn toàn khác nhau. Mỗi vùng dưới đây có trang riêng nói rõ nông sản, mùa đẹp nhất, việc nhà nông làm thử được và cách đi."
+          )}
         </p>
 
         <div
@@ -86,7 +87,7 @@ export function KhamPhaTheoVung() {
                   lineHeight: 1.35,
                 }}
               >
-                {v.ten}
+                {dv(v.ten)}
               </span>
               <span
                 style={{
@@ -99,7 +100,7 @@ export function KhamPhaTheoVung() {
                   marginBottom: 12,
                 }}
               >
-                {v.diaDanh}
+                {dv(v.diaDanh)}
               </span>
               <span
                 style={{
@@ -110,7 +111,7 @@ export function KhamPhaTheoVung() {
                   marginBottom: 12,
                 }}
               >
-                {v.tomTat}
+                {dv(v.tomTat)}
               </span>
               <span
                 style={{
@@ -120,7 +121,7 @@ export function KhamPhaTheoVung() {
                   lineHeight: 1.6,
                 }}
               >
-                {v.muaDep}
+                {dv(v.muaDep)}
               </span>
             </a>
           ))}
@@ -128,7 +129,7 @@ export function KhamPhaTheoVung() {
 
         <p style={{ marginTop: 28 }}>
           <a
-            href="/tour-farmstay"
+            href={duong("/tour-farmstay")}
             style={{
               display: "inline-block",
               padding: "12px 26px",
@@ -140,7 +141,7 @@ export function KhamPhaTheoVung() {
               textDecoration: "none",
             }}
           >
-            Xem bản đồ vùng kèm lịch mùa cả năm →
+            {d("Xem bản đồ vùng kèm lịch mùa cả năm →")}
           </a>
         </p>
       </div>

@@ -3019,7 +3019,7 @@ const __stripYamlComments = s => s.replace(/^\s*#.*$/gm, '');
     const hasSentryPkg = /@sentry\//.test(pkg);
     const hasReporter = existsSync(reporterPath);
     if (!hasReporter && !hasSentryPkg) add('code.2-error-monitor-guard', 'WARN', 'Không thấy src/lib/error-reporter.ts hoặc @sentry/* — chưa có giám sát lỗi');
-    else { const errorTsx = tepApp(root, 'error.tsx') || join(root, 'src/app/error.tsx'), globalErrorTsx = tepApp(root, 'global-error.tsx') || join(root, 'src/app/global-error.tsx');
+    else { const errorTsx = tepApp(root, 'error.tsx') || join(root, 'src/app/(vi)/error.tsx'), globalErrorTsx = tepApp(root, 'global-error.tsx') || join(root, 'src/app/global-error.tsx');
       // Nghiệm thu độc lập 22/07: strip comment trước khi test — trước đó 1 dòng "// TODO: call
       // reportError(e) here later" đủ để qua cổng dù chưa gọi thật.
       const called = [errorTsx, globalErrorTsx].some(p => existsSync(p) && /reportError\s*\(|Sentry\.captureException/.test(__stripJsLineComments(readFileSync(p, 'utf8'))));
@@ -4229,7 +4229,7 @@ const __stripYamlComments = s => s.replace(/^\s*#.*$/gm, '');
   // src/app/page.tsx — có thể ĐẾM THIẾU với archetype ghép khối bằng component không dùng
   // <section> (vd <Hero/>, <FaqSection/>...), nên WARN chứ không FAIL để tránh chặn oan.
   const root = (() => { let d = DIR; for (let i = 0; i < 4; i++) { if (existsSync(join(d, 'src/lib/site-config.ts'))) return d; d = join(d, '..'); } return null; })();
-  const pagePath = root ? (tepApp(root, 'page.tsx') || join(root, 'src/app/page.tsx')) : null;
+  const pagePath = root ? (tepApp(root, 'page.tsx') || join(root, 'src/app/(vi)/page.tsx')) : null;
   if (!root || !pagePath || !existsSync(pagePath)) { add('content.15-so-khoi-trangchu', 'WARN', 'Không tìm thấy src/app/page.tsx để kiểm'); }
   else {
     const cfgPath = join(root, 'src/lib/site-config.ts');

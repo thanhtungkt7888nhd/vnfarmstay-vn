@@ -1,3 +1,4 @@
+import { khungMayChu } from "@/lib/khung-may-chu";
 /**
  * Component breadcrumb navigation — dùng trên trang blog, farmstay, danh mục.
  * Không cần JSON-LD ở đây — schema được inject qua JsonLd trong page.tsx.
@@ -13,7 +14,8 @@ interface BreadcrumbNavProps {
 }
 
 /** Render breadcrumb với separator "›" */
-export function BreadcrumbNav({ items }: BreadcrumbNavProps) {
+export async function BreadcrumbNav({ items }: BreadcrumbNavProps) {
+  const { d, dv, duong } = await khungMayChu();
   return (
     <nav
       aria-label="Breadcrumb"
@@ -26,14 +28,14 @@ export function BreadcrumbNav({ items }: BreadcrumbNavProps) {
       }}
     >
       <a
-        href="/"
+        href={duong("/")}
         style={{
           color: "var(--text-dim)",
           fontSize: "0.8125rem",
           textDecoration: "none",
         }}
       >
-        Trang chủ
+        {d("Trang chủ")}
       </a>
       {items.map((item) => (
         <span
@@ -44,14 +46,14 @@ export function BreadcrumbNav({ items }: BreadcrumbNavProps) {
             ›
           </span>
           <a
-            href={item.href}
+            href={duong(item.href)}
             style={{
               color: "var(--text-dim)",
               fontSize: "0.8125rem",
               textDecoration: "none",
             }}
           >
-            {item.name}
+            {dv(item.name)}
           </a>
         </span>
       ))}

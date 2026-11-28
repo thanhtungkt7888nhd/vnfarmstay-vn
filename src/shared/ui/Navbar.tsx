@@ -5,6 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
+import { CoNgonNgu } from "@/shared/ui/da-ngon-ngu/CoNgonNgu";
+import { KIEU_CO } from "@/i18n/cau-hinh";
 const navLinks = [
   { href: "/", label: "Farmstay" },
   { href: "/tour-farmstay", label: "Tour Farmstay" },
@@ -18,6 +21,7 @@ const navLinks = [
 ];
 
 export function Navbar() {
+  const { d, duong } = useKhung();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -43,12 +47,12 @@ export function Navbar() {
           transition:
             "border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease)",
         }}
-        aria-label="Menu chính"
+        aria-label={d("Menu chính")}
       >
         {/* Logo + tên thương hiệu */}
         <Link
-          href="/"
-          aria-label="vnfarmstay.vn — Trang chủ"
+          href={duong("/")}
+          aria-label={d("vnfarmstay.vn — Trang chủ")}
           style={{
             flexShrink: 0,
             display: "flex",
@@ -82,13 +86,13 @@ export function Navbar() {
         </Link>
 
         {/* Desktop links */}
-        <ul className="hidden flex-1 list-none items-center gap-1 lg:flex">
+        <ul className="hidden flex-1 list-none items-center gap-1 xl:flex">
           {navLinks.map((link) => {
             const active = pathname === link.href;
             return (
               <li key={link.href}>
                 <Link
-                  href={link.href}
+                  href={duong(link.href)}
                   aria-current={active ? "page" : undefined}
                   style={{
                     padding: "6px 14px",
@@ -103,7 +107,7 @@ export function Navbar() {
                     display: "block",
                   }}
                 >
-                  {link.label}
+                  {d(link.label)}
                 </Link>
               </li>
             );
@@ -111,14 +115,16 @@ export function Navbar() {
         </ul>
 
         {/* Desktop CTAs */}
-        <div className="ml-auto hidden items-center gap-2 lg:flex">
+        <div className="ml-auto hidden items-center gap-2 xl:flex">
           {/* Cụm "Thành viên" (Đăng ký thành viên · Khách du lịch · Đăng nhập) đã GỠ
               08/08/2026: web không có hệ thống tài khoản, /dang-nhap chỉ là form câm
               bấm nút không xảy ra gì. Lối vào cho chủ farmstay giữ ở nút ngay dưới đây. */}
 
+          <CoNgonNgu viTri="dau-trang" kieu={KIEU_CO} />
+
           {/* Chủ farmstay (CTA phụ) */}
           <Link
-            href="/chu-farmstay"
+            href={duong("/chu-farmstay")}
             style={{
               padding: "7px 18px",
               borderRadius: "20px",
@@ -129,12 +135,12 @@ export function Navbar() {
               transition: "var(--transition)",
             }}
           >
-            Chủ farmstay
+            {d("Chủ farmstay")}
           </Link>
 
           {/* Đăng farmstay (CTA chính) */}
           <Link
-            href="/dang-farmstay"
+            href={duong("/dang-farmstay")}
             style={{
               padding: "8px 20px",
               borderRadius: "20px",
@@ -145,14 +151,18 @@ export function Navbar() {
               transition: "var(--transition)",
             }}
           >
-            + Đăng farmstay
+            {d("+ Đăng farmstay")}
           </Link>
+        </div>
+
+        <div className="ml-auto xl:hidden">
+          <CoNgonNgu viTri="dau-trang" kieu={KIEU_CO} />
         </div>
 
         {/* Hamburger */}
         <button
-          className="ml-auto flex flex-col gap-1.5 p-2 lg:hidden"
-          aria-label={open ? "Đóng menu" : "Mở menu"}
+          className="flex flex-col gap-1.5 p-2 xl:hidden"
+          aria-label={open ? d("Đóng menu") : d("Mở menu")}
           aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
@@ -191,7 +201,7 @@ export function Navbar() {
 
       {/* Mobile menu — slide down animation */}
       <div
-        className="fixed inset-x-0 top-[62px] z-40 lg:hidden"
+        className="fixed inset-x-0 top-[62px] z-40 xl:hidden"
         style={{
           background: "rgba(15,35,24,0.98)",
           backdropFilter: "blur(16px)",
@@ -207,7 +217,7 @@ export function Navbar() {
           {navLinks.map((link) => (
             <Link
               key={link.href}
-              href={link.href}
+              href={duong(link.href)}
               onClick={() => setOpen(false)}
               style={{
                 padding: "12px 16px",
@@ -218,7 +228,7 @@ export function Navbar() {
                 fontSize: "0.95rem",
               }}
             >
-              {link.label}
+              {d(link.label)}
             </Link>
           ))}
 
@@ -227,7 +237,7 @@ export function Navbar() {
           />
 
           <Link
-            href="/chu-farmstay"
+            href={duong("/chu-farmstay")}
             onClick={() => setOpen(false)}
             style={{
               padding: "12px 16px",
@@ -237,11 +247,11 @@ export function Navbar() {
               fontSize: "0.95rem",
             }}
           >
-            Chủ farmstay
+            {d("Chủ farmstay")}
           </Link>
 
           <Link
-            href="/dang-farmstay"
+            href={duong("/dang-farmstay")}
             onClick={() => setOpen(false)}
             style={{
               padding: "13px 16px",
@@ -254,7 +264,7 @@ export function Navbar() {
               fontSize: "0.95rem",
             }}
           >
-            + Đăng farmstay
+            {d("+ Đăng farmstay")}
           </Link>
         </div>
       </div>

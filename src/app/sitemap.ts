@@ -14,10 +14,11 @@ import { CATEGORY_LABELS, type PostCategory } from "@/features/blog/types";
 import { SITE_URL } from "@/lib/site";
 import { TRAI_NGHIEM, MUA, TUYEN } from "@/features/kham-pha/data";
 import { VUNG, NGAY_CAP_NHAT_VUNG } from "@/features/vung/data";
+import { themBanNgoai } from "@/lib/ngon-ngu-seo";
 
 export const revalidate = 3600;
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+async function sitemapGoc(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
     { url: SITE_URL, priority: 1.0, changeFrequency: "daily" },
     // /tim-kiem ĐÃ GỠ 19/08/2026 — trang kết quả tìm kiếm nội bộ nay là `noindex`,
@@ -208,4 +209,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...blogPages,
     ...danhMucPages,
   ];
+}
+
+/** Thêm bản ngoại + xhtml:link hreflang cho trang có bản dịch (skill /da-ngon-ngu); trang chưa dịch giữ nguyên. */
+export default async function sitemap(
+  ...thamSo: Parameters<typeof sitemapGoc>
+) {
+  return themBanNgoai(await sitemapGoc(...thamSo));
 }
