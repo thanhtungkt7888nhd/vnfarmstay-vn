@@ -35,6 +35,19 @@ const d = JSON.parse(ra.split("\n").pop());
 const U = d.SITE_URL;
 const ngay = new Date().toISOString().slice(0, 10);
 
+const TRANG_EN = [
+  ["", "Home"],
+  ["what-is-farmstay", "What is a farmstay"],
+  ["about", "About us"],
+  ["contact", "Contact"],
+  ["verification-method", "Farmstay verification method"],
+  ["for-hosts", "For farmstay hosts"],
+  ["farmstay-tours", "Farmstay tours: regions and seasons map"],
+  ["experiences", "Farm experiences"],
+  ["routes", "Journey routes"],
+  ["seasons", "Seasonal calendar"],
+];
+
 const noiDung = `# ${d.SITE_NAME} — llms.txt
 
 > ${d.SITE_TAGLINE}.
@@ -93,6 +106,12 @@ Trang tổng: [${U}/mua](${U}/mua)
 ${d.TUYEN.map((t) => `- [${t.ten}](${U}/tuyen/${t.slug}) — ${t.doDai}`).join("\n")}
 
 Trang tổng: [${U}/tuyen](${U}/tuyen)
+
+## English
+
+English edition (machine-translated, 10 pages; articles and legal pages stay in Vietnamese):
+
+${TRANG_EN.map(([slug, ten]) => `- [${ten}](${U}/en${slug ? `/${slug}` : ""})`).join("\n")}
 
 ## Lưu ý khi trích dẫn
 

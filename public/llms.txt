@@ -75,6 +75,21 @@ Trang tổng: [https://vnfarmstay.vn/mua](https://vnfarmstay.vn/mua)
 
 Trang tổng: [https://vnfarmstay.vn/tuyen](https://vnfarmstay.vn/tuyen)
 
+## English
+
+English edition (machine-translated, 10 pages; articles and legal pages stay in Vietnamese):
+
+- [Home](https://vnfarmstay.vn/en)
+- [What is a farmstay](https://vnfarmstay.vn/en/what-is-farmstay)
+- [About us](https://vnfarmstay.vn/en/about)
+- [Contact](https://vnfarmstay.vn/en/contact)
+- [Farmstay verification method](https://vnfarmstay.vn/en/verification-method)
+- [For farmstay hosts](https://vnfarmstay.vn/en/for-hosts)
+- [Farmstay tours: regions and seasons map](https://vnfarmstay.vn/en/farmstay-tours)
+- [Farm experiences](https://vnfarmstay.vn/en/experiences)
+- [Journey routes](https://vnfarmstay.vn/en/routes)
+- [Seasonal calendar](https://vnfarmstay.vn/en/seasons)
+
 ## Lưu ý khi trích dẫn
 
 - Lịch mùa là nhịp chung của vùng; thời tiết từng năm có thể lệch. Luôn kèm khuyến nghị
