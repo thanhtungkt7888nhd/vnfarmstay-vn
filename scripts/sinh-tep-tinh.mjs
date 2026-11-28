@@ -14,7 +14,7 @@
  * Nay nó sinh từ `src/lib/site.ts` và dữ liệu vùng/khám phá — sai một chỗ là sai cả
  * web, nên không thể lệch riêng ở đây nữa.
  */
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync } from "node:fs";
 import { execSync } from "node:child_process";
 
 const ra = execSync(
@@ -35,6 +35,8 @@ const d = JSON.parse(ra.split("\n").pop());
 const U = d.SITE_URL;
 const ngay = new Date().toISOString().slice(0, 10);
 
+const BANG_EN = JSON.parse(readFileSync("src/i18n/dich/en.json", "utf8"));
+const en = (ten) => BANG_EN[ten] ?? ten;
 const TRANG_EN = [
   ["", "Home"],
   ["what-is-farmstay", "What is a farmstay"],
@@ -109,9 +111,15 @@ Trang tổng: [${U}/tuyen](${U}/tuyen)
 
 ## English
 
-English edition (machine-translated, 10 pages; articles and legal pages stay in Vietnamese):
+English edition (machine-translated, 26 pages; articles and legal pages stay in Vietnamese):
 
 ${TRANG_EN.map(([slug, ten]) => `- [${ten}](${U}/en${slug ? `/${slug}` : ""})`).join("\n")}
+
+Regions: ${d.VUNG.map((v) => `[${en(v.ten)}](${U}/en/regions/${v.slug})`).join(" · ")}
+
+Seasons: ${d.MUA.map((m) => `[${en(m.ten)}](${U}/en/seasons/${m.slug})`).join(" · ")}
+
+Routes: ${d.TUYEN.map((t) => `[${en(t.ten)}](${U}/en/routes/${t.slug})`).join(" · ")}
 
 ## Lưu ý khi trích dẫn
 

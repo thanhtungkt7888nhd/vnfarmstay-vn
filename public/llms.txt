@@ -77,7 +77,7 @@ Trang tổng: [https://vnfarmstay.vn/tuyen](https://vnfarmstay.vn/tuyen)
 
 ## English
 
-English edition (machine-translated, 10 pages; articles and legal pages stay in Vietnamese):
+English edition (machine-translated, 26 pages; articles and legal pages stay in Vietnamese):
 
 - [Home](https://vnfarmstay.vn/en)
 - [What is a farmstay](https://vnfarmstay.vn/en/what-is-farmstay)
@@ -89,6 +89,12 @@ English edition (machine-translated, 10 pages; articles and legal pages stay in 
 - [Farm experiences](https://vnfarmstay.vn/en/experiences)
 - [Journey routes](https://vnfarmstay.vn/en/routes)
 - [Seasonal calendar](https://vnfarmstay.vn/en/seasons)
+
+Regions: [Northeast Highlands](https://vnfarmstay.vn/en/regions/vung-cao-dong-bac) · [Northwest — Terraced Rice Paddies](https://vnfarmstay.vn/en/regions/tay-bac-ruong-bac-thang) · [Mộc Châu Plateau](https://vnfarmstay.vn/en/regions/cao-nguyen-moc-chau) · [Midland Tea Region](https://vnfarmstay.vn/en/regions/trung-du-che) · [Central Coast](https://vnfarmstay.vn/en/regions/duyen-hai-mien-trung) · [Central Highlands — Coffee Capital](https://vnfarmstay.vn/en/regions/tay-nguyen-ca-phe) · [Lang Biang Plateau](https://vnfarmstay.vn/en/regions/cao-nguyen-lam-vien) · [South Central Sun and Wind](https://vnfarmstay.vn/en/regions/nang-gio-nam-trung-bo) · [River Delta Orchards](https://vnfarmstay.vn/en/regions/miet-vuon-song-nuoc)
+
+Seasons: [Early Year — Flower Season](https://vnfarmstay.vn/en/seasons/dau-nam-mua-hoa) · [Mid-Year — Flooding and Fruit Season](https://vnfarmstay.vn/en/seasons/giua-nam-mua-nuoc-do) · [Late Summer to Autumn — Harvest Season](https://vnfarmstay.vn/en/seasons/cuoi-nam-mua-gat) · [End of Year — Coffee Harvest Season](https://vnfarmstay.vn/en/seasons/cuoi-nam-mua-thu-hoach)
+
+Routes: [Northeast — Northwest Loop](https://vnfarmstay.vn/en/routes/vong-cung-tay-bac) · [From Tea Hills to the Sea](https://vnfarmstay.vn/en/routes/tu-doi-che-ra-bien) · [From Highlands to Sun-Drenched Lands](https://vnfarmstay.vn/en/routes/cao-nguyen-xuong-nang-gio)
 
 ## Lưu ý khi trích dẫn
 
