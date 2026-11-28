@@ -397,7 +397,9 @@ export default async function TourFarmstayPage() {
                     href={`/vung/${v.slug}`}
                     style={{
                       marginTop: 16,
-                      display: "inline-block",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      minHeight: 44,
                       padding: "10px 20px",
                       borderRadius: 22,
                       border: "1px solid var(--gold-border)",
@@ -495,6 +497,8 @@ export default async function TourFarmstayPage() {
                       color: "var(--text-primary)",
                       fontSize: "1rem",
                       lineHeight: 1.5,
+                      padding: "10px 0",
+                      margin: "-10px 0",
                     }}
                   >
                     {dv(f.q)}
