@@ -26,6 +26,8 @@ import {
   TRAI_NGHIEM,
 } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
+import { khungMayChu } from "@/lib/khung-may-chu";
+import { boDoiUng } from "@/lib/ngon-ngu";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -42,6 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = timTuyen(slug);
   if (!t) return { title: "Không tìm thấy tuyến" };
   return buildMetadata({
+    doiUng: boDoiUng("/tuyen/[slug]", await params),
     /* Đuôi đầy đủ chỉ dùng khi tiêu đề còn vừa 60 ký tự sau khi layout nối " | vnfarmstay.vn". */
     title: tieuDeTuyen(t.ten),
     description: ghepMoTa([
@@ -63,6 +66,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function TuyenPage({ params }: Props) {
+  const { d, dv, duong } = await khungMayChu();
   const { slug } = await params;
   const tuyen = timTuyen(slug);
   if (!tuyen) notFound();
@@ -117,7 +121,7 @@ export default async function TuyenPage({ params }: Props) {
           }}
         >
           <span className="section-kicker reveal">
-            {tuyen.doDai} · {vung.length} điểm dừng
+            {dv(tuyen.doDai)} · {vung.length} {d("điểm dừng")}
           </span>
           <h1
             className="shine reveal"
@@ -128,7 +132,7 @@ export default async function TuyenPage({ params }: Props) {
               marginBottom: 16,
             }}
           >
-            {tuyen.ten}
+            {dv(tuyen.ten)}
           </h1>
           <p
             style={{
@@ -138,7 +142,7 @@ export default async function TuyenPage({ params }: Props) {
               lineHeight: 1.75,
             }}
           >
-            {tuyen.tomTat}
+            {dv(tuyen.tomTat)}
           </p>
         </section>
 
@@ -157,7 +161,7 @@ export default async function TuyenPage({ params }: Props) {
               marginBottom: 32,
             }}
           >
-            {tuyen.moDau}
+            {dv(tuyen.moDau)}
           </p>
 
           <div
@@ -185,10 +189,10 @@ export default async function TuyenPage({ params }: Props) {
                   marginBottom: 10,
                 }}
               >
-                Vì sao ba nơi này nối được với nhau
+                {d("Vì sao ba nơi này nối được với nhau")}
               </h2>
               <p style={{ color: "var(--text-muted)", lineHeight: 1.8 }}>
-                {tuyen.vaySaoNoiDuoc}
+                {dv(tuyen.vaySaoNoiDuoc)}
               </p>
             </section>
             <section
@@ -208,10 +212,10 @@ export default async function TuyenPage({ params }: Props) {
                   marginBottom: 10,
                 }}
               >
-                Đi vào quãng nào
+                {d("Đi vào quãng nào")}
               </h2>
               <p style={{ color: "var(--text-muted)", lineHeight: 1.8 }}>
-                {tuyen.muaHop}
+                {dv(tuyen.muaHop)}
               </p>
             </section>
           </div>
@@ -226,7 +230,7 @@ export default async function TuyenPage({ params }: Props) {
                 marginBottom: 20,
               }}
             >
-              Các điểm dừng theo thứ tự
+              {d("Các điểm dừng theo thứ tự")}
             </h2>
             <ol style={{ display: "grid", gap: 14, listStyle: "none" }}>
               {vung.map((v, i) => (
@@ -254,7 +258,7 @@ export default async function TuyenPage({ params }: Props) {
                         lineHeight: 1,
                       }}
                     >
-                      {String(i + 1).padStart(2, "0")}
+                      {dv(String(i + 1).padStart(2, "0"))}
                     </span>
                     <span style={{ display: "block" }}>
                       <span
@@ -267,7 +271,7 @@ export default async function TuyenPage({ params }: Props) {
                           marginBottom: 6,
                         }}
                       >
-                        {v.ten}
+                        {dv(v.ten)}
                       </span>
                       <span
                         style={{
@@ -276,7 +280,7 @@ export default async function TuyenPage({ params }: Props) {
                           lineHeight: 1.75,
                         }}
                       >
-                        {v.tomTat}
+                        {dv(v.tomTat)}
                       </span>
                     </span>
                   </a>

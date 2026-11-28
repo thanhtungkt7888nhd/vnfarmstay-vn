@@ -23,6 +23,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Farmstay } from "@/shared/types/farmstay";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
 /* Leaflet đụng `window` nên không dựng được ở máy chủ */
 const FarmstayMap = dynamic(
   () => import("./FarmstayMap").then((m) => m.FarmstayMap),
@@ -37,6 +38,7 @@ interface Props {
 }
 
 export function BanDoFarmstay({ farmstays, tieuDe, moTa }: Props) {
+  const { d, dv, duong } = useKhung();
   const oRef = useRef<HTMLDivElement>(null);
   const [daVaoManHinh, setDaVaoManHinh] = useState(false);
 
@@ -79,7 +81,7 @@ export function BanDoFarmstay({ farmstays, tieuDe, moTa }: Props) {
           marginBottom: moTa ? 6 : 16,
         }}
       >
-        {tieuDe}
+        {dv(tieuDe)}
       </h2>
       {moTa && (
         <p
@@ -90,7 +92,7 @@ export function BanDoFarmstay({ farmstays, tieuDe, moTa }: Props) {
             marginBottom: 16,
           }}
         >
-          {moTa}
+          {dv(moTa)}
         </p>
       )}
 
@@ -139,7 +141,7 @@ export function BanDoFarmstay({ farmstays, tieuDe, moTa }: Props) {
                 textDecoration: "none",
               }}
             >
-              {f.ten}
+              {dv(f.ten)}
             </Link>
           </li>
         ))}

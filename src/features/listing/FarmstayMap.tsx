@@ -5,6 +5,7 @@ import type { Map as LeafletMap, Marker } from "leaflet";
 import { timVung } from "@/features/vung/data";
 import type { Farmstay } from "@/shared/types/farmstay";
 
+import { useKhung } from "@/shared/ui/da-ngon-ngu/useKhung";
 interface Props {
   farmstays: Farmstay[];
 }
@@ -26,6 +27,7 @@ function thoatHtml(s: string): string {
 
 /** Leaflet map — tích hợp từ roi-calculator.html của nhahoachdinh.vn */
 export function FarmstayMap({ farmstays }: Props) {
+  const { d, duong } = useKhung();
   const mapRef = useRef<HTMLDivElement>(null);
   const mapInstanceRef = useRef<LeafletMap | null>(null);
   const markersRef = useRef<Marker[]>([]);
@@ -95,7 +97,7 @@ export function FarmstayMap({ farmstays }: Props) {
           .bindPopup(
             `<strong style="font-size:0.9rem">${thoatHtml(f.ten)}</strong>` +
               `<br/><span style="font-size:0.8125rem">${thoatHtml(tenVung)}</span>` +
-              `<br/><a href="/farmstay/${encodeURIComponent(f.slug)}">Xem hồ sơ farm →</a>`,
+              `<br/><a href={duong("/farmstay/${encodeURIComponent(f.slug)}")}>{d("Xem hồ sơ farm →")}</a>`,
             { maxWidth: 220 }
           );
         markersRef.current.push(marker);
@@ -107,7 +109,7 @@ export function FarmstayMap({ farmstays }: Props) {
     <div
       ref={mapRef}
       style={{ width: "100%", height: "100%", minHeight: 400 }}
-      aria-label="Bản đồ vị trí farmstay"
+      aria-label={d("Bản đồ vị trí farmstay")}
     />
   );
 }

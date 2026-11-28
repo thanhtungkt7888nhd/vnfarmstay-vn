@@ -11,4 +11,7 @@ export const DOI_UNG: Record<string, string> = {
   "/trai-nghiem": "/experiences",
   "/tuyen": "/routes",
   "/mua": "/seasons",
+  "/tuyen/[slug]": "/routes/[slug]",
+  "/mua/[slug]": "/seasons/[slug]",
+  "/vung/[slug]": "/regions/[slug]",
 };

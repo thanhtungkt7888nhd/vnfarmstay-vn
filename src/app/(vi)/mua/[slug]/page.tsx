@@ -19,6 +19,8 @@ import { ghepMoTa, tenVungNgan } from "@/lib/mo-ta-meta";
 import { graph, collectionPageSchema, breadcrumbSchema } from "@/lib/schema";
 import { MUA, timMua, layVung, TRAI_NGHIEM } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
+import { khungMayChu } from "@/lib/khung-may-chu";
+import { boDoiUng } from "@/lib/ngon-ngu";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -37,6 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   /* Tiêu đề dùng `thang` chứ không dùng `ten` dài: máy kiểm đo được 3/4 trang mùa
      có tiêu đề 73–80 ký tự, quá ngưỡng dễ bị cắt trong kết quả tìm kiếm. */
   return buildMetadata({
+    doiUng: boDoiUng("/mua/[slug]", await params),
     title: `Đi farmstay ${mua.thang.toLowerCase()}`,
     description: ghepMoTa([
       [mua.tomTat],
@@ -55,6 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function MuaPage({ params }: Props) {
+  const { d, dv, duong } = await khungMayChu();
   const { slug } = await params;
   const mua = timMua(slug);
   if (!mua) notFound();
@@ -102,7 +106,7 @@ export default async function MuaPage({ params }: Props) {
             textAlign: "center",
           }}
         >
-          <span className="section-kicker reveal">{mua.thang}</span>
+          <span className="section-kicker reveal">{dv(mua.thang)}</span>
           <h1
             className="shine reveal"
             style={{
@@ -112,7 +116,7 @@ export default async function MuaPage({ params }: Props) {
               marginBottom: 16,
             }}
           >
-            {mua.ten}
+            {dv(mua.ten)}
           </h1>
           <p
             style={{
@@ -122,7 +126,7 @@ export default async function MuaPage({ params }: Props) {
               lineHeight: 1.75,
             }}
           >
-            {mua.tomTat}
+            {dv(mua.tomTat)}
           </p>
         </section>
 
@@ -139,7 +143,7 @@ export default async function MuaPage({ params }: Props) {
               marginBottom: 32,
             }}
           >
-            {mua.moDau}
+            {dv(mua.moDau)}
           </p>
 
           <section
@@ -160,10 +164,10 @@ export default async function MuaPage({ params }: Props) {
                 marginBottom: 12,
               }}
             >
-              Nhịp việc nhà nông trong quãng này
+              {d("Nhịp việc nhà nông trong quãng này")}
             </h2>
             <p style={{ color: "var(--text-muted)", lineHeight: 1.85 }}>
-              {mua.nhipViec}
+              {dv(mua.nhipViec)}
             </p>
           </section>
 
@@ -177,7 +181,7 @@ export default async function MuaPage({ params }: Props) {
                 marginBottom: 8,
               }}
             >
-              Vùng nào đang vào độ đẹp
+              {d("Vùng nào đang vào độ đẹp")}
             </h2>
             <p
               style={{
@@ -187,9 +191,9 @@ export default async function MuaPage({ params }: Props) {
                 maxWidth: 660,
               }}
             >
-              Lịch mùa là nhịp chung của vùng, còn thời tiết mỗi năm mỗi khác.
-              Người biết chắc nhất luôn là người đang đứng trên mảnh đất đó —
-              hỏi chủ farm trước khi đặt vé.
+              {d(
+                "Lịch mùa là nhịp chung của vùng, còn thời tiết mỗi năm mỗi khác. Người biết chắc nhất luôn là người đang đứng trên mảnh đất đó — hỏi chủ farm trước khi đặt vé."
+              )}
             </p>
             <div style={{ display: "grid", gap: 14 }}>
               {vung.map((v) => (
@@ -215,7 +219,7 @@ export default async function MuaPage({ params }: Props) {
                       marginBottom: 6,
                     }}
                   >
-                    {v.ten}
+                    {dv(v.ten)}
                   </span>
                   <span
                     style={{
@@ -227,7 +231,7 @@ export default async function MuaPage({ params }: Props) {
                       marginBottom: 10,
                     }}
                   >
-                    {v.diaDanh}
+                    {dv(v.diaDanh)}
                   </span>
                   <span
                     style={{
@@ -236,7 +240,7 @@ export default async function MuaPage({ params }: Props) {
                       lineHeight: 1.75,
                     }}
                   >
-                    {v.muaDep}
+                    {dv(v.muaDep)}
                   </span>
                 </a>
               ))}

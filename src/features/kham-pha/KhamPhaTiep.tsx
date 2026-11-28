@@ -1,3 +1,4 @@
+import { khungMayChu } from "@/lib/khung-may-chu";
 /**
  * Khối "Khám phá tiếp" — dùng chung cho trang vùng, trải nghiệm, mùa và tuyến.
  *
@@ -18,7 +19,7 @@ export interface MucKhamPha {
   vaySao: string;
 }
 
-export function KhamPhaTiep({
+export async function KhamPhaTiep({
   tieuDe = "Khám phá tiếp",
   dan,
   muc,
@@ -28,6 +29,7 @@ export function KhamPhaTiep({
   dan?: string;
   muc: MucKhamPha[];
 }) {
+  const { d, dv, duong } = await khungMayChu();
   if (muc.length === 0) return null;
 
   return (
@@ -49,7 +51,7 @@ export function KhamPhaTiep({
           marginBottom: dan ? 10 : 20,
         }}
       >
-        {tieuDe}
+        {dv(tieuDe)}
       </h2>
       {dan && (
         <p
@@ -60,7 +62,7 @@ export function KhamPhaTiep({
             maxWidth: 640,
           }}
         >
-          {dan}
+          {dv(dan)}
         </p>
       )}
       <div
@@ -73,7 +75,7 @@ export function KhamPhaTiep({
         {muc.map((m) => (
           <a
             key={m.href}
-            href={m.href}
+            href={duong(m.href)}
             style={{
               display: "block",
               background: "var(--bg-card)",
@@ -92,7 +94,7 @@ export function KhamPhaTiep({
                 color: "var(--gold)",
               }}
             >
-              {m.loai}
+              {dv(m.loai)}
             </span>
             <span
               style={{
@@ -104,7 +106,7 @@ export function KhamPhaTiep({
                 margin: "8px 0 8px",
               }}
             >
-              {m.nhan}
+              {dv(m.nhan)}
             </span>
             <span
               style={{
@@ -114,7 +116,7 @@ export function KhamPhaTiep({
                 lineHeight: 1.7,
               }}
             >
-              {m.vaySao}
+              {dv(m.vaySao)}
             </span>
           </a>
         ))}

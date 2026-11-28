@@ -40,6 +40,8 @@ import {
   tuyenTheoVung,
 } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
+import { khungMayChu } from "@/lib/khung-may-chu";
+import { boDoiUng } from "@/lib/ngon-ngu";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -87,6 +89,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!vung) return { title: "Không tìm thấy vùng" };
 
   return buildMetadata({
+    doiUng: boDoiUng("/vung/[slug]", await params),
     // Không tự nối đuôi thương hiệu vào đây: `layout.tsx` đã có khuôn
     // `%s | vnfarmstay.vn`, nối thêm sẽ thành hai đuôi chồng nhau và tiêu đề dài
     // quá mức hiển thị trên trang kết quả tìm kiếm.
@@ -112,6 +115,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function VungPage({ params }: Props) {
+  const { d: dk, dv, duong } = await khungMayChu();
   const { slug } = await params;
   const vung = timVung(slug);
   if (!vung) notFound();
@@ -191,7 +195,7 @@ export default async function VungPage({ params }: Props) {
             textAlign: "center",
           }}
         >
-          <span className="section-kicker reveal">{vung.diaDanh}</span>
+          <span className="section-kicker reveal">{dv(vung.diaDanh)}</span>
           <h1
             className="shine reveal"
             style={{
@@ -203,7 +207,7 @@ export default async function VungPage({ params }: Props) {
               margin: "0 auto 18px",
             }}
           >
-            Farmstay tại {vung.ten}
+            {dk("Farmstay tại")} {dv(vung.ten)}
           </h1>
           <p
             style={{
@@ -213,7 +217,7 @@ export default async function VungPage({ params }: Props) {
               lineHeight: 1.8,
             }}
           >
-            {vung.tomTat}
+            {dv(vung.tomTat)}
           </p>
         </section>
 
@@ -237,10 +241,10 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 14,
               }}
             >
-              Điều gì làm nên vùng đất này
+              {dk("Điều gì làm nên vùng đất này")}
             </h2>
             <p style={{ color: "var(--text-muted)", lineHeight: 1.9 }}>
-              {vung.dacTrung}
+              {dv(vung.dacTrung)}
             </p>
           </section>
 
@@ -254,7 +258,7 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 18,
               }}
             >
-              Cần biết trước khi đi
+              {dk("Cần biết trước khi đi")}
             </h2>
             {/* 4 thẻ ⇒ lưới 2 cột. Trước đó `minmax(260px,1fr)` cho ra 3 cột trong
                 khung 880px, nên thẻ thứ tư rơi xuống một mình và để trống hai ô. */}
@@ -286,7 +290,7 @@ export default async function VungPage({ params }: Props) {
                       marginBottom: 10,
                     }}
                   >
-                    {k.nhan}
+                    {dv(k.nhan)}
                   </dt>
                   <dd
                     style={{
@@ -296,7 +300,7 @@ export default async function VungPage({ params }: Props) {
                       fontSize: "0.95rem",
                     }}
                   >
-                    {k.noiDung}
+                    {dv(k.noiDung)}
                   </dd>
                 </div>
               ))}
@@ -313,7 +317,7 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 14,
               }}
             >
-              Việc nhà nông làm thử được ở đây
+              {dk("Việc nhà nông làm thử được ở đây")}
             </h2>
             <ul style={{ display: "grid", gap: 10 }}>
               {vung.viecNhaNong.map((v) => (
@@ -326,7 +330,7 @@ export default async function VungPage({ params }: Props) {
                     borderLeft: "2px solid var(--gold-border)",
                   }}
                 >
-                  {v}
+                  {dv(v)}
                 </li>
               ))}
             </ul>
@@ -340,16 +344,16 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 40,
               }}
             >
-              {DIEM_DEN_NGOAI[vung.slug].truoc}{" "}
+              {dv(DIEM_DEN_NGOAI[vung.slug].truoc)}{" "}
               <a
                 href={DIEM_DEN_NGOAI[vung.slug].url}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: "var(--gold)" }}
               >
-                {DIEM_DEN_NGOAI[vung.slug].anchor}
+                {dv(DIEM_DEN_NGOAI[vung.slug].anchor)}
               </a>
-              {DIEM_DEN_NGOAI[vung.slug].sau}
+              {dv(DIEM_DEN_NGOAI[vung.slug].sau)}
             </p>
           )}
 
@@ -372,14 +376,14 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 12,
               }}
             >
-              Farmstay ở {vung.ten}
+              {dk("Farmstay ở")} {dv(vung.ten)}
             </h2>
             {farmstayCuaVung.length > 0 ? (
               /* Bản đồ + danh sách liên kết đi kèm. Khối tự ẩn khi vùng chưa có
                  farm nào, nên nhánh này chỉ chạy khi thật sự có gì để chỉ. */
               <BanDoFarmstay
                 farmstays={farmTrongVung}
-                tieuDe={`Farmstay trên bản đồ ${vung.ten}`}
+                tieuDe={`${dk("Farmstay trên bản đồ")} ${vung.ten}`}
                 moTa="Bấm một điểm trên bản đồ để mở hồ sơ farm. Danh sách bên dưới đi tới đúng những nơi ấy."
               />
             ) : (
@@ -391,12 +395,12 @@ export default async function VungPage({ params }: Props) {
                     marginBottom: 16,
                   }}
                 >
-                  Chưa có hồ sơ farmstay nào của vùng này trên trang. Chúng ta
-                  chỉ đăng những nơi đã đi tới tận nơi, nên danh sách sẽ dày lên
-                  từng cái một chứ không đầy ngay.
+                  {dk(
+                    "Chưa có hồ sơ farmstay nào của vùng này trên trang. Chúng ta chỉ đăng những nơi đã đi tới tận nơi, nên danh sách sẽ dày lên từng cái một chứ không đầy ngay."
+                  )}
                 </p>
                 <a
-                  href="/dang-farmstay"
+                  href={duong("/dang-farmstay")}
                   data-su-kien="join_ecosystem_cta_click"
                   data-sk-tu={`vung/${vung.slug}`}
                   style={{
@@ -410,7 +414,8 @@ export default async function VungPage({ params }: Props) {
                     textDecoration: "none",
                   }}
                 >
-                  Bạn có farmstay ở {vung.ten}? Giới thiệu với chúng ta →
+                  {dk("Bạn có farmstay ở")} {dv(vung.ten)}
+                  {dk("? Giới thiệu với chúng ta →")}
                 </a>
               </>
             )}
@@ -427,7 +432,7 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 6,
               }}
             >
-              Điểm đến tiếp theo trên hành trình
+              {dk("Điểm đến tiếp theo trên hành trình")}
             </h2>
             <p
               style={{
@@ -436,7 +441,8 @@ export default async function VungPage({ params }: Props) {
                 marginBottom: 18,
               }}
             >
-              Hai vùng gần {vung.ten} nhất — nối được vào cùng một chuyến đi.
+              {dk("Hai vùng gần")} {dv(vung.ten)}{" "}
+              {dk("nhất — nối được vào cùng một chuyến đi.")}
             </p>
             <div
               style={{
@@ -471,7 +477,7 @@ export default async function VungPage({ params }: Props) {
                       marginBottom: 8,
                     }}
                   >
-                    {v.ten}
+                    {dv(v.ten)}
                   </span>
                   <span
                     style={{
@@ -480,7 +486,7 @@ export default async function VungPage({ params }: Props) {
                       lineHeight: 1.75,
                     }}
                   >
-                    {v.tomTat}
+                    {dv(v.tomTat)}
                   </span>
                 </a>
               ))}
@@ -499,11 +505,11 @@ export default async function VungPage({ params }: Props) {
                 fontSize: "1rem",
               }}
             >
-              Nội dung vùng rà soát lần cuối 19/08/2026. Lịch mùa là nhịp chung
-              của vùng — thời tiết mỗi năm mỗi khác, nên hãy hỏi lại chủ farm
-              trước khi đặt vé.{" "}
+              {dk(
+                "Nội dung vùng rà soát lần cuối 19/08/2026. Lịch mùa là nhịp chung của vùng — thời tiết mỗi năm mỗi khác, nên hãy hỏi lại chủ farm trước khi đặt vé."
+              )}{" "}
               <a
-                href="/tour-farmstay"
+                href={duong("/tour-farmstay")}
                 style={{
                   /* ≥44px — đo 26/08/2026 chỉ được 41px. Nằm cuối một đoạn văn
                      nên dùng inline-flex để không đẩy lệch dòng chữ quanh nó. */
@@ -513,7 +519,7 @@ export default async function VungPage({ params }: Props) {
                   color: "var(--gold)",
                 }}
               >
-                Xem bản đồ đủ 9 vùng →
+                {dk("Xem bản đồ đủ 9 vùng →")}
               </a>
             </p>
           </section>
