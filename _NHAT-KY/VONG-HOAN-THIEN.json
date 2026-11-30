@@ -304,6 +304,13 @@
       "pha": null,
       "luc": "2026-11-30T08:16:58.206Z",
       "xong_luc": null
+    },
+    {
+      "stt": 2,
+      "noi_dung": "sec.7: them buoc npm audit chan HIGH/CRITICAL vao .github/workflows/ci.yml - se lam CI do neu con lo hong",
+      "pha": null,
+      "luc": "2026-11-30T08:16:58.426Z",
+      "xong_luc": null
     }
   ]
 }
