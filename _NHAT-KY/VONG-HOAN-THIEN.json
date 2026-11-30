@@ -253,19 +253,19 @@
     {
       "pha": "8b",
       "skill": "thiet-ke-tuong-tac",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:23:08.019Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 2 chi doi chu dich meta, khong dung giao dien",
       "gac": null
     },
     {
