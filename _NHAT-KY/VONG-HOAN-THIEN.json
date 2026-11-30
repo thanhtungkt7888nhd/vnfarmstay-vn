@@ -137,19 +137,19 @@
     {
       "pha": "5",
       "skill": "nang-cap-bai-viet",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:16:57.685Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "phieu pha 1: khong bai nao co van de noi dung da xac dinh; aeo.12 chi 1 tra loi FAQ 76 tu xu o pha 4",
       "gac": null
     },
     {
