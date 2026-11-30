@@ -30,6 +30,10 @@ import { fileURLToPath } from 'node:url';
 // tạm, gồm cả tệp chưa commit) để máy đọc so NỘI DUNG mã, không so giờ: luồng "sửa → build → chụp →
 // commit" vẫn khớp, không báo oan. Ghi kèm danh sách đường loại trừ để bên đọc so đúng tập đường lúc chụp.
 export const DAU_CHUP = '.dau-chup.json';
+/** Thư mục App Router của web: `src/app` (khung chuẩn) hoặc `app/` ở gốc (web không dùng `src/`). Cả hai có thì `src/app` thắng; không có thì null. */
+export function timThuMucApp(root) {
+  return ['src/app', 'app'].map(d => join(root, d)).find(d => existsSync(d) && statSync(d).isDirectory()) || null;
+}
 /** Đường không làm đổi HTML dựng ra (sổ sách, ghi chú) — bỏ khi so ảnh chụp với mã. */
 export const NGOAI_MA = [':(exclude).kiem-snapshot', ':(exclude)_NHAT-KY', ':(exclude).claude', ':(exclude)docs', ':(exclude,glob)*.md', ':(exclude).van-tay-bo-cuc.json'];
 
@@ -65,11 +69,11 @@ if (LA_CHINH) await chinh();
 
 async function chinh() {
   const ROOT = process.argv[2] || '.';
-  const APP_DIR = join(ROOT, 'src/app');
+  const APP_DIR = timThuMucApp(ROOT);
   const OUT_DIR = join(ROOT, '.kiem-snapshot');
   const CONFIG_FILE = join(ROOT, 'snapshot-routes.config.json');
 
-  if (!existsSync(APP_DIR)) { console.error('❌ Không tìm thấy src/app — không phải project Next.js App Router'); process.exit(2); }
+  if (!APP_DIR) { console.error('❌ Không tìm thấy src/app lẫn app/ ở gốc — không phải project Next.js App Router'); process.exit(2); }
   if (!existsSync(join(ROOT, '.next'))) { console.error('❌ Chưa có .next/ — chạy `npm run build` trước khi snapshot'); process.exit(2); }
 
   /** Các mã tiếng ngoại (mọi mã trừ mã đầu = bản gốc) từ src/i18n/cau-hinh.ts; không có tệp thì rỗng. */
@@ -102,7 +106,7 @@ async function chinh() {
   })(APP_DIR, '');
   if (['page.tsx', 'page.js', 'page.jsx'].some(pf => existsSync(join(APP_DIR, pf)))) routes.add('/');
 
-  if (!routes.size) { console.error('❌ Không dò được route tĩnh nào từ src/app — kiểm cấu trúc thư mục'); process.exit(2); }
+  if (!routes.size) { console.error('❌ Không dò được route tĩnh nào từ src/app hay app/ — kiểm cấu trúc thư mục'); process.exit(2); }
 
   // ---------- đọc route-list skip (F-03) + cảnh báo orphan (F-02) ----------
   const skipMap = new Map(); // path → reason
