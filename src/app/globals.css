@@ -1194,6 +1194,7 @@ header button[aria-expanded] {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
+    min-width: 44px;
     color: var(--text-dim);
     transition: color 0.2s var(--ease);
   }
