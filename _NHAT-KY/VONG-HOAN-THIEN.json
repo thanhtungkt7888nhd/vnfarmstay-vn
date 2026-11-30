@@ -21,18 +21,27 @@
     {
       "pha": "0",
       "skill": "dong-bo-doi-web",
-      "trang_thai": "DANG",
+      "trang_thai": "DAT",
       "phu_thuoc": [],
       "lan_thu": 1,
       "mo_luc": "2026-11-30T08:14:31.677Z",
       "moc": "ebfd98308ef26a6800af8e87d453e8667add2ace",
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "dong_luc": "2026-11-30T08:14:53.257Z",
+      "bang_chung": [
+        {
+          "loai": "commit",
+          "gia_tri": "8a1c655bcf357e39d2edf610bf4254e16b463b33",
+          "kiem_luc": "2026-11-30T08:14:53.199Z"
+        }
+      ],
+      "commit": "ebfd983..8d8bcc4",
+      "so_commit": 2,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
     },
     {
       "pha": "1",
