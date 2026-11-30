@@ -25,6 +25,8 @@ import {
   MUA,
 } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
+import { khungMayChu } from "@/lib/khung-may-chu";
+import { boDoiUng } from "@/lib/ngon-ngu";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -41,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const tn = timTraiNghiem(slug);
   if (!tn) return { title: "Không tìm thấy trải nghiệm" };
-  return buildMetadata({
+  return buildMetadata({ doiUng: boDoiUng("/trai-nghiem/[slug]", await params),
     title: `${tn.ten} tại farmstay Việt Nam`,
     description: ghepMoTa([
       [tn.tomTat],
@@ -56,6 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function TraiNghiemPage({ params }: Props) {
+  const { d, dv } = await khungMayChu();
   const { slug } = await params;
   const tn = timTraiNghiem(slug);
   if (!tn) notFound();
@@ -86,7 +89,7 @@ export default async function TraiNghiemPage({ params }: Props) {
       href: `/vung/${v.slug}`,
       nhan: v.ten,
       loai: "Vùng đất",
-      vaySao: `Vùng có ${tn.ten.toLowerCase()} — ${v.tomTat}`,
+      vaySao: `${d("Vùng có")} ${String(dv(tn.ten)).toLowerCase()} — ${dv(v.tomTat)}`,
     })),
     ...muaLienQuan.slice(0, 2).map((m) => {
       const trung = vung.filter((v) => m.vungSlugs.includes(v.slug));
@@ -94,7 +97,7 @@ export default async function TraiNghiemPage({ params }: Props) {
         href: `/mua/${m.slug}`,
         nhan: m.ten,
         loai: "Mùa",
-        vaySao: `${m.thang} — ${trung.map((v) => v.ten).join(" · ")} vào độ đẹp.`,
+        vaySao: `${dv(m.thang)} — ${trung.map((v) => dv(v.ten)).join(" · ")} ${d("vào độ đẹp.")}`,
       };
     }),
   ];
@@ -112,7 +115,7 @@ export default async function TraiNghiemPage({ params }: Props) {
             textAlign: "center",
           }}
         >
-          <span className="section-kicker reveal">Trải nghiệm nhà nông</span>
+          <span className="section-kicker reveal">{d("Trải nghiệm nhà nông")}</span>
           <h1
             className="shine reveal"
             style={{
@@ -122,7 +125,7 @@ export default async function TraiNghiemPage({ params }: Props) {
               marginBottom: 16,
             }}
           >
-            {tn.ten}
+            {dv(tn.ten)}
           </h1>
           <p
             style={{
@@ -132,7 +135,7 @@ export default async function TraiNghiemPage({ params }: Props) {
               lineHeight: 1.75,
             }}
           >
-            {tn.tomTat}
+            {dv(tn.tomTat)}
           </p>
         </section>
 
@@ -151,7 +154,7 @@ export default async function TraiNghiemPage({ params }: Props) {
               marginBottom: 40,
             }}
           >
-            {tn.moDau}
+            {dv(tn.moDau)}
           </p>
 
           <section style={{ marginBottom: 40 }}>
@@ -164,7 +167,7 @@ export default async function TraiNghiemPage({ params }: Props) {
                 marginBottom: 16,
               }}
             >
-              Bạn thật sự làm gì khi tới nơi
+              {d("Bạn thật sự làm gì khi tới nơi")}
             </h2>
             <ul style={{ display: "grid", gap: 12 }}>
               {tn.viecLam.map((v) => (
@@ -179,7 +182,7 @@ export default async function TraiNghiemPage({ params }: Props) {
                     lineHeight: 1.7,
                   }}
                 >
-                  {v}
+                  {dv(v)}
                 </li>
               ))}
             </ul>
@@ -203,10 +206,10 @@ export default async function TraiNghiemPage({ params }: Props) {
                 marginBottom: 12,
               }}
             >
-              Nên biết trước khi đi
+              {d("Nên biết trước khi đi")}
             </h2>
             <p style={{ color: "var(--text-muted)", lineHeight: 1.85 }}>
-              {tn.nenBiet}
+              {dv(tn.nenBiet)}
             </p>
           </section>
 
