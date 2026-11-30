@@ -80,7 +80,7 @@ export function FarmstayMap({ farmstays }: Props) {
       markersRef.current = [];
 
       const goldIcon = L.divIcon({
-        html: '<div style="background:#d4a853;width:14px;height:14px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.4)"></div>',
+        html: '<div style="background:#1c4122;width:14px;height:14px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.4)"></div>',
         iconSize: [14, 14],
         iconAnchor: [7, 7],
         className: "",

@@ -19,11 +19,12 @@ export default function AppleIcon() {
         height: 180,
         borderRadius: 36,
         display: "flex",
+        background: "#1c4122",
         // Dùng ẢNH NỀN chứ không thẻ <img>: mỗi web cấu hình eslint một kiểu, có web khai quy tắc
         // no-img-element có web không — dòng tắt cảnh báo trỏ tới quy tắc không tồn tại làm HOOK
         // pre-commit gãy (đã trả giá 19/08 trên dakago-vn). Ảnh nền tránh hẳn chuyện đó.
         backgroundImage: `url(${uri})`,
-        backgroundSize: "contain",
+        backgroundSize: "72%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
       }}

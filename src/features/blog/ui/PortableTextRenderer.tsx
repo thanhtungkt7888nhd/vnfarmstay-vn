@@ -44,7 +44,7 @@ function renderMark(
         <code
           key={mark}
           style={{
-            background: "rgba(255,255,255,0.06)",
+            background: "rgba(28,65,34,0.06)",
             padding: "2px 6px",
             borderRadius: 4,
             fontFamily: "monospace",
@@ -113,7 +113,7 @@ function renderBlock(block: SanityBlock, laDoanDau = false): React.ReactNode {
   const baseStyle: React.CSSProperties = {
     // --font-be-vietnam là biến MA (web khai --font-body cho DM Sans) — biến
     // không tồn tại làm cả khai báo hỏng, chữ thân bài rơi về font mặc định.
-    fontFamily: 'var(--font-body), "DM Sans", sans-serif',
+    fontFamily: 'var(--font-body), "Lato", sans-serif',
     color: "var(--text-primary)",
     lineHeight: 1.8,
   };

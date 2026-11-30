@@ -83,9 +83,9 @@ export default async function TourFarmstayPage() {
       <main id="main" style={{ background: "var(--bg-deep)" }}>
         {/* ── Hero ── */}
         <section
-          className="plasma-bg motif-x"
+          className="plasma-bg motif-x nen-rung"
           style={{
-            background: "linear-gradient(160deg,#0f2318,#1a4a2e 55%,#0f2318)",
+            background: "linear-gradient(160deg,#143018,#1c4122 55%,#143018)",
             padding: "72px 24px 80px",
             textAlign: "center",
           }}

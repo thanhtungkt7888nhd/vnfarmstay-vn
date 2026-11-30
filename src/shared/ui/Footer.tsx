@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
@@ -90,19 +91,7 @@ export async function Footer() {
         >
           {d("Bạn có farmstay muốn chia sẻ với cộng\u00a0đồng?")}
         </p>
-        <Link
-          href={duong("/dang-farmstay")}
-          style={{
-            display: "inline-block",
-            padding: "9px 24px",
-            borderRadius: 20,
-            border: "1px solid var(--gold-border)",
-            color: "var(--gold)",
-            fontSize: "0.8125rem",
-            fontWeight: 600,
-            transition: "var(--transition)",
-          }}
-        >
+        <Link href={duong("/dang-farmstay")} className="nav-ghost">
           {d("Giới thiệu farmstay →")}
         </Link>
       </div>
@@ -111,21 +100,32 @@ export async function Footer() {
         <div className="mx-auto mb-10 grid max-w-7xl grid-cols-1 gap-8 md:grid-cols-5">
           {/* Brand */}
           <div>
-            <div
-              style={{
-                fontFamily: "var(--font-display), serif",
-                fontSize: "1.35rem",
-                fontWeight: 700,
-                color: "var(--gold)",
-              }}
+            <Link
+              href={duong("/")}
+              aria-label={d("vnfarmstay.vn — Trang chủ")}
+              className="logo-link"
+              style={{ marginRight: 0 }}
             >
-              vnfarmstay
+              <Image
+                src="/logo-x.png"
+                alt=""
+                aria-hidden
+                width={40}
+                height={40}
+                style={{ height: 40, width: 40, objectFit: "contain" }}
+              />
               <span
-                style={{ color: "var(--text-primary)", fontStyle: "italic" }}
+                style={{
+                  fontFamily: "var(--font-display), 'Lora', Georgia, serif",
+                  fontSize: "1.35rem",
+                  fontWeight: 700,
+                  color: "var(--gold)",
+                  marginLeft: 10,
+                }}
               >
-                .vn
+                vnfarmstay.vn
               </span>
-            </div>
+            </Link>
             <p
               className="mt-3 text-sm"
               style={{ color: "var(--text-dim)", lineHeight: 1.7 }}
@@ -150,18 +150,14 @@ export async function Footer() {
               >
                 {dv(title)}
               </h2>
-              <ul className="space-y-2">
+              <ul className="space-y-0">
                 {links.map((link) => {
                   const isExternal = link.href.startsWith("http");
                   return (
                     <li key={link.href}>
                       <Link
                         href={duong(link.href)}
-                        className="text-sm"
-                        style={{
-                          color: "var(--text-dim)",
-                          transition: "var(--transition)",
-                        }}
+                        className="footer-link text-sm"
                         {...(isExternal
                           ? {
                               target: "_blank",
@@ -178,23 +174,29 @@ export async function Footer() {
             </div>
           ))}
         </div>
-
+      </div>
+      {/* Dải thương hiệu cuối trang — xanh rừng #1c4122 (khuôn xuyenvietfarmstay.vn) */}
+      <div className="nen-rung" style={{ background: "#1c4122" }}>
         <div
-          className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 pt-6 text-[0.8125rem] md:flex-row"
-          style={{
-            borderTop: "1px solid var(--border)",
-            color: "var(--text-dim)",
-          }}
+          className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-6 text-[0.8125rem] md:flex-row"
+          style={{ color: "rgba(240,235,224,0.8)" }}
         >
           <p>
             {d("© 2026 vnfarmstay.vn. Nền tảng du lịch nông nghiệp Việt Nam.")}
           </p>
           <div className="flex gap-4">
-            <Link href={duong("/chinh-sach-bao-mat")}>
+            <Link
+              href={duong("/chinh-sach-bao-mat")}
+              className="footer-bar-link"
+            >
               {d("Chính sách bảo mật")}
             </Link>
-            <Link href={duong("/dieu-khoan")}>{d("Điều khoản sử dụng")}</Link>
-            <Link href={duong("/sitemap.xml")}>Sitemap</Link>
+            <Link href={duong("/dieu-khoan")} className="footer-bar-link">
+              {d("Điều khoản sử dụng")}
+            </Link>
+            <Link href={duong("/sitemap.xml")} className="footer-bar-link">
+              Sitemap
+            </Link>
           </div>
         </div>
       </div>

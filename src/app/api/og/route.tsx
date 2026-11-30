@@ -1,7 +1,7 @@
 /**
  * Dynamic OG image generator — /api/og?title=...&subtitle=...
  * Dùng @vercel/og (Next.js ImageResponse) để tạo ảnh 1200×630px.
- * Hiển thị logo + tiêu đề + nền gradient xanh đậm của vnfarmstay.vn.
+ * Hiển thị logo + tiêu đề + nền gradient xanh rừng (bộ nhận diện 30/11/2026) của vnfarmstay.vn.
  */
 import { ImageResponse } from "next/og";
 import type { NextRequest } from "next/server";
@@ -33,7 +33,7 @@ export async function GET(req: NextRequest) {
         justifyContent: "flex-end",
         padding: "64px 72px",
         background:
-          "linear-gradient(135deg, #0a1a0f 0%, #0f2318 60%, #1a3a25 100%)",
+          "linear-gradient(135deg, #143018 0%, #1c4122 60%, #2e6d37 100%)",
         fontFamily: "serif",
       }}
     >
@@ -45,7 +45,7 @@ export async function GET(req: NextRequest) {
           left: 0,
           right: 0,
           height: 4,
-          background: "#c4a046",
+          background: "#b1cb08",
         }}
       />
 
@@ -64,10 +64,10 @@ export async function GET(req: NextRequest) {
             được sửa cùng ngày, nhưng máy sinh ảnh mạng xã hội bị bỏ sót — nên MỌI
             lần chia sẻ trang lên mạng đều phát ra tên thương hiệu sai. Chỉ lộ ra khi
             mở tấm ảnh sinh ra mà NHÌN, đọc mã không thấy. */}
-        <span style={{ color: "#e8d5a3", fontSize: 22, fontWeight: 700 }}>
+        <span style={{ color: "#f7f3ec", fontSize: 22, fontWeight: 700 }}>
           vnfarmstay
         </span>
-        <span style={{ color: "#c4a046", fontSize: 22, fontWeight: 700 }}>
+        <span style={{ color: "#e8c96a", fontSize: 22, fontWeight: 700 }}>
           .vn
         </span>
       </div>
@@ -91,7 +91,7 @@ export async function GET(req: NextRequest) {
         style={{
           fontSize: title.length > 60 ? 38 : 48,
           fontWeight: 700,
-          color: "#e8d5a3",
+          color: "#f7f3ec",
           lineHeight: 1.25,
           marginBottom: 20,
           maxWidth: 900,
@@ -104,7 +104,7 @@ export async function GET(req: NextRequest) {
       <div
         style={{
           fontSize: 22,
-          color: "#8aab94",
+          color: "#d9e6cf",
           lineHeight: 1.5,
           maxWidth: 760,
         }}
@@ -123,7 +123,7 @@ export async function GET(req: NextRequest) {
           gap: 8,
         }}
       >
-        <span style={{ color: "#c4a046", fontSize: 14 }}>vnfarmstay.vn</span>
+        <span style={{ color: "#e8c96a", fontSize: 14 }}>vnfarmstay.vn</span>
       </div>
     </div>,
     {

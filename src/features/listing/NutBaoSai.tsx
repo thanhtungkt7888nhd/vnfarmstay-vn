@@ -156,7 +156,7 @@ export function NutBaoSai({ farmSlug }: Props) {
           role="alert"
           style={{
             fontSize: "0.8125rem",
-            color: "var(--gold-light)",
+            color: "var(--cta-ink)",
             lineHeight: 1.6,
             marginTop: 10,
           }}

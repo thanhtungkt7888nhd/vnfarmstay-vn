@@ -193,9 +193,9 @@ export default async function FarmstayLaGiPage() {
       <main id="main" style={{ background: "var(--bg-deep)" }}>
         {/* ── Hero ── */}
         <section
-          className="plasma-bg motif-x"
+          className="plasma-bg motif-x nen-rung"
           style={{
-            background: "linear-gradient(160deg,#0f2318,#1a3d28 60%,#0f2318)",
+            background: "linear-gradient(160deg,#143018,#1c4122 60%,#143018)",
             padding: "72px 24px 80px",
             textAlign: "center",
           }}
@@ -501,7 +501,7 @@ export default async function FarmstayLaGiPage() {
               <div
                 style={{
                   background: "var(--bg-card)",
-                  border: "1px solid oklch(0.7 0.18 115 / 0.3)",
+                  border: "1px solid rgba(46,109,55,0.3)",
                   borderRadius: "var(--radius)",
                   padding: "26px 24px",
                 }}

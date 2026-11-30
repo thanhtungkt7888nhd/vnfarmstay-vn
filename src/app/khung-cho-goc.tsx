@@ -25,7 +25,7 @@ export default function RootLoading() {
           width: 120,
           height: 32,
           borderRadius: 6,
-          background: "rgba(212,168,83,0.15)",
+          background: "rgba(28,65,34,0.15)",
         }}
       />
       <div
@@ -34,7 +34,7 @@ export default function RootLoading() {
           width: 200,
           height: 14,
           borderRadius: 4,
-          background: "rgba(168,197,176,0.08)",
+          background: "rgba(28,65,34,0.08)",
         }}
       />
     </div>

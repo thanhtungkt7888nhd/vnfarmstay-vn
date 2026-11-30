@@ -175,7 +175,7 @@ export default async function FarmstayDetailPage({ params }: Props) {
               position: "absolute",
               inset: 0,
               background:
-                "linear-gradient(to top, rgba(15,35,24,0.96) 0%, rgba(15,35,24,0.25) 55%, rgba(15,35,24,0.35) 100%)",
+                "linear-gradient(to top, rgba(14,36,16,0.96) 0%, rgba(14,36,16,0.25) 55%, rgba(14,36,16,0.35) 100%)",
             }}
           />
 

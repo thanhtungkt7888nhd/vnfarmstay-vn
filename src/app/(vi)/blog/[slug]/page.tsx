@@ -202,7 +202,7 @@ export default async function BlogPostPage({
               className="fx-underline-slide"
               style={{
                 display: "inline-block",
-                background: "rgba(196,160,70,0.15)",
+                background: "rgba(28,65,34,0.15)",
                 color: "var(--gold)",
                 fontSize: "0.8125rem",
                 fontWeight: 700,

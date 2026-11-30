@@ -259,7 +259,7 @@ export default function VeTacGiaPage() {
                 <span
                   key={tag}
                   style={{
-                    background: "rgba(212,168,83,0.1)",
+                    background: "rgba(28,65,34,0.1)",
                     border: "1px solid var(--gold-border)",
                     color: "var(--gold)",
                     fontSize: "0.8125rem",
@@ -342,7 +342,7 @@ export default function VeTacGiaPage() {
               style={{
                 display: "inline-block",
                 background: "var(--gold)",
-                color: "#0f2318",
+                color: "var(--bg-deep)",
                 fontWeight: 700,
                 fontSize: "0.95rem",
                 padding: "12px 28px",

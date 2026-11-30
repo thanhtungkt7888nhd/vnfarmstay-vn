@@ -5,31 +5,44 @@
 @import "./effects.css";
 
 :root {
-  /* ── Palette PA5 Rừng Mạ Non Dịu × Bộ IV ───────────────────── */
-  --brand-h: 132;
-  --brand-c: 0.2;
+  /* ── Bộ nhận diện theo xuyenvietfarmstay.vn (Ông chốt 30/11/2026) ──
+     Nền ngà ấm + xanh rừng. --gold là XANH RỪNG #1c4122, KHÔNG phải vàng
+     (tên giữ để mã cũ không gãy). Vàng thật #e8c96a chỉ dùng trên nền tối. */
+  --bg-deep: #f7f3ec;
+  --bg-main: #efe7d8;
+  --bg-card: #fbf8f1;
+  --bg-card-hover: #f0e8d8;
+  --gold: #1c4122;
+  --gold-light: #3fab35;
+  --gold-dim: rgba(28, 65, 34, 0.09);
+  --gold-border: rgba(28, 65, 34, 0.22);
+  --gold-real: #e8c96a;
+  --accent: #1c4122;
+  --accent-dim: rgba(28, 65, 34, 0.07);
+  --accent-border: rgba(28, 65, 34, 0.18);
+  --accent-ma: #2e6d37;
+  --logo-green: #2e6d37;
 
-  --bg-deep: oklch(0.1 0.2 132);
-  --bg-main: oklch(0.17 0.2 130);
-  --bg-card: oklch(0.22 0.18 130);
-  --bg-card-hover: oklch(0.26 0.16 130);
-  --gold: oklch(0.72 0.2 75);
-  --gold-light: oklch(0.8 0.18 75);
-  --gold-dim: oklch(0.72 0.2 75 / 0.12);
-  --gold-border: oklch(0.72 0.2 75 / 0.35);
-  --accent-ma: oklch(0.7 0.18 115);
-  --text-primary: oklch(0.95 0.05 120);
-  /* Độ sáng 2 token chữ phụ nâng lên cho ĐẠT SÀN tương phản 4.5:1 (đo canvas
-     thật, 08/08): trước đó --text-muted 0.60 chỉ đạt 4.30 và --text-dim 0.40
-     chỉ đạt 2.06 trên nền --bg-main — breadcrumb/footer gần như không đọc nổi.
-     Giữ NGUYÊN hue/chroma đã chốt, chỉ đổi L — không đụng DNA màu. */
-  --text-muted: oklch(0.72 0.07 125);
-  --text-dim: oklch(0.63 0.07 130);
-  --border: oklch(0.6 0.07 125 / 0.12);
-  --shadow: 0 8px 32px oklch(0 0 0 / 0.4);
-  --shadow-sm: 0 2px 8px oklch(0 0 0 / 0.3);
+  --cta: #3fab35;
+  /* --cta-ink: biến thể đậm của --cta cho CHỮ/icon/viền-focus trên nền sáng (≥4.5:1). */
+  --cta-ink: #287422;
+  --cta-light: #b1cb08;
+  --cta-soft: #8fdc83;
+  --cta-dim: rgba(63, 171, 53, 0.08);
+  --cta-border: rgba(63, 171, 53, 0.22);
+  --cta-on: #0e2410;
+  --stat-color: #3fab35;
+  --xvf-gradient: linear-gradient(135deg, #3fab35 0%, #b1cb08 100%);
 
-  /* ── Nhịp Bộ IV Trầm Sang Điện Ảnh ─────────────────────────── */
+  --text-primary: #1f2a22;
+  --text-main: #1f2a22;
+  --text-muted: #3a463c;
+  --text-dim: #5c6356;
+  --border: rgba(216, 205, 182, 0.8);
+  --shadow: 0 18px 40px -12px rgba(31, 42, 34, 0.18);
+  --shadow-sm: 0 4px 14px rgba(31, 42, 34, 0.1);
+
+  /* ── Nhịp: giữ nguyên Bộ IV của web (không nằm trong lệnh đổi) ── */
   --dur-fast: 250ms;
   --dur-base: 450ms;
   --dur-slow: 720ms;
@@ -38,18 +51,36 @@
   --space-section: clamp(72px, 11vh, 132px);
   --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
-  /* ── Hoa văn X Nút Gold ──────────────────────────────────────── */
-  --motif-stroke: oklch(0.7 0.18 115);
-  --motif-node: oklch(0.72 0.2 75);
+  /* ── Hoa văn X: nét xanh rừng, nút xanh lá ── */
+  --motif-stroke: #2e6d37;
+  --motif-node: #3fab35;
   --motif-opacity: 0.45;
   --motif-size: 28px;
 
-  /* ── Layout ──────────────────────────────────────────────────── */
-  --nav-h: 62px;
-  --radius: 12px;
+  /* ── Layout / bo góc theo nguồn ── */
+  --nav-h: 66px;
+  --radius: 14px;
   --radius-sm: 8px;
-  --radius-lg: 16px;
-  --transition: all var(--dur-fast) var(--ease);
+  --radius-lg: 20px;
+  --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dải/khối NỀN TỐI (xanh rừng): đảo token chữ về ngà, vàng thật cho điểm nhấn.
+   Dùng cho hero và mọi khối nền #1c4122. */
+.nen-rung {
+  --text-primary: #f7f3ec;
+  --text-main: #f7f3ec;
+  --text-muted: rgba(240, 235, 224, 0.86);
+  --text-dim: rgba(240, 235, 224, 0.72);
+  --gold: #e8c96a;
+  --gold-light: #f2be47;
+  --gold-dim: rgba(232, 201, 106, 0.12);
+  --gold-border: rgba(232, 201, 106, 0.4);
+  --border: rgba(240, 235, 224, 0.16);
+  --motif-stroke: #b1cb08;
+  --motif-node: #e8c96a;
+  --bg-deep: #0e2410;
+  color: var(--text-primary);
 }
 
 /* ⚠️⚠️ BỘ RESET PHẢI NẰM TRONG `@layer base` — sửa 19/08/2026, đừng bao giờ gỡ ra.
@@ -81,20 +112,19 @@
 }
 
 body {
-  font-family: var(--font-body), "DM Sans", system-ui, sans-serif;
-  background: var(--bg-main);
+  font-family: var(--font-body), "Lato", system-ui, sans-serif;
+  background: var(--bg-deep);
   color: var(--text-primary);
   min-height: 100vh;
   line-height: 1.6;
   overflow-x: hidden;
-  /* Hoa văn N1 — X Nút Gold mờ toàn trang */
-  background-image: url("data:image/svg+xml,%3Csvg width='28' height='28' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='0' x2='28' y2='28' stroke='%23b8c870' stroke-width='0.6' stroke-opacity='0.07'/%3E%3Cline x1='28' y1='0' x2='0' y2='28' stroke='%23b8c870' stroke-width='0.6' stroke-opacity='0.07'/%3E%3Ccircle cx='14' cy='14' r='2.2' fill='%23c8a840' fill-opacity='0.08'/%3E%3C/svg%3E");
+  -webkit-font-smoothing: antialiased;
 }
 
 h1,
 h2,
 h3 {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -167,6 +197,9 @@ details {
 
 details > summary {
   text-align: start;
+  /* vùng chạm ≥44px cho câu hỏi thường gặp (dòng chữ 24px + 2×10px) */
+  padding-block: 10px;
+  cursor: pointer;
 }
 
 /* Số chương Bodoni nền (v5): mood board Dark Luxe Editorial (số 80-160px mờ 0.09 sau section).
@@ -180,7 +213,7 @@ details > summary {
   position: absolute;
   top: 0.06em;
   right: max(3vw, 16px);
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-weight: 700;
   font-size: clamp(88px, 12vw, 160px);
   line-height: 1;
@@ -217,7 +250,7 @@ details > summary {
 
 /* Kicker / label / tag trên heading */
 .kicker {
-  font-family: var(--font-body), "DM Sans", sans-serif;
+  font-family: var(--font-body), "Lato", sans-serif;
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -231,7 +264,7 @@ details > summary {
   padding: 0.2em 0.6em;
   border: 1px solid var(--gold-border);
   border-radius: 2px;
-  font-family: var(--font-body), "DM Sans", sans-serif;
+  font-family: var(--font-body), "Lato", sans-serif;
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -241,7 +274,7 @@ details > summary {
 
 /* Số thứ tự Bodoni khổng lồ nền mờ — Dark Luxe Editorial */
 .editorial-num {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-size: clamp(80px, 12vw, 120px);
   font-weight: 700;
   line-height: 1;
@@ -335,7 +368,7 @@ h2.shine {
   background: linear-gradient(
     105deg,
     transparent 20%,
-    oklch(0.8 0.18 75 / 0.55) 50%,
+    rgba(232, 201, 106, 0.55) 50%,
     transparent 80%
   );
   transform: translateX(-110%);
@@ -397,11 +430,7 @@ h2.shine {
   height: 420px;
   top: -80px;
   right: -60px;
-  background: radial-gradient(
-    circle,
-    oklch(0.7 0.18 115 / 0.14),
-    transparent 70%
-  );
+  background: radial-gradient(circle, rgba(177, 203, 8, 0.14), transparent 70%);
   filter: blur(60px);
   animation: blob-drift-1 14s ease-in-out infinite;
 }
@@ -413,7 +442,7 @@ h2.shine {
   left: -40px;
   background: radial-gradient(
     circle,
-    oklch(0.72 0.2 75 / 0.1),
+    rgba(232, 201, 106, 0.1),
     transparent 70%
   );
   filter: blur(50px);
@@ -430,7 +459,7 @@ h2.shine {
    Chồng với I6 (z-index 0, dưới z-index 1 của nội dung)
 ═══════════════════════════════════════════════════════════════════ */
 .motif-x {
-  background-image: url("data:image/svg+xml,%3Csvg width='28' height='28' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='0' x2='28' y2='28' stroke='%23b8c870' stroke-width='0.8' stroke-opacity='0.35'/%3E%3Cline x1='28' y1='0' x2='0' y2='28' stroke='%23b8c870' stroke-width='0.8' stroke-opacity='0.35'/%3E%3Ccircle cx='14' cy='14' r='2.2' fill='%23c8a840' fill-opacity='0.55'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='28' height='28' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0' y1='0' x2='28' y2='28' stroke='%23b8c870' stroke-width='0.8' stroke-opacity='0.35'/%3E%3Cline x1='28' y1='0' x2='0' y2='28' stroke='%23b8c870' stroke-width='0.8' stroke-opacity='0.35'/%3E%3Ccircle cx='14' cy='14' r='2.2' fill='%23e8c96a' fill-opacity='0.55'/%3E%3C/svg%3E");
 }
 
 /* ══ Chữ gradient GOLD — thay fx-gradient-text của kho ═════════════
@@ -551,7 +580,7 @@ h2.shine {
 /* Label nhỏ trên heading — Dark Luxe Editorial */
 .section-kicker {
   display: block;
-  font-family: var(--font-body), "DM Sans", sans-serif;
+  font-family: var(--font-body), "Lato", sans-serif;
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -601,7 +630,7 @@ h2.shine {
 }
 
 .prose h2 {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-size: clamp(1.4rem, 2.5vw, 1.75rem);
   font-weight: 700;
   color: var(--text-primary);
@@ -610,7 +639,7 @@ h2.shine {
 }
 
 .prose h3 {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-size: clamp(1.1rem, 2vw, 1.3rem);
   font-weight: 700;
   color: var(--text-primary);
@@ -652,7 +681,7 @@ h2.shine {
 
 .farmstay-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 40px oklch(0 0 0 / 0.55);
+  box-shadow: 0 18px 40px -12px rgba(31, 42, 34, 0.22);
   border-color: var(--gold-border);
 }
 
@@ -749,7 +778,7 @@ nav {
 
 /* 1. Drop-cap Bodoni — chữ cái đầu bài thả xuống 3 dòng */
 .drop-cap::first-letter {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-size: 3.4em;
   line-height: 0.86;
   font-weight: 700;
@@ -761,7 +790,7 @@ nav {
 /* 2. Pull-quote Bodoni italic — trích dẫn thành điểm nhấn thị giác,
       thay vì đoạn văn thường bo viền trái */
 blockquote {
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-style: italic;
   font-size: 1.22em;
   line-height: 1.5;
@@ -771,7 +800,7 @@ blockquote {
 
 blockquote::before {
   content: "“";
-  font-family: var(--font-display), "Libre Bodoni", Georgia, serif;
+  font-family: var(--font-display), "Lora", Georgia, serif;
   font-size: 2.6em;
   line-height: 0;
   color: var(--gold);
@@ -1054,5 +1083,145 @@ header button[aria-expanded] {
 @media (max-width: 768px) {
   .detail-grid {
     grid-template-columns: 1fr !important;
+  }
+}
+
+/* ══ Navbar / Footer — khuôn xuyenvietfarmstay.vn (Ông chốt 30/11/2026) ══ */
+/* Nằm trong @layer components để tiện ích Tailwind (xl:hidden…) vẫn thắng. */
+@layer components {
+  .nav-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 14px 4px;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    color: var(--text-muted);
+    border-bottom: 2px solid transparent;
+    transition:
+      color 0.2s var(--ease),
+      background 0.2s var(--ease);
+  }
+  .nav-link:hover {
+    color: var(--gold);
+    background: var(--accent-dim);
+  }
+  .nav-link.active {
+    color: var(--gold);
+    font-weight: 600;
+    border-bottom-color: var(--cta);
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 20px;
+    border-radius: 22px;
+    background: var(--cta-ink);
+    color: #f7f3ec !important;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition:
+      transform 0.2s var(--ease),
+      box-shadow 0.25s var(--ease),
+      background 0.2s var(--ease);
+  }
+  .nav-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(40, 116, 34, 0.4);
+    background: #1e5c1b;
+  }
+  .nav-cta:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+  .nav-ghost {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 7px 18px;
+    border-radius: 22px;
+    border: 1px solid var(--gold-border);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--gold);
+    transition: var(--transition);
+  }
+  .nav-ghost:hover {
+    background: var(--accent-dim);
+  }
+
+  .logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin-right: 8px;
+    min-height: 44px;
+    transition: transform 0.2s var(--ease);
+  }
+  .logo-link:hover {
+    transform: scale(1.03);
+  }
+  .nav-scrolled {
+    box-shadow: 0 2px 16px rgba(31, 42, 34, 0.1);
+  }
+  .nav-burger {
+    display: flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+  }
+  @media (max-width: 640px) {
+    .topbar-dinh-vi {
+      padding: 6px 12px !important;
+    }
+    .topbar-dinh-vi span {
+      letter-spacing: 1px !important;
+      font-size: 0.6875rem !important;
+    }
+  }
+
+  .footer-link,
+  .footer-bar-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--text-dim);
+    transition: color 0.2s var(--ease);
+  }
+  .footer-link:hover {
+    color: var(--gold);
+  }
+  .footer-bar-link {
+    color: rgba(240, 235, 224, 0.85);
+  }
+  .footer-bar-link:hover {
+    color: #e8c96a;
+  }
+  @media (max-width: 480px) {
+    .nav-main {
+      gap: 8px !important;
+      padding-left: 12px !important;
+      padding-right: 12px !important;
+    }
+    .nav-main .logo-link {
+      margin-right: 0;
+    }
+    .nav-main .logo-link img {
+      height: 34px !important;
+      width: 34px !important;
+    }
+    .nav-main .logo-link span {
+      font-size: 1.05rem !important;
+      margin-left: 6px !important;
+    }
   }
 }

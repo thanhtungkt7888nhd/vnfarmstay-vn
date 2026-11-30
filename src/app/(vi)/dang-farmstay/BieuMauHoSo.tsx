@@ -170,8 +170,8 @@ export function BieuMauHoSo({ vung, traiNghiem }: Props) {
         <div
           role="alert"
           style={{
-            background: "oklch(0.25 0.09 25 / 0.35)",
-            border: "1px solid oklch(0.6 0.16 25 / 0.5)",
+            background: "rgba(176,48,48,0.08)",
+            border: "1px solid rgba(176,48,48,0.45)",
             borderRadius: 8,
             padding: "14px 16px",
             marginBottom: 20,

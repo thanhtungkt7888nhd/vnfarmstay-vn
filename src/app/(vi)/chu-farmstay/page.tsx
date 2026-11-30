@@ -111,7 +111,7 @@ const TANG = [
     thucThe: "Farmstay điểm đến",
     nhan: "Lượt tiếp cận, tín nhiệm, khách trong nước và quốc tế",
     gop: "Bằng chứng thực địa, hình ảnh, sản vật, trải nghiệm",
-    mau: "var(--gold-light)",
+    mau: "var(--cta-ink)",
   },
   {
     ten: "Gió",
@@ -267,10 +267,9 @@ export default async function ChuFarmstayPage() {
       >
         {/* ── Hero ── */}
         <section
-          className="plasma-bg motif-x"
+          className="plasma-bg motif-x nen-rung"
           style={{
-            background:
-              "linear-gradient(160deg, var(--bg-deep) 0%, #0d2b1a 100%)",
+            background: "linear-gradient(160deg, #1c4122 0%, #143018 100%)",
             borderBottom: "1px solid var(--gold-border)",
             padding: "72px 24px 64px",
             textAlign: "center",
@@ -284,7 +283,7 @@ export default async function ChuFarmstayPage() {
             <span
               style={{
                 display: "inline-block",
-                background: "rgba(212,168,83,0.15)",
+                background: "rgba(28,65,34,0.15)",
                 border: "1px solid var(--gold-border)",
                 color: "var(--gold)",
                 fontSize: "0.8125rem",
@@ -345,7 +344,7 @@ export default async function ChuFarmstayPage() {
                 style={{
                   display: "inline-block",
                   background: "var(--gold)",
-                  color: "#0f2318",
+                  color: "var(--bg-deep)",
                   fontWeight: 700,
                   fontSize: "0.95rem",
                   padding: "14px 32px",
@@ -449,7 +448,7 @@ export default async function ChuFarmstayPage() {
                       fontFamily: "var(--font-display), serif",
                       fontSize: "3rem",
                       fontWeight: 700,
-                      color: "rgba(212,168,83,0.15)",
+                      color: "rgba(28,65,34,0.15)",
                       lineHeight: 1,
                       marginBottom: 8,
                     }}
@@ -975,7 +974,7 @@ export default async function ChuFarmstayPage() {
                   key={c.ten}
                   style={{
                     background: "var(--bg-card)",
-                    border: "1px solid oklch(0.7 0.18 115 / 0.28)",
+                    border: "1px solid rgba(46,109,55,0.28)",
                     borderRadius: "var(--radius-sm)",
                     padding: "18px 22px",
                   }}
@@ -1124,7 +1123,7 @@ export default async function ChuFarmstayPage() {
               style={{
                 display: "inline-block",
                 background: "var(--gold)",
-                color: "#0f2318",
+                color: "var(--bg-deep)",
                 fontWeight: 700,
                 fontSize: "0.95rem",
                 padding: "14px 36px",

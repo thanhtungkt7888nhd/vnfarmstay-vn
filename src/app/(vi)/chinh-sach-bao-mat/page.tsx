@@ -101,7 +101,7 @@ export default function ChinhSachBaoMatPage() {
       >
         <section
           style={{
-            background: "linear-gradient(160deg,#0f2318,#1a3d28 60%,#0f2318)",
+            background: "linear-gradient(160deg,#143018,#1c4122 60%,#143018)",
             padding: "64px 24px",
             textAlign: "center",
           }}

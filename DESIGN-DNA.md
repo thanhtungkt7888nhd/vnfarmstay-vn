@@ -1,5 +1,52 @@
 # DESIGN DNA — vnfarmstay.vn
 
+## NHẬN DIỆN HIỆN HÀNH — theo bộ nhận diện xuyenvietfarmstay.vn, Ông chốt 30/11/2026
+
+Quyết định của Ông, THAY DNA cũ (Rừng Mạ Non tối + Bodoni/DM Sans + vàng gold) ở các mục Palette, Bố cục chữ,
+Hiệu ứng signature (màu), Hoa văn (màu), Thẩm Mỹ Tổng Thể, Mood board bên dưới. Chỉ khác tên hiển thị: "vnfarmstay.vn".
+Giữ nguyên: Sơ đồ Tab, Nhịp Bộ IV, tên, SITE_NAME, nội dung, URL, schema, định vị (`src/lib/site.ts`).
+Nguồn đọc (không sửa): `xuyenvietfarmstay-vn/DESIGN-DNA.md`, `src/app/globals.css` khối `:root`, `Navbar.tsx`, `Footer.tsx`.
+
+### Token màu (nguồn `src/app/globals.css` khối `:root`)
+| Token | Giá trị | Vai trò |
+|---|---|---|
+| `--bg-deep` | `#f7f3ec` | Nền trang, nền thanh điều hướng |
+| `--bg-main` | `#efe7d8` | Nền ngà ấm (chân trang, khối nhấn) |
+| `--bg-card` | `#fbf8f1` | Thẻ / panel |
+| `--bg-card-hover` | `#f0e8d8` | Thẻ khi rê |
+| `--gold` | `#1c4122` | XANH RỪNG (tên giữ cho mã cũ, KHÔNG phải vàng) |
+| `--gold-light` / `--cta` | `#3fab35` | Xanh lá tươi, nền nút hành động |
+| `--cta-ink` | `#287422` | Chữ/viền xanh trên nền sáng (≥4.5:1) |
+| `--cta-light` | `#b1cb08` | Xanh chanh (dải băng, gradient) |
+| `--cta-soft` | `#8fdc83` | Xanh nhạt trên nền rừng |
+| `--cta-on` | `#0e2410` | Chữ trên nền `--cta` |
+| `--xvf-gradient` | `#3fab35 → #b1cb08` | Gradient thương hiệu |
+| `--text-primary` / `--text-muted` / `--text-dim` | `#1f2a22` / `#3a463c` / `#5c6356` | Chữ |
+| Vàng thật | `#e8c96a` | CHỈ trên nền tối (hero, dải rừng) |
+| `--logo-green` | `#2e6d37` | Xanh nhấn lấy từ logo |
+
+Khối nền tối `.nen-rung` (hero, dải chân trang, khối nhấn) đảo token chữ về ngà `#f7f3ec`, `--gold` thành vàng thật `#e8c96a`.
+
+### Phông
+Tiêu đề: **Lora** (biến thiên, có bộ `vietnamese`) · Thân: **Lato** 400/700. Nạp bằng `next/font` (`--font-display`, `--font-body`).
+Lưu ý: bản CSS thật của xuyenvietfarmstay.vn từ 18/08/2026 đặt tiêu đề bằng Be Vietnam Pro (khớp chữ logo của họ), còn DNA của họ ghi Lora; vnfarmstay.vn theo lệnh Ông: Lora.
+
+### Hình dạng, nút, thẻ
+Bo góc 14 / 8 / 20px · `--nav-h` 66px · bóng `0 18px 40px -12px rgba(31,42,34,.18)` · nút chính `.nav-cta` (nền `--cta-ink`, chữ ngà, bo 22px) · nút phụ `.nav-ghost` (viền `--gold-border`) · chạm ≥44px.
+Nhãn chữ hoa (eyebrow/kicker): Lato 600, giãn chữ .12em, màu `--gold`.
+
+### Đầu trang và chân trang
+Dải băng trên cùng nền `#1c4122`, chữ hoa giãn 3px màu `rgba(177,203,8,.9)`, nội dung = câu định vị `SITE_TAGLINE` (không đổi chữ). Navbar nền `rgba(247,243,236,.96)`, logo ngang = hình X (`public/logo-x.png`) + chữ "vnfarmstay.vn" bằng Lora màu `--gold`. Chân trang nền `--bg-main`, dải cuối xanh rừng `#1c4122` chứa bản quyền và liên kết pháp lý. Không liên kết chân trang sang web khác (Hiến pháp HP.5).
+
+### Điều không bao giờ làm
+Không đổi nền ngà / xanh rừng · không dùng `var(--gold)` khi cần vàng thật · không emoji trong giao diện · không nền trắng tinh `#ffffff` · không dùng `brand-logo-horizontal.png` của Xuyên Việt · không thêm liên kết chân trang sang web khác.
+
+### Favicon, apple-icon, ảnh OG
+Nền xanh rừng `#1c4122` + hình X; ảnh OG gradient `#143018 → #1c4122 → #2e6d37`, chữ ngà, nhấn vàng thật và xanh chanh.
+
+---
+## (Lưu trữ) DNA cũ trước 30/11/2026 — các mục màu/phông bên dưới đã BỊ THAY
+
 ## Sơ đồ Tab ✅ (chốt 20260806 — Phương án 5 Tối giản MVP)
 
 | Mục | Route | Vai trò |

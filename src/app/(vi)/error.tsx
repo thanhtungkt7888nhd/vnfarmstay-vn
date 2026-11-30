@@ -111,7 +111,7 @@ export default function Error({ error, reset }: ErrorProps) {
             padding: "12px 28px",
             borderRadius: "var(--radius-sm)",
             background: "var(--gold)",
-            color: "#0f2318",
+            color: "var(--bg-deep)",
             fontWeight: 700,
             fontSize: "0.95rem",
             border: "none",

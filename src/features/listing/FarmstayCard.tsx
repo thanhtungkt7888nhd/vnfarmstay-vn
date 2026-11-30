@@ -29,7 +29,7 @@ export function FarmstayCard({ farmstay }: Props) {
           aspectRatio: "16/9",
           position: "relative",
           overflow: "hidden",
-          background: "linear-gradient(135deg, #0f2318, #1a3d28)",
+          background: "linear-gradient(135deg, #143018, #1c4122)",
         }}
       >
         {/* Ảnh THỰC ĐỊA — van kiểm hồ sơ bảo đảm mọi hồ sơ đăng được đều có ≥1 ảnh */}
@@ -52,9 +52,9 @@ export function FarmstayCard({ farmstay }: Props) {
             fontSize: "0.8125rem",
             fontWeight: 700,
             letterSpacing: "0.05em",
-            background: "oklch(0.18 0.12 75 / 0.9)",
-            color: "var(--gold)",
-            border: "1px solid var(--gold-border)",
+            background: "rgba(14, 36, 16, 0.88)",
+            color: "#e8c96a",
+            border: "1px solid rgba(232,201,106,0.4)",
           }}
         >
           {dv(cap.nhanNgan)}

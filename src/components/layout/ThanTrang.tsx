@@ -5,7 +5,7 @@
 import type { Metadata, Viewport } from "next";
 import { ConsentGate } from "@/shared/ui/ConsentGate";
 import { TheoDoiSuKien } from "@/shared/ui/TheoDoiSuKien";
-import { Libre_Bodoni, DM_Sans } from "next/font/google";
+import { Lora, Lato } from "next/font/google";
 import {
   SITE_URL,
   SITE_NAME,
@@ -18,17 +18,17 @@ import { MA_GOC, thongTin } from "@/lib/ngon-ngu";
 import { BANG_DICH } from "@/i18n/dich";
 import { BangDichProvider } from "@/shared/ui/da-ngon-ngu/BangDich";
 
-const libreBodoni = Libre_Bodoni({
+const lora = Lora({
+  // Phông biến thiên: 1 tệp mỗi bộ ký tự. BẮT BUỘC có "vietnamese" kẻo chữ có dấu rơi về Georgia.
   subsets: ["latin", "vietnamese"],
-  weight: ["700"],
   style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
 });
 
-const dmSans = DM_Sans({
+const lato = Lato({
   subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500"],
+  weight: ["400", "700"],
   variable: "--font-body",
   display: "swap",
 });
@@ -84,7 +84,7 @@ export const metadataGoc: Metadata = {
 
 /** Viewport riêng — Next.js 16 yêu cầu tách themeColor ra khỏi metadata */
 export const viewportGoc: Viewport = {
-  themeColor: "#0f2318",
+  themeColor: "#efe7d8",
 };
 
 /* JSON-LD Organization + WebSite KHÔNG còn nằm ở đây (19/08/2026).
@@ -113,7 +113,7 @@ export function ThanTrang({
     <html
       lang={tieng.htmlLang}
       dir={tieng.phaiSangTrai ? "rtl" : "ltr"}
-      className={`${libreBodoni.variable} ${dmSans.variable}`}
+      className={`${lora.variable} ${lato.variable}`}
     >
       <head>
         {/* RSS Feed discovery */}

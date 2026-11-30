@@ -62,11 +62,11 @@ export async function GET(
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="260" height="72" viewBox="0 0 260 72" role="img" aria-label="${ten} — ${dongCap}, xác minh bởi vnfarmstay.vn">
   <title>${ten} — ${dongCap}</title>
-  <rect width="260" height="72" rx="8" fill="#0f2318"/>
-  <rect x="0.5" y="0.5" width="259" height="71" rx="7.5" fill="none" stroke="#c4a046" stroke-opacity="0.45"/>
-  <text x="16" y="24" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#e8d5a3">${ten}</text>
-  <text x="16" y="42" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#8aab94">${dongCap}</text>
-  <text x="16" y="59" font-family="Helvetica,Arial,sans-serif" font-size="9" letter-spacing="0.5" fill="#c4a046">vnfarmstay.vn · rà soát ${thoatXml(farm.ngayRaSoat)}</text>
+  <rect width="260" height="72" rx="8" fill="#1c4122"/>
+  <rect x="0.5" y="0.5" width="259" height="71" rx="7.5" fill="none" stroke="#e8c96a" stroke-opacity="0.45"/>
+  <text x="16" y="24" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#f7f3ec">${ten}</text>
+  <text x="16" y="42" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#d9e6cf">${dongCap}</text>
+  <text x="16" y="59" font-family="Helvetica,Arial,sans-serif" font-size="9" letter-spacing="0.5" fill="#e8c96a">vnfarmstay.vn · rà soát ${thoatXml(farm.ngayRaSoat)}</text>
 </svg>`;
 
   return new Response(svg, {

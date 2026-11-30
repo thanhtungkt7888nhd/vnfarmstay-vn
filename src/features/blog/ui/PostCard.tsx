@@ -88,7 +88,7 @@ export function PostCard({ post, categoryLabel }: PostCardProps) {
           <span
             style={{
               display: "inline-block",
-              background: "rgba(196,160,70,0.12)",
+              background: "rgba(28,65,34,0.12)",
               color: "var(--gold)",
               fontSize: "0.8125rem",
               fontWeight: 700,

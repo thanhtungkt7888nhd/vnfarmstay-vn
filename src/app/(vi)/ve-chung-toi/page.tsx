@@ -249,9 +249,9 @@ export default async function VeChungToiPage() {
       <main id="main" style={{ background: "var(--bg-deep)" }}>
         {/* ── Hero — tuyên ngôn lõi ── */}
         <section
-          className="plasma-bg motif-x"
+          className="plasma-bg motif-x nen-rung"
           style={{
-            background: "linear-gradient(160deg,#0f2318,#1a3d28 60%,#0f2318)",
+            background: "linear-gradient(160deg,#143018,#1c4122 60%,#143018)",
             padding: "84px 24px 88px",
             textAlign: "center",
             position: "relative",
@@ -471,11 +471,11 @@ export default async function VeChungToiPage() {
         {/* ── Đích đến chung — khối nhấn ── */}
         <section id="su-menh" style={{ padding: "24px 24px 84px" }}>
           <div
+            className="nen-rung"
             style={{
               maxWidth: 900,
               margin: "0 auto",
-              background:
-                "linear-gradient(150deg, oklch(0.22 0.18 130), oklch(0.17 0.2 130))",
+              background: "linear-gradient(150deg, #1c4122, #143018)",
               border: "1px solid var(--gold-border)",
               borderRadius: "var(--radius-lg)",
               padding: "52px 44px",

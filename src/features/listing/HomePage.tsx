@@ -77,10 +77,10 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           nằm trong globals.css mà chưa gắn vào thẻ nào. */}
       <section
         aria-label={dk("Hero trang chủ")}
-        className="plasma-bg motif-x fx-gold-dust"
+        className="plasma-bg motif-x fx-gold-dust nen-rung"
         style={{
           background:
-            "linear-gradient(160deg,#0f2318 0%,#1a4a2e 50%,#0f2318 100%)",
+            "linear-gradient(160deg,#143018 0%,#1c4122 50%,#143018 100%)",
           padding: "80px 24px 180px",
           textAlign: "center",
           position: "relative",
@@ -293,7 +293,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           >
             <path
               d="M0,95 C100,45 260,110 420,38 C550,5 670,100 810,28 C940,2 1080,90 1200,95 L1200,160 L0,160 Z"
-              fill="rgba(15,35,24,0.48)"
+              fill="rgba(14,36,16,0.45)"
             />
           </svg>
           {/* Lớp 2 — tầng giữa, ngược chiều, đỉnh vừa */}
@@ -304,7 +304,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           >
             <path
               d="M0,108 C150,72 310,125 470,85 C620,52 770,118 930,78 C1060,52 1150,100 1200,108 L1200,160 L0,160 Z"
-              fill="rgba(10,28,18,0.82)"
+              fill="rgba(14,36,16,0.8)"
             />
           </svg>
           {/* Lớp 3 — gần nhất, đỉnh thấp, che đáy hoàn toàn */}
@@ -315,7 +315,7 @@ export function HomePage({ farmstays, initialQuery = "", khoiMayChu }: Props) {
           >
             <path
               d="M0,128 C180,112 400,138 600,120 C790,105 980,136 1120,122 C1165,116 1188,125 1200,128 L1200,160 L0,160 Z"
-              fill="var(--bg-deep)"
+              fill="#f7f3ec"
             />
           </svg>
         </div>
