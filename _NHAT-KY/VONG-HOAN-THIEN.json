@@ -101,19 +101,19 @@
     {
       "pha": "3",
       "skill": "nang-tc-vn",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 1,
       "mo_luc": "2026-11-30T08:17:28.036Z",
       "moc": "6fc22b2686189933cae689f93f5e0aa3bd60b27d",
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:22:03.317Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": "mo lai de xu dung: bo vi can nang-tc-vn khong ap",
+      "ly_do": "nang-tc-vn can .nangtcstate.json + NGHIEM-THU (web chua co); WARN le da xu o pha 4, 7b, 8c",
       "gac": null
     },
     {
