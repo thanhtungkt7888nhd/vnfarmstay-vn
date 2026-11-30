@@ -1,0 +1,107 @@
+{
+  "url": "https://vnfarmstay.vn/",
+  "web": "vnfarmstay-vn",
+  "do_luc": "2026-11-30T09:06:26.105Z",
+  "dem": {
+    "DAT": 12,
+    "CANH_BAO": 1,
+    "ROT": 0,
+    "CHUA_DO": 0
+  },
+  "ket_qua": [
+    {
+      "ma": "http",
+      "muc": "Trang chủ",
+      "trang_thai": "DAT",
+      "chi_tiet": "HTTP 200 · 596 ms"
+    },
+    {
+      "ma": "noindex",
+      "muc": "Cho Google lập chỉ mục",
+      "trang_thai": "DAT",
+      "chi_tiet": "không có noindex"
+    },
+    {
+      "ma": "canonical",
+      "muc": "Canonical đúng tên miền",
+      "trang_thai": "DAT",
+      "chi_tiet": "https://vnfarmstay.vn"
+    },
+    {
+      "ma": "https",
+      "muc": "http → https",
+      "trang_thai": "DAT",
+      "chi_tiet": "HTTP 308 → https://vnfarmstay.vn/"
+    },
+    {
+      "ma": "www",
+      "muc": "www.vnfarmstay.vn về chung một nơi",
+      "trang_thai": "DAT",
+      "chi_tiet": "HTTP 200 → https://vnfarmstay.vn/"
+    },
+    {
+      "ma": "ssl",
+      "muc": "Chứng chỉ SSL",
+      "trang_thai": "DAT",
+      "chi_tiet": "còn 48 ngày"
+    },
+    {
+      "ma": "header",
+      "muc": "Header bảo mật",
+      "trang_thai": "DAT",
+      "chi_tiet": "đủ 5"
+    },
+    {
+      "ma": "robots",
+      "muc": "robots.txt",
+      "trang_thai": "DAT",
+      "chi_tiet": "hợp lệ"
+    },
+    {
+      "ma": "sitemap",
+      "muc": "Sitemap",
+      "trang_thai": "DAT",
+      "chi_tiet": "71 URL / 1 tệp"
+    },
+    {
+      "ma": "llms",
+      "muc": "llms.txt (GEO)",
+      "trang_thai": "DAT",
+      "chi_tiet": "HTTP 200"
+    },
+    {
+      "ma": "indexnow",
+      "muc": "Tệp khoá IndexNow",
+      "trang_thai": "CANH_BAO",
+      "chi_tiet": "public/ không có tệp khoá"
+    },
+    {
+      "ma": "do_luong",
+      "muc": "GA4 + Clarity",
+      "trang_thai": "DAT",
+      "chi_tiet": "GA4 CÓ G-RL…QDMB · Clarity CÓ zfyx…almt"
+    },
+    {
+      "ma": "lighthouse",
+      "muc": "Lighthouse (di động)",
+      "trang_thai": "DAT",
+      "chi_tiet": "HN 96 · TC 100 · TH 100 · SEO 100 · LCP 2807 ms · CLS 0 · TBT 56 ms · Lighthouse 13.4.1 qua npx"
+    }
+  ],
+  "lighthouse": {
+    "nguon": "Lighthouse 13.4.1 qua npx",
+    "diem": {
+      "hieu_nang": 96,
+      "kha_nang_tiep_can": 100,
+      "thuc_hanh_tot": 100,
+      "seo": 100
+    },
+    "chi_so": {
+      "lcp_ms": 2807,
+      "cls": 0,
+      "tbt_ms": 56
+    },
+    "khach_that": null
+  },
+  "tep": "/Users/phamthanhtung/ThoiKhong/Web/vnfarmstay-vn/_NHAT-KY/DO-SAU-DEPLOY-vnfarmstay.vn-20261130.json"
+}
