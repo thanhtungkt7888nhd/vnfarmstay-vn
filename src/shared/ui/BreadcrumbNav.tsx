@@ -33,6 +33,10 @@ export async function BreadcrumbNav({ items }: BreadcrumbNavProps) {
           color: "var(--text-dim)",
           fontSize: "0.8125rem",
           textDecoration: "none",
+          display: "inline-flex",
+          alignItems: "center",
+          minHeight: 44,
+          minWidth: 44,
         }}
       >
         {d("Trang chủ")}
@@ -51,6 +55,10 @@ export async function BreadcrumbNav({ items }: BreadcrumbNavProps) {
               color: "var(--text-dim)",
               fontSize: "0.8125rem",
               textDecoration: "none",
+              display: "inline-flex",
+              alignItems: "center",
+              minHeight: 44,
+              minWidth: 44,
             }}
           >
             {dv(item.name)}

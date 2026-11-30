@@ -1194,6 +1194,7 @@ header button[aria-expanded] {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
+    min-width: 44px;
     color: var(--text-dim);
     transition: color 0.2s var(--ease);
   }
@@ -1223,5 +1224,18 @@ header button[aria-expanded] {
       font-size: 1.05rem !important;
       margin-left: 6px !important;
     }
+  }
+}
+
+/* Ngắt dòng đẹp: tít cân bằng, thân tránh dòng mồ côi (cổng layout.18-wrap) */
+@layer components {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  li {
+    text-wrap: pretty;
   }
 }

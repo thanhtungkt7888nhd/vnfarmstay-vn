@@ -5,268 +5,317 @@
   "web": "vnfarmstay-vn",
   "che_do": "mac-dinh",
   "goc": "main",
-  "base": "9a0b11d39b8957e7a563cc6198c579dffa9634f1",
-  "nhanh": "vong/hoan-thien-20261130",
-  "vong_truoc": null,
-  "mo_luc": "2026-11-30T04:49:44.535Z",
-  "dong_luc": null,
-  "trang_thai": "DANG",
+  "base": "fc4c1afccab970fa91bf8536630910e22642b8e1",
+  "nhanh": "vong/hoan-thien-20261130-3",
+  "vong_truoc": {
+    "nhanh": "vong/hoan-thien-20261130-2",
+    "chua_gop": 56
+  },
+  "mo_luc": "2026-11-30T08:23:55.564Z",
+  "dong_luc": "2026-11-30T08:24:33.016Z",
+  "trang_thai": "KHONG-THAY-DOI",
   "thi_truong": null,
-  "buoc_ke": null,
-  "tong_truoc": null,
-  "tong_sau": null,
-  "cai_thien": null,
-  "so_dong_vong": null,
+  "buoc_ke": "deploy-web",
+  "tong_truoc": {
+    "pass": 93,
+    "warn": 49,
+    "fail": 1
+  },
+  "tong_sau": {
+    "pass": 93,
+    "warn": 49,
+    "fail": 1
+  },
+  "cai_thien": "khong sua them: khong con WARN vua an toan vua co gia tri; xac nhan khong hoi quy",
+  "so_dong_vong": "_NHAT-KY/SO-DONG-VONG-vnfarmstay.vn-20261130-hoan-thien.md",
   "lich": [
     {
       "pha": "0",
       "skill": "dong-bo-doi-web",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:08.821Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "md5 vendor khop goc a80bd8ff",
       "gac": null
     },
     {
       "pha": "1",
       "skill": "kiem-thu-web",
-      "trang_thai": "CHO",
+      "trang_thai": "DAT",
       "phu_thuoc": [
         "0"
       ],
-      "lan_thu": 0,
-      "mo_luc": null,
-      "moc": null,
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:24:09.177Z",
+      "moc": "778c372338e8d272fdd31811ccddfe1e08c85259",
+      "dong_luc": "2026-11-30T08:24:10.581Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-truoc-v3.md",
+          "kiem_luc": "2026-11-30T08:24:10.466Z"
+        }
+      ],
+      "commit": "778c372..e63325f",
+      "so_commit": 1,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      },
+      "tong_truoc": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      },
+      "tong_sau": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      }
     },
     {
       "pha": "2",
       "skill": "bao-mat-web",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:10.939Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "3",
       "skill": "nang-tc-vn",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:11.298Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "4",
       "skill": "seo-toan-dien",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:11.630Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "5",
       "skill": "nang-cap-bai-viet",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:11.872Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "5b",
       "skill": "chi-dao-nghe-thuat",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:12.102Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "6",
       "skill": "nang-cap-giao-dien",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:12.355Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "7",
       "skill": "bo-cuc-web",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:12.650Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "7b",
       "skill": "chu-va-nhip-doc",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:12.951Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "8",
       "skill": "lam-giau-hieu-ung",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:13.199Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "8b",
       "skill": "thiet-ke-tuong-tac",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:13.478Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "8c",
       "skill": "kiem-dinh-thi-giac",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:24:13.716Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "vong 3 xac nhan khong hoi quy, khong con can cu sua (xem phieu truoc-v3)",
       "gac": null
     },
     {
       "pha": "9",
       "skill": "kiem-thu-web",
-      "trang_thai": "CHO",
+      "trang_thai": "DAT",
       "phu_thuoc": [
         "1"
       ],
-      "lan_thu": 0,
-      "mo_luc": null,
-      "moc": null,
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:24:13.939Z",
+      "moc": "030b9085eb2a27effd98bd390f41b96da834a579",
+      "dong_luc": "2026-11-30T08:24:32.601Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-sau-v3.md",
+          "kiem_luc": "2026-11-30T08:24:32.541Z"
+        }
+      ],
+      "commit": "030b908..1faf7a2",
+      "so_commit": 1,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      },
+      "tong_truoc": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      },
+      "tong_sau": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      }
     }
   ],
   "cho_ong": []

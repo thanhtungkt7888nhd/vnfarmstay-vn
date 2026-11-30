@@ -1,0 +1,385 @@
+{
+  "version": 2,
+  "viet_boi": "wf vong",
+  "domain": "vnfarmstay.vn",
+  "web": "vnfarmstay-vn",
+  "che_do": "mac-dinh",
+  "goc": "main",
+  "base": "9a0b11d39b8957e7a563cc6198c579dffa9634f1",
+  "nhanh": "vong/hoan-thien-20261130",
+  "vong_truoc": null,
+  "mo_luc": "2026-11-30T04:49:44.535Z",
+  "dong_luc": "2026-11-30T08:22:04.950Z",
+  "trang_thai": "DAT",
+  "thi_truong": null,
+  "buoc_ke": "deploy-web",
+  "tong_truoc": {
+    "pass": 92,
+    "warn": 50,
+    "fail": 1
+  },
+  "tong_sau": {
+    "pass": 93,
+    "warn": 49,
+    "fail": 1
+  },
+  "cai_thien": "text-wrap balance/pretty (layout.18 het WARN), title en <=60 ky tu (seo.30 PASS local), vung cham 44px breadcrumb+chan trang (4/40 -> 0/40): phieu _NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-sau-v1.md",
+  "so_dong_vong": "_NHAT-KY/SO-DONG-VONG-vnfarmstay.vn-20261130-hoan-thien.md",
+  "lich": [
+    {
+      "pha": "0",
+      "skill": "dong-bo-doi-web",
+      "trang_thai": "DAT",
+      "phu_thuoc": [],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:14:31.677Z",
+      "moc": "ebfd98308ef26a6800af8e87d453e8667add2ace",
+      "dong_luc": "2026-11-30T08:14:53.257Z",
+      "bang_chung": [
+        {
+          "loai": "commit",
+          "gia_tri": "8a1c655bcf357e39d2edf610bf4254e16b463b33",
+          "kiem_luc": "2026-11-30T08:14:53.199Z"
+        }
+      ],
+      "commit": "ebfd983..8d8bcc4",
+      "so_commit": 2,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
+    },
+    {
+      "pha": "1",
+      "skill": "kiem-thu-web",
+      "trang_thai": "DAT",
+      "phu_thuoc": [
+        "0"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:14:53.467Z",
+      "moc": "7a66a96d4fac7254a64b34928fb9f3da100391ad",
+      "dong_luc": "2026-11-30T08:16:48.062Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-truoc.md",
+          "kiem_luc": "2026-11-30T08:16:47.964Z"
+        }
+      ],
+      "commit": "7a66a96..be744c7",
+      "so_commit": 1,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      },
+      "tong_truoc": {
+        "pass": 92,
+        "warn": 50,
+        "fail": 1
+      },
+      "tong_sau": {
+        "pass": 92,
+        "warn": 50,
+        "fail": 1
+      }
+    },
+    {
+      "pha": "2",
+      "skill": "bao-mat-web",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:16:57.353Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "phieu pha 1: khong co loi bao mat; chi sec.7 CI thieu buoc npm audit (doi workflow, rui ro lam CI do) - ghi cho Ong",
+      "gac": null
+    },
+    {
+      "pha": "3",
+      "skill": "nang-tc-vn",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:17:28.036Z",
+      "moc": "6fc22b2686189933cae689f93f5e0aa3bd60b27d",
+      "dong_luc": "2026-11-30T08:22:03.317Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "nang-tc-vn can .nangtcstate.json + NGHIEM-THU (web chua co); WARN le da xu o pha 4, 7b, 8c",
+      "gac": null
+    },
+    {
+      "pha": "4",
+      "skill": "seo-toan-dien",
+      "trang_thai": "DAT",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:17:42.497Z",
+      "moc": "4371ad5e8edeb8b7455bbd4a2afa4ebae5203e6b",
+      "dong_luc": "2026-11-30T08:17:51.537Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/BAO-CAO-SEO-vnfarmstay.vn-20261130.md",
+          "kiem_luc": "2026-11-30T08:17:51.341Z"
+        },
+        {
+          "loai": "commit",
+          "gia_tri": "06e95690e78473828f19d51a3c8e108192fe2592",
+          "kiem_luc": "2026-11-30T08:17:51.431Z"
+        }
+      ],
+      "commit": "4371ad5..06e9569",
+      "so_commit": 1,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
+    },
+    {
+      "pha": "5",
+      "skill": "nang-cap-bai-viet",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:16:57.685Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "phieu pha 1: khong bai nao co van de noi dung da xac dinh; aeo.12 chi 1 tra loi FAQ 76 tu xu o pha 4",
+      "gac": null
+    },
+    {
+      "pha": "5b",
+      "skill": "chi-dao-nghe-thuat",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:16:57.990Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "khoi chi dao nghe thuat thieu (trang thai: thieu khoi), duoi 7/7 nen khong chay",
+      "gac": null
+    },
+    {
+      "pha": "6",
+      "skill": "nang-cap-giao-dien",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:17:57.695Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "giao dien vua doi toan bo nhan dien (commit cdbade6) va da chup truoc-sau, chua co loi moi",
+      "gac": null
+    },
+    {
+      "pha": "7",
+      "skill": "bo-cuc-web",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:17:57.921Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "khong co loi tran ngang/bo cuc o 20 to hop trang x khong (do o buoc nhan dien)",
+      "gac": null
+    },
+    {
+      "pha": "7b",
+      "skill": "chu-va-nhip-doc",
+      "trang_thai": "DAT",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:17:58.176Z",
+      "moc": "ba7db227a460653ee092237b16a12daafe7e5c34",
+      "dong_luc": "2026-11-30T08:18:07.927Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/BAO-CAO-GIAO-DIEN-vnfarmstay.vn-20261130-v1.md",
+          "kiem_luc": "2026-11-30T08:18:07.780Z"
+        },
+        {
+          "loai": "commit",
+          "gia_tri": "349c32b44a7ff2cbd64f7c1bdb246f6f52f94eee",
+          "kiem_luc": "2026-11-30T08:18:07.843Z"
+        }
+      ],
+      "commit": "ba7db22..349c32b",
+      "so_commit": 1,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
+    },
+    {
+      "pha": "8",
+      "skill": "lam-giau-hieu-ung",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:18:08.142Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "khong co can cu do: khung chuyen dong va chu anh kim la quyet dinh tham my cua Ong, chua co phieu chi ra thieu",
+      "gac": null
+    },
+    {
+      "pha": "8b",
+      "skill": "thiet-ke-tuong-tac",
+      "trang_thai": "BO",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 0,
+      "mo_luc": null,
+      "moc": null,
+      "dong_luc": "2026-11-30T08:18:08.553Z",
+      "bang_chung": [],
+      "commit": null,
+      "so_commit": null,
+      "ban_giao": null,
+      "ly_do": "khong co can cu do: khung chuyen dong va chu anh kim la quyet dinh tham my cua Ong, chua co phieu chi ra thieu",
+      "gac": null
+    },
+    {
+      "pha": "8c",
+      "skill": "kiem-dinh-thi-giac",
+      "trang_thai": "DAT",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:18:13.886Z",
+      "moc": "4080cc5045e42ab9f44c06e829955cc7fd3906fb",
+      "dong_luc": "2026-11-30T08:21:14.165Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KIEM-DINH-THI-GIAC-vnfarmstay.vn-20261130-v1.md",
+          "kiem_luc": "2026-11-30T08:21:14.062Z"
+        },
+        {
+          "loai": "commit",
+          "gia_tri": "56a34ba2834ac49e237924cfc1b9087571d2c253",
+          "kiem_luc": "2026-11-30T08:21:14.107Z"
+        }
+      ],
+      "commit": "4080cc5..56a34ba",
+      "so_commit": 1,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
+    },
+    {
+      "pha": "9",
+      "skill": "kiem-thu-web",
+      "trang_thai": "DAT",
+      "phu_thuoc": [
+        "1"
+      ],
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:21:18.970Z",
+      "moc": "50122f4201ac217097589d74de3dcfdad73f1cfd",
+      "dong_luc": "2026-11-30T08:21:42.476Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-sau-v1.md",
+          "kiem_luc": "2026-11-30T08:21:42.378Z"
+        }
+      ],
+      "commit": "50122f4..e9d63c8",
+      "so_commit": 1,
+      "ban_giao": null,
+      "ly_do": null,
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      },
+      "tong_truoc": {
+        "pass": 92,
+        "warn": 50,
+        "fail": 1
+      },
+      "tong_sau": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      }
+    }
+  ],
+  "cho_ong": [
+    {
+      "stt": 1,
+      "noi_dung": "DON-SEO 3 viec cap mang (Person @id lech nhahoachdinh/hoachdinhmastery; anchor lap vnfarmstay.vn; dan tin nhiem dulichtratap.vn) - viec cua /mang-luoi-seo",
+      "pha": null,
+      "luc": "2026-11-30T08:16:58.206Z",
+      "xong_luc": null
+    },
+    {
+      "stt": 2,
+      "noi_dung": "sec.7: them buoc npm audit chan HIGH/CRITICAL vao .github/workflows/ci.yml - se lam CI do neu con lo hong",
+      "pha": null,
+      "luc": "2026-11-30T08:16:58.426Z",
+      "xong_luc": null
+    }
+  ]
+}
