@@ -12,6 +12,6 @@ KE HOACH LUI: diem lui vnfarmstay-ip5picuko (19h truoc). Lenh (chi chay khi Ong 
 Lui khi: trang chu/sitemap/robots khong 200, sitemap < 71, loi console moi, form chinh hong.
 
 CON MO: 4 goi high qua next-sanity (cho Ong), buoc npm audit trong CI, DON-SEO cap mang, bien Vercel thieu (SANITY_WEBHOOK_SECRET, TELEGRAM_*, VNFARMSTAY_SHEET_URL, GSC_SERVICE_ACCOUNT_JSON), phong tieu de Lora hay Be Vietnam Pro.
-Registry: CHUA ghi, cho Ong dong y.
+Registry: HO-KHAU-WEB va ENTITY-GRAPH da co san vnfarmstay.vn (khong can ghi them).
 
 SKILL KE: /van-hanh-web - T+1, T+7, T+28
