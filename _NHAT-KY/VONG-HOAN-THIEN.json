@@ -323,13 +323,13 @@
     {
       "pha": "9",
       "skill": "kiem-thu-web",
-      "trang_thai": "CHO",
+      "trang_thai": "DANG",
       "phu_thuoc": [
         "1"
       ],
-      "lan_thu": 0,
-      "mo_luc": null,
-      "moc": null,
+      "lan_thu": 1,
+      "mo_luc": "2026-11-30T08:21:18.970Z",
+      "moc": "50122f4201ac217097589d74de3dcfdad73f1cfd",
       "dong_luc": null,
       "bang_chung": [],
       "commit": null,
