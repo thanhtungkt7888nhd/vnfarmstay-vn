@@ -119,20 +119,34 @@
     {
       "pha": "4",
       "skill": "seo-toan-dien",
-      "trang_thai": "DANG",
+      "trang_thai": "DAT",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 1,
       "mo_luc": "2026-11-30T08:17:42.497Z",
       "moc": "4371ad5e8edeb8b7455bbd4a2afa4ebae5203e6b",
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "dong_luc": "2026-11-30T08:17:51.537Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/BAO-CAO-SEO-vnfarmstay.vn-20261130.md",
+          "kiem_luc": "2026-11-30T08:17:51.341Z"
+        },
+        {
+          "loai": "commit",
+          "gia_tri": "06e95690e78473828f19d51a3c8e108192fe2592",
+          "kiem_luc": "2026-11-30T08:17:51.431Z"
+        }
+      ],
+      "commit": "4371ad5..06e9569",
+      "so_commit": 1,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
     },
     {
       "pha": "5",
