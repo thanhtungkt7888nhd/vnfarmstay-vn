@@ -6,6 +6,7 @@ import { HomePage } from "@/features/listing/HomePage";
 import { FARMSTAYS } from "@/features/listing/data";
 import { KhamPhaTheoVung } from "@/features/vung/KhamPhaTheoVung";
 import { KhoiTrangChu } from "@/features/vung/KhoiTrangChu";
+import { KhoiHoachDinhThu } from "@/features/vung/KhoiHoachDinhThu";
 import {
   SITE_URL,
   SITE_NAME,
@@ -56,6 +57,7 @@ export default function Home() {
           <>
             <KhamPhaTheoVung />
             <KhoiTrangChu />
+            <KhoiHoachDinhThu />
           </>
         }
       />
