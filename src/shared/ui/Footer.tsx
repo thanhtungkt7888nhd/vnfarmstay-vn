@@ -116,7 +116,8 @@ export async function Footer() {
               />
               <span
                 style={{
-                  fontFamily: "var(--font-display), 'Lora', Georgia, serif",
+                  fontFamily:
+                    "var(--font-display), 'Be Vietnam Pro', system-ui, sans-serif",
                   fontSize: "1.35rem",
                   fontWeight: 700,
                   color: "var(--gold)",

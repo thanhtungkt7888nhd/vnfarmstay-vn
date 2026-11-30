@@ -24,6 +24,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Audit phụ thuộc chạy thật (chặn HIGH/CRITICAL)
+        run: npm audit --omit=dev --audit-level=high
+
       - name: TypeScript check
         run: npx tsc --noEmit
 

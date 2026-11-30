@@ -72,7 +72,7 @@ export function Navbar() {
           }}
           aria-label={d("Menu chính")}
         >
-          {/* Logo ngang: hình X + chữ vnfarmstay.vn (Lora, màu --gold) */}
+          {/* Logo ngang: hình X + chữ vnfarmstay.vn (Be Vietnam Pro, màu --gold) */}
           <Link
             href={duong("/")}
             aria-label={d("vnfarmstay.vn — Trang chủ")}
@@ -88,7 +88,8 @@ export function Navbar() {
             />
             <span
               style={{
-                fontFamily: "var(--font-display), 'Lora', Georgia, serif",
+                fontFamily:
+                  "var(--font-display), 'Be Vietnam Pro', system-ui, sans-serif",
                 fontSize: "1.2rem",
                 fontWeight: 700,
                 letterSpacing: "-0.01em",

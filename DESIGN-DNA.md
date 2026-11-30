@@ -28,15 +28,15 @@ Nguồn đọc (không sửa): `xuyenvietfarmstay-vn/DESIGN-DNA.md`, `src/app/gl
 Khối nền tối `.nen-rung` (hero, dải chân trang, khối nhấn) đảo token chữ về ngà `#f7f3ec`, `--gold` thành vàng thật `#e8c96a`.
 
 ### Phông
-Tiêu đề: **Lora** (biến thiên, có bộ `vietnamese`) · Thân: **Lato** 400/700. Nạp bằng `next/font` (`--font-display`, `--font-body`).
-Lưu ý: bản CSS thật của xuyenvietfarmstay.vn từ 18/08/2026 đặt tiêu đề bằng Be Vietnam Pro (khớp chữ logo của họ), còn DNA của họ ghi Lora; vnfarmstay.vn theo lệnh Ông: Lora.
+Tiêu đề: **Be Vietnam Pro** 400/600/700/800 (có bộ `vietnamese`) · Thân: **Lato** 400/700. Nạp bằng `next/font` (`--font-display`, `--font-body`).
+Ông chốt 30/11/2026: theo đúng bản xuyenvietfarmstay.vn đang chạy, tiêu đề và chữ logo bằng Be Vietnam Pro (đổi từ Lora).
 
 ### Hình dạng, nút, thẻ
 Bo góc 14 / 8 / 20px · `--nav-h` 66px · bóng `0 18px 40px -12px rgba(31,42,34,.18)` · nút chính `.nav-cta` (nền `--cta-ink`, chữ ngà, bo 22px) · nút phụ `.nav-ghost` (viền `--gold-border`) · chạm ≥44px.
 Nhãn chữ hoa (eyebrow/kicker): Lato 600, giãn chữ .12em, màu `--gold`.
 
 ### Đầu trang và chân trang
-Dải băng trên cùng nền `#1c4122`, chữ hoa giãn 3px màu `rgba(177,203,8,.9)`, nội dung = câu định vị `SITE_TAGLINE` (không đổi chữ). Navbar nền `rgba(247,243,236,.96)`, logo ngang = hình X (`public/logo-x.png`) + chữ "vnfarmstay.vn" bằng Lora màu `--gold`. Chân trang nền `--bg-main`, dải cuối xanh rừng `#1c4122` chứa bản quyền và liên kết pháp lý. Không liên kết chân trang sang web khác (Hiến pháp HP.5).
+Dải băng trên cùng nền `#1c4122`, chữ hoa giãn 3px màu `rgba(177,203,8,.9)`, nội dung = câu định vị `SITE_TAGLINE` (không đổi chữ). Navbar nền `rgba(247,243,236,.96)`, logo ngang = hình X (`public/logo-x.png`) + chữ "vnfarmstay.vn" bằng Be Vietnam Pro màu `--gold`. Chân trang nền `--bg-main`, dải cuối xanh rừng `#1c4122` chứa bản quyền và liên kết pháp lý. Không liên kết chân trang sang web khác (Hiến pháp HP.5).
 
 ### Điều không bao giờ làm
 Không đổi nền ngà / xanh rừng · không dùng `var(--gold)` khi cần vàng thật · không emoji trong giao diện · không nền trắng tinh `#ffffff` · không dùng `brand-logo-horizontal.png` của Xuyên Việt · không thêm liên kết chân trang sang web khác.

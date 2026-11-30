@@ -124,7 +124,7 @@ body {
 h1,
 h2,
 h3 {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -213,7 +213,7 @@ details > summary {
   position: absolute;
   top: 0.06em;
   right: max(3vw, 16px);
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-weight: 700;
   font-size: clamp(88px, 12vw, 160px);
   line-height: 1;
@@ -274,7 +274,7 @@ details > summary {
 
 /* Số thứ tự Bodoni khổng lồ nền mờ — Dark Luxe Editorial */
 .editorial-num {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-size: clamp(80px, 12vw, 120px);
   font-weight: 700;
   line-height: 1;
@@ -630,7 +630,7 @@ h2.shine {
 }
 
 .prose h2 {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-size: clamp(1.4rem, 2.5vw, 1.75rem);
   font-weight: 700;
   color: var(--text-primary);
@@ -639,7 +639,7 @@ h2.shine {
 }
 
 .prose h3 {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-size: clamp(1.1rem, 2vw, 1.3rem);
   font-weight: 700;
   color: var(--text-primary);
@@ -778,7 +778,7 @@ nav {
 
 /* 1. Drop-cap Bodoni — chữ cái đầu bài thả xuống 3 dòng */
 .drop-cap::first-letter {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-size: 3.4em;
   line-height: 0.86;
   font-weight: 700;
@@ -790,7 +790,7 @@ nav {
 /* 2. Pull-quote Bodoni italic — trích dẫn thành điểm nhấn thị giác,
       thay vì đoạn văn thường bo viền trái */
 blockquote {
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-style: italic;
   font-size: 1.22em;
   line-height: 1.5;
@@ -800,7 +800,7 @@ blockquote {
 
 blockquote::before {
   content: "“";
-  font-family: var(--font-display), "Lora", Georgia, serif;
+  font-family: var(--font-display), "Be Vietnam Pro", Georgia, serif;
   font-size: 2.6em;
   line-height: 0;
   color: var(--gold);

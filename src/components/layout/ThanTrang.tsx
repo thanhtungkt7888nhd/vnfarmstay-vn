@@ -5,7 +5,7 @@
 import type { Metadata, Viewport } from "next";
 import { ConsentGate } from "@/shared/ui/ConsentGate";
 import { TheoDoiSuKien } from "@/shared/ui/TheoDoiSuKien";
-import { Lora, Lato } from "next/font/google";
+import { Be_Vietnam_Pro, Lato } from "next/font/google";
 import {
   SITE_URL,
   SITE_NAME,
@@ -18,10 +18,10 @@ import { MA_GOC, thongTin } from "@/lib/ngon-ngu";
 import { BANG_DICH } from "@/i18n/dich";
 import { BangDichProvider } from "@/shared/ui/da-ngon-ngu/BangDich";
 
-const lora = Lora({
-  // Phông biến thiên: 1 tệp mỗi bộ ký tự. BẮT BUỘC có "vietnamese" kẻo chữ có dấu rơi về Georgia.
+const tieuDe = Be_Vietnam_Pro({
+  // BẮT BUỘC có "vietnamese" kẻo chữ có dấu rơi về phông hệ thống.
   subsets: ["latin", "vietnamese"],
-  style: ["normal", "italic"],
+  weight: ["400", "600", "700", "800"],
   variable: "--font-display",
   display: "swap",
 });
@@ -113,7 +113,7 @@ export function ThanTrang({
     <html
       lang={tieng.htmlLang}
       dir={tieng.phaiSangTrai ? "rtl" : "ltr"}
-      className={`${lora.variable} ${lato.variable}`}
+      className={`${tieuDe.variable} ${lato.variable}`}
     >
       <head>
         {/* RSS Feed discovery */}

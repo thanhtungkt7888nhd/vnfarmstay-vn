@@ -3,7 +3,7 @@
  * GROQ queries nằm ở sanity-queries.ts.
  * Types nằm ở features/blog/types.ts.
  */
-import { createClient } from "next-sanity";
+import { createClient } from "@sanity/client";
 import { createImageUrlBuilder } from "@sanity/image-url";
 
 // ─── Client ──────────────────────────────────────────────────────────────────
