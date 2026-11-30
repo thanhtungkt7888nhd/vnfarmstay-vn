@@ -40,20 +40,39 @@
     {
       "pha": "1",
       "skill": "kiem-thu-web",
-      "trang_thai": "DANG",
+      "trang_thai": "DAT",
       "phu_thuoc": [
         "0"
       ],
       "lan_thu": 1,
       "mo_luc": "2026-11-30T08:22:17.557Z",
       "moc": "d8028861085c5fe9847f1d9029489ac4b7aa130b",
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "dong_luc": "2026-11-30T08:22:40.138Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/PHIEU-KHOA-KIEM-THU-vnfarmstay.vn-20261130-truoc-v2.md",
+          "kiem_luc": "2026-11-30T08:22:39.998Z"
+        }
+      ],
+      "commit": "d802886..95aab25",
+      "so_commit": 1,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      },
+      "tong_truoc": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      },
+      "tong_sau": {
+        "pass": 93,
+        "warn": 49,
+        "fail": 1
+      }
     },
     {
       "pha": "2",
