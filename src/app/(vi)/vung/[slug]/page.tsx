@@ -40,6 +40,8 @@ import {
   tuyenTheoVung,
 } from "@/features/kham-pha/data";
 import { KhamPhaTiep, type MucKhamPha } from "@/features/kham-pha/KhamPhaTiep";
+import { diemXuyenVietCua } from "@/features/vung/xuyen-viet";
+import { ECOSYSTEM } from "@/lib/site";
 import { khungMayChu } from "@/lib/khung-may-chu";
 import { boDoiUng } from "@/lib/ngon-ngu";
 
@@ -132,6 +134,13 @@ export default async function VungPage({ params }: Props) {
   }));
 
   const lanCan = vungLanCan(vung.slug);
+
+  /* Nối theo ngữ cảnh với Xuyên Việt Farmstay, chỉ ở vùng có điểm dừng thật.
+     Hiến pháp cấm nối web anh em ở chân trang toàn site; ở đây mỗi liên kết là một nơi cụ thể trong vùng. */
+  const diemXuyenViet = diemXuyenVietCua(vung.slug);
+  const xuyenViet = ECOSYSTEM.find(
+    (e) => e.url === "https://xuyenvietfarmstay.vn"
+  );
 
   /* Mạng lưới hai chiều: trang vùng dẫn sang ba trục kia, và ba trục kia dẫn ngược
      lại đây. Mỗi liên kết kèm lý do nối — không gợi ý ngẫu nhiên để tăng lượt xem. */
@@ -355,6 +364,86 @@ export default async function VungPage({ params }: Props) {
               </a>
               {dv(DIEM_DEN_NGOAI[vung.slug].sau)}
             </p>
+          )}
+
+          {xuyenViet && diemXuyenViet.length > 0 && (
+            <section style={{ marginBottom: 40 }}>
+              <h2
+                style={{
+                  fontFamily: "var(--font-display), serif",
+                  fontSize: "1.35rem",
+                  fontWeight: 700,
+                  color: "var(--text-primary)",
+                  marginBottom: 14,
+                }}
+              >
+                {dk("Xuyên Việt Farmstay đã ghé vùng này")}
+              </h2>
+              <p
+                style={{
+                  color: "var(--text-muted)",
+                  lineHeight: 1.85,
+                  marginBottom: 18,
+                }}
+              >
+                {xuyenViet.label}: {dv(xuyenViet.vaiTro)}.{" "}
+                {dk(
+                  "Các chuyến đi đã dừng ở những nơi dưới đây trong vùng; mỗi liên kết mở trang ghi chép của nơi ấy trên xuyenvietfarmstay.vn. vnfarmstay.vn chưa xác minh hồ sơ của các nơi này."
+                )}
+              </p>
+              <ul
+                style={{
+                  display: "grid",
+                  gridTemplateColumns:
+                    "repeat(auto-fill,minmax(min(260px,100%),1fr))",
+                  gap: 10,
+                }}
+              >
+                {diemXuyenViet.map((d) => (
+                  <li key={d.url} style={{ minWidth: 0 }}>
+                    <a
+                      href={d.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: "flex",
+                        alignItems: "baseline",
+                        gap: 12,
+                        minHeight: 44,
+                        padding: "11px 14px",
+                        background: "var(--bg-card)",
+                        border: "1px solid var(--border)",
+                        borderRadius: "var(--radius-lg)",
+                        textDecoration: "none",
+                        overflowWrap: "anywhere",
+                      }}
+                    >
+                      <span
+                        style={{
+                          flexShrink: 0,
+                          fontSize: "0.8125rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.08em",
+                          color: "var(--gold)",
+                          fontVariantNumeric: "tabular-nums",
+                        }}
+                      >
+                        {d.nam}
+                      </span>
+                      <span
+                        style={{
+                          color: "var(--text-primary)",
+                          fontSize: "0.95rem",
+                          lineHeight: 1.5,
+                        }}
+                      >
+                        {dv(d.ten)}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
 
           {/* Danh sách farmstay của vùng — hiện chưa có hồ sơ nào. */}
