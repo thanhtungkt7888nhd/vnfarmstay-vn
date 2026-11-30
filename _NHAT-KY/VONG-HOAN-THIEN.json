@@ -12,14 +12,22 @@
     "chua_gop": 56
   },
   "mo_luc": "2026-11-30T08:23:55.564Z",
-  "dong_luc": null,
-  "trang_thai": "DANG",
+  "dong_luc": "2026-11-30T08:24:33.016Z",
+  "trang_thai": "KHONG-THAY-DOI",
   "thi_truong": null,
   "buoc_ke": "deploy-web",
-  "tong_truoc": null,
-  "tong_sau": null,
-  "cai_thien": null,
-  "so_dong_vong": null,
+  "tong_truoc": {
+    "pass": 93,
+    "warn": 49,
+    "fail": 1
+  },
+  "tong_sau": {
+    "pass": 93,
+    "warn": 49,
+    "fail": 1
+  },
+  "cai_thien": "khong sua them: khong con WARN vua an toan vua co gia tri; xac nhan khong hoi quy",
+  "so_dong_vong": "_NHAT-KY/SO-DONG-VONG-vnfarmstay.vn-20261130-hoan-thien.md",
   "lich": [
     {
       "pha": "0",
