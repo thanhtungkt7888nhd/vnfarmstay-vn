@@ -223,20 +223,34 @@
     {
       "pha": "7b",
       "skill": "chu-va-nhip-doc",
-      "trang_thai": "DANG",
+      "trang_thai": "DAT",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 1,
       "mo_luc": "2026-11-30T08:17:58.176Z",
       "moc": "ba7db227a460653ee092237b16a12daafe7e5c34",
-      "dong_luc": null,
-      "bang_chung": [],
-      "commit": null,
-      "so_commit": null,
+      "dong_luc": "2026-11-30T08:18:07.927Z",
+      "bang_chung": [
+        {
+          "loai": "tep",
+          "gia_tri": "_NHAT-KY/BAO-CAO-GIAO-DIEN-vnfarmstay.vn-20261130-v1.md",
+          "kiem_luc": "2026-11-30T08:18:07.780Z"
+        },
+        {
+          "loai": "commit",
+          "gia_tri": "349c32b44a7ff2cbd64f7c1bdb246f6f52f94eee",
+          "kiem_luc": "2026-11-30T08:18:07.843Z"
+        }
+      ],
+      "commit": "ba7db22..349c32b",
+      "so_commit": 1,
       "ban_giao": null,
       "ly_do": null,
-      "gac": null
+      "gac": {
+        "ma": 0,
+        "nangPatch": []
+      }
     },
     {
       "pha": "8",
