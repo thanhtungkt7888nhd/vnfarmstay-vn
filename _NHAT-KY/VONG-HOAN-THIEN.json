@@ -12,7 +12,7 @@
   "dong_luc": null,
   "trang_thai": "DANG",
   "thi_truong": null,
-  "buoc_ke": null,
+  "buoc_ke": "deploy-web",
   "tong_truoc": null,
   "tong_sau": null,
   "cai_thien": null,
