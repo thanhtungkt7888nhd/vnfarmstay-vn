@@ -205,19 +205,19 @@
     {
       "pha": "7",
       "skill": "bo-cuc-web",
-      "trang_thai": "CHO",
+      "trang_thai": "BO",
       "phu_thuoc": [
         "1"
       ],
       "lan_thu": 0,
       "mo_luc": null,
       "moc": null,
-      "dong_luc": null,
+      "dong_luc": "2026-11-30T08:17:57.921Z",
       "bang_chung": [],
       "commit": null,
       "so_commit": null,
       "ban_giao": null,
-      "ly_do": null,
+      "ly_do": "khong co loi tran ngang/bo cuc o 20 to hop trang x khong (do o buoc nhan dien)",
       "gac": null
     },
     {
