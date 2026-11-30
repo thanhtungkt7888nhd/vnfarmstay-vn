@@ -1225,3 +1225,16 @@ header button[aria-expanded] {
     }
   }
 }
+
+/* Ngắt dòng đẹp: tít cân bằng, thân tránh dòng mồ côi (cổng layout.18-wrap) */
+@layer components {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  li {
+    text-wrap: pretty;
+  }
+}
